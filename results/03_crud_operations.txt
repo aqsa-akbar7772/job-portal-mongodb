@@ -1,0 +1,176 @@
+Server mode: standalone (transactions OFF, ordered steps)
+
+======================================================================
+CREATE
+======================================================================
+
+-- insertOne(company) → insertedId
+ObjectId('6b294a5adcec826f6b10e98d')
+
+-- insertMany(candidates) → insertedIds
+{
+  '0': ObjectId('6b294a5adcec826f6b10e98e'),
+  '1': ObjectId('6b294a5adcec826f6b10e98f')
+}
+
+-- insertOne(job) → insertedId
+ObjectId('6b294a5adcec826f6b10e990')
+
+-- applyToJob() x2 → application ids
+[
+  ObjectId('6b294a5adcec826f6b10e991'),
+  ObjectId('6b294a5adcec826f6b10e992')
+]
+
+======================================================================
+READ
+======================================================================
+
+-- findOne candidate by email (uses unique index)
+{
+  fullName: 'Hira Nawaz',
+  skills: [
+    'Python',
+    'MongoDB',
+    'Pandas',
+    'SQL',
+    'Power BI'
+  ],
+  education: [
+    {
+      institute: 'The University of Faisalabad'
+    }
+  ]
+}
+
+-- find jobs of the company, projection + sort
+[
+  {
+    title: 'Junior MongoDB Developer',
+    salary: {
+      max: 140000
+    },
+    status: 'Open',
+    stats: {
+      applications: 2
+    }
+  }
+]
+
+-- find applicants of the job, newest first
+[
+  {
+    candidateId: ObjectId('6b294a5adcec826f6b10e98f'),
+    status: 'Applied',
+    appliedAt: ISODate('2026-12-21T15:48:42.093Z')
+  },
+  {
+    candidateId: ObjectId('6b294a5adcec826f6b10e98e'),
+    status: 'Applied',
+    appliedAt: ISODate('2026-12-21T15:48:42.084Z')
+  }
+]
+
+-- countDocuments: open jobs in Faisalabad
+26
+
+======================================================================
+UPDATE
+======================================================================
+
+-- updateOne $set + $addToSet (add skill without duplicates)
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+
+-- updateOne $push embedded education
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+
+-- findOneAndUpdate: shortlist Hira (returns updated doc)
+{
+  status: 'Shortlisted',
+  statusHistory: [
+    {
+      status: 'Applied',
+      at: ISODate('2026-12-21T15:48:42.084Z')
+    },
+    {
+      status: 'Shortlisted',
+      at: ISODate('2026-12-21T15:48:42.126Z'),
+      note: 'Strong MongoDB portfolio'
+    }
+  ]
+}
+
+-- interview scheduled
+ObjectId('6b294a5adcec826f6b10e993')
+
+-- updateOne with arrayFilters: promote one embedded recruiter
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+
+-- updateOne $inc views + $max (keep highest salary)
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+
+-- upsert: create-or-update a company by registration number
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+
+-- updateMany: close every Open job whose deadline has passed
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 0,
+  modifiedCount: 0,
+  upsertedCount: 0
+}
+
+======================================================================
+DELETE
+======================================================================
+
+-- withdrawApplication(Bilal) → deleted
+ObjectId('6b294a5adcec826f6b10e992')
+
+-- job counter after withdraw
+{
+  stats: {
+    applications: 1
+  }
+}
+
+-- deleteCandidateCascade(Bilal)
+{
+  candidates: 1,
+  applications: 0,
+  interviews: 0
+}
+
+Demo records kept for inspection in Compass: company 'Lyallpur Data Labs', candidate 'Hira Nawaz', job 'Junior MongoDB Developer'.
+(They are removed automatically the next time this script runs.)

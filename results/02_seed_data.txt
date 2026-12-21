@@ -1,0 +1,11 @@
+Inserting sample data...
+  companies     250
+  candidates    20,000
+  jobs          10,000
+  applications  150,000
+  interviews    50,705
+Done in 6.5 s
+
+Demo records for the other scripts:
+  candidate: Ahmed Aslam <ahmed.aslam.0@example.com>
+  company  : Zetabright Labs SECP-100000

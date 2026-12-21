@@ -1,0 +1,375 @@
+{
+  "before": {
+    "P1": {
+      "plan": "SORT ← COLLSCAN",
+      "usesIndex": false,
+      "collscan": true,
+      "nReturned": 20,
+      "keysExamined": 0,
+      "docsExamined": 10001,
+      "explainMs": 6,
+      "medianMs": 11
+    },
+    "P2": {
+      "plan": "COLLSCAN",
+      "usesIndex": false,
+      "collscan": true,
+      "nReturned": 28,
+      "keysExamined": 0,
+      "docsExamined": 10001,
+      "explainMs": 8,
+      "medianMs": 11
+    },
+    "P3": {
+      "plan": "SORT ← COLLSCAN",
+      "usesIndex": false,
+      "collscan": true,
+      "nReturned": 273,
+      "keysExamined": 0,
+      "docsExamined": 10001,
+      "explainMs": 7,
+      "medianMs": 15
+    },
+    "P4": {
+      "plan": "SORT ← COLLSCAN",
+      "usesIndex": false,
+      "collscan": true,
+      "nReturned": 20,
+      "keysExamined": 0,
+      "docsExamined": 150001,
+      "explainMs": 60,
+      "medianMs": 68
+    },
+    "P5": {
+      "plan": "SORT ← PROJECTION_SIMPLE ← COLLSCAN",
+      "usesIndex": false,
+      "collscan": true,
+      "nReturned": 20,
+      "keysExamined": 0,
+      "docsExamined": 150001,
+      "explainMs": 57,
+      "medianMs": 57
+    },
+    "P6": {
+      "plan": "SORT ← COLLSCAN",
+      "usesIndex": false,
+      "collscan": true,
+      "nReturned": 28,
+      "keysExamined": 0,
+      "docsExamined": 150001,
+      "explainMs": 57,
+      "medianMs": 62
+    },
+    "P7": {
+      "plan": "SORT ← FETCH ← IXSCAN(uq_application_job_candidate)",
+      "usesIndex": true,
+      "collscan": false,
+      "nReturned": 9,
+      "keysExamined": 73,
+      "docsExamined": 73,
+      "explainMs": 1,
+      "medianMs": 2
+    },
+    "P8": {
+      "plan": "SORT ← COLLSCAN",
+      "usesIndex": false,
+      "collscan": true,
+      "nReturned": 1808,
+      "keysExamined": 0,
+      "docsExamined": 50706,
+      "explainMs": 24,
+      "medianMs": 41
+    },
+    "P9": {
+      "plan": "COLLSCAN",
+      "usesIndex": false,
+      "collscan": true,
+      "nReturned": 464,
+      "keysExamined": 0,
+      "docsExamined": 20001,
+      "explainMs": 14,
+      "medianMs": 22
+    },
+    "P10": {
+      "plan": "GROUP ← COLLSCAN",
+      "usesIndex": false,
+      "collscan": true,
+      "nReturned": 7,
+      "keysExamined": 0,
+      "docsExamined": 150001,
+      "explainMs": 66,
+      "medianMs": 64
+    },
+    "P11": {
+      "plan": "SUBPLAN ← COLLSCAN",
+      "usesIndex": false,
+      "collscan": true,
+      "nReturned": 418,
+      "keysExamined": 0,
+      "docsExamined": 10001,
+      "explainMs": 11,
+      "medianMs": 19
+    }
+  },
+  "after": {
+    "P1": {
+      "plan": "LIMIT ← FETCH ← IXSCAN(ix_jobs_status_category_postedAt)",
+      "usesIndex": true,
+      "collscan": false,
+      "nReturned": 20,
+      "keysExamined": 20,
+      "docsExamined": 20,
+      "explainMs": 1,
+      "medianMs": 2
+    },
+    "P2": {
+      "plan": "FETCH ← IXSCAN(ix_jobs_skills_status)",
+      "usesIndex": true,
+      "collscan": false,
+      "nReturned": 28,
+      "keysExamined": 28,
+      "docsExamined": 28,
+      "explainMs": 1,
+      "medianMs": 2
+    },
+    "P3": {
+      "plan": "FETCH ← IXSCAN(ix_jobs_city_salaryMax)",
+      "usesIndex": true,
+      "collscan": false,
+      "nReturned": 273,
+      "keysExamined": 273,
+      "docsExamined": 273,
+      "explainMs": 1,
+      "medianMs": 7
+    },
+    "P4": {
+      "plan": "FETCH ← IXSCAN(ix_apps_candidate_appliedAt)",
+      "usesIndex": true,
+      "collscan": false,
+      "nReturned": 20,
+      "keysExamined": 20,
+      "docsExamined": 20,
+      "explainMs": 2,
+      "medianMs": 2
+    },
+    "P5": {
+      "plan": "PROJECTION_COVERED ← IXSCAN(ix_apps_candidate_appliedAt)",
+      "usesIndex": true,
+      "collscan": false,
+      "nReturned": 20,
+      "keysExamined": 20,
+      "docsExamined": 0,
+      "explainMs": 0,
+      "medianMs": 2
+    },
+    "P6": {
+      "plan": "FETCH ← IXSCAN(ix_apps_company_status_appliedAt)",
+      "usesIndex": true,
+      "collscan": false,
+      "nReturned": 28,
+      "keysExamined": 28,
+      "docsExamined": 28,
+      "explainMs": 2,
+      "medianMs": 2
+    },
+    "P7": {
+      "plan": "FETCH ← IXSCAN(ix_apps_job_status_appliedAt)",
+      "usesIndex": true,
+      "collscan": false,
+      "nReturned": 9,
+      "keysExamined": 9,
+      "docsExamined": 9,
+      "explainMs": 2,
+      "medianMs": 3
+    },
+    "P8": {
+      "plan": "FETCH ← IXSCAN(ix_iv_result_scheduledAt)",
+      "usesIndex": true,
+      "collscan": false,
+      "nReturned": 1808,
+      "keysExamined": 1808,
+      "docsExamined": 1808,
+      "explainMs": 8,
+      "medianMs": 21
+    },
+    "P9": {
+      "plan": "FETCH ← IXSCAN(ix_cand_skills_city_exp)",
+      "usesIndex": true,
+      "collscan": false,
+      "nReturned": 464,
+      "keysExamined": 464,
+      "docsExamined": 464,
+      "explainMs": 5,
+      "medianMs": 14
+    },
+    "P10": {
+      "plan": "GROUP ← PROJECTION_COVERED ← IXSCAN(ix_apps_company_status_appliedAt)",
+      "usesIndex": true,
+      "collscan": false,
+      "nReturned": 7,
+      "keysExamined": 1015,
+      "docsExamined": 0,
+      "explainMs": 8,
+      "medianMs": 9
+    },
+    "P11": {
+      "plan": "TEXT_MATCH(ix_jobs_text) ← FETCH ← OR ← IXSCAN(ix_jobs_text) ← IXSCAN(ix_jobs_text)",
+      "usesIndex": true,
+      "collscan": false,
+      "nReturned": 565,
+      "keysExamined": 1546,
+      "docsExamined": 981,
+      "explainMs": 20,
+      "medianMs": 31
+    }
+  },
+  "tests": [
+    {
+      "id": "P1",
+      "title": "Open jobs in a category, newest first (top 20)"
+    },
+    {
+      "id": "P2",
+      "title": "Open jobs requiring 'MongoDB' (multikey)"
+    },
+    {
+      "id": "P3",
+      "title": "Karachi jobs paying >= 300k, highest first"
+    },
+    {
+      "id": "P4",
+      "title": "A candidate's applications, newest first"
+    },
+    {
+      "id": "P5",
+      "title": "COVERED: candidate's application dates only"
+    },
+    {
+      "id": "P6",
+      "title": "A company's hired applications"
+    },
+    {
+      "id": "P7",
+      "title": "Shortlisted applicants of one job"
+    },
+    {
+      "id": "P8",
+      "title": "Upcoming interviews in next 7 days"
+    },
+    {
+      "id": "P9",
+      "title": "Talent search: Python, Lahore, >= 3 yrs"
+    },
+    {
+      "id": "P10",
+      "title": "Company report: applications by status (aggregate)"
+    },
+    {
+      "id": "P11",
+      "title": "Keyword search 'machine learning' ($regex → $text)"
+    }
+  ],
+  "designA": {
+    "msEmbedded": 13,
+    "msLookup": 37
+  },
+  "designB": {
+    "maxApps": 73,
+    "avgAppBytes": 305.515,
+    "avgJobBytes": 829.634,
+    "limitApps": 54911
+  },
+  "indexes": [
+    {
+      "coll": "jobs",
+      "key": {
+        "status": 1,
+        "category": 1,
+        "postedAt": -1
+      },
+      "name": "ix_jobs_status_category_postedAt",
+      "why": "Job search page: filter status+category (Equality), sort newest (Sort) — ESR rule"
+    },
+    {
+      "coll": "jobs",
+      "key": {
+        "skillsRequired": 1,
+        "status": 1
+      },
+      "name": "ix_jobs_skills_status",
+      "why": "Multikey index: search jobs by a skill"
+    },
+    {
+      "coll": "jobs",
+      "key": {
+        "location.city": 1,
+        "salary.max": -1
+      },
+      "name": "ix_jobs_city_salaryMax",
+      "why": "Filter by city, range/sort on salary"
+    },
+    {
+      "coll": "jobs",
+      "key": {
+        "title": "text",
+        "description": "text",
+        "skillsRequired": "text"
+      },
+      "name": "ix_jobs_text",
+      "weights": {
+        "title": 10,
+        "skillsRequired": 5,
+        "description": 1
+      },
+      "why": "Keyword search with relevance ranking"
+    },
+    {
+      "coll": "applications",
+      "key": {
+        "candidateId": 1,
+        "appliedAt": -1
+      },
+      "name": "ix_apps_candidate_appliedAt",
+      "why": "'My applications' page; also makes a COVERED query possible"
+    },
+    {
+      "coll": "applications",
+      "key": {
+        "companyId": 1,
+        "status": 1,
+        "appliedAt": -1
+      },
+      "name": "ix_apps_company_status_appliedAt",
+      "why": "Employer dashboard & company reports"
+    },
+    {
+      "coll": "applications",
+      "key": {
+        "jobId": 1,
+        "status": 1,
+        "appliedAt": -1
+      },
+      "name": "ix_apps_job_status_appliedAt",
+      "why": "Recruiter screens applicants of one job by status"
+    },
+    {
+      "coll": "interviews",
+      "key": {
+        "result": 1,
+        "scheduledAt": 1
+      },
+      "name": "ix_iv_result_scheduledAt",
+      "why": "Interview calendar: upcoming scheduled interviews"
+    },
+    {
+      "coll": "candidates",
+      "key": {
+        "skills": 1,
+        "location.city": 1,
+        "experienceYears": 1
+      },
+      "name": "ix_cand_skills_city_exp",
+      "why": "Recruiter talent search (skill + city equality, experience range)"
+    }
+  ]
+}

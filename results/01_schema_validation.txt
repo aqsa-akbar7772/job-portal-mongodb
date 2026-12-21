@@ -1,0 +1,14 @@
+Dropped and recreated database: jobPortalDB
+
+Collections created with validators:
+  - candidates    validationLevel=strict, action=error
+  - interviews    validationLevel=strict, action=error
+  - jobs          validationLevel=strict, action=error
+  - applications  validationLevel=strict, action=error
+  - companies     validationLevel=strict, action=error
+
+Unique (integrity) indexes:
+  - companies.uq_company_regNo {"registrationNo":1}
+  - candidates.uq_candidate_email {"email":1}
+  - applications.uq_application_job_candidate {"jobId":1,"candidateId":1}
+  - interviews.uq_interview_app_round {"applicationId":1,"round":1}

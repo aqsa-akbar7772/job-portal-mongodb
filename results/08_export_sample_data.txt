@@ -1,0 +1,6 @@
+data/companies.sample.json  (50 documents)
+data/candidates.sample.json  (50 documents)
+data/jobs.sample.json  (50 documents)
+data/applications.sample.json  (50 documents)
+data/interviews.sample.json  (50 documents)
+data/dataset_summary.json

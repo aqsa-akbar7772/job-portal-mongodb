@@ -1,0 +1,11 @@
+{
+  "generatedBy": "scripts/02_seed_data.js",
+  "seed": 20261221,
+  "counts": {
+    "companies": 251,
+    "candidates": 20001,
+    "jobs": 10001,
+    "applications": 150001,
+    "interviews": 50706
+  }
+}

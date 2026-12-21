@@ -1,0 +1,3495 @@
+[
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236bf"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e86b"
+    },
+    "company": {
+      "name": "Swiftmargalla Group",
+      "industry": "Information Technology"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e86a"
+    },
+    "title": "Junior Information Security Officer",
+    "description": "Swiftmargalla Group is hiring a Junior Information Security Officer in Sialkot. You will work with Incident Response, Network Security, Linux and collaborate with a cyber security team. 0-1 years of experience required.",
+    "category": "Cyber Security",
+    "skillsRequired": [
+      "Incident Response",
+      "Network Security",
+      "Linux",
+      "Vulnerability Assessment",
+      "Python"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Hybrid",
+    "location": {
+      "city": "Sialkot",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "112000"
+      },
+      "max": {
+        "$numberInt": "140000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "0"
+      },
+      "max": {
+        "$numberInt": "1"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1743608909362"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1745077709362"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "36"
+      },
+      "views": {
+        "$numberInt": "565"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236c0"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e56f"
+    },
+    "company": {
+      "name": "Pakravi Technologies",
+      "industry": "E-commerce"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e56e"
+    },
+    "title": "Call Centre Agent",
+    "description": "Pakravi Technologies is hiring a Call Centre Agent in Lahore. You will work with English, Zendesk, CRM and collaborate with a customer support team. 1-3 years of experience required.",
+    "category": "Customer Support",
+    "skillsRequired": [
+      "English",
+      "Zendesk",
+      "CRM"
+    ],
+    "employmentType": "Internship",
+    "workMode": "Hybrid",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "20000"
+      },
+      "max": {
+        "$numberInt": "26000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "1"
+      },
+      "max": {
+        "$numberInt": "3"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1751190330818"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1754214330818"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "4"
+      },
+      "views": {
+        "$numberInt": "127"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236c1"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e5bf"
+    },
+    "company": {
+      "name": "Brightcode Works",
+      "industry": "Software House"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e5bd"
+    },
+    "title": "Junior HR Business Partner",
+    "description": "Brightcode Works is hiring a Junior HR Business Partner in Karachi. You will work with Recruitment, Labour Law, Employee Relations and collaborate with a human resources team. 0-3 years of experience required.",
+    "category": "Human Resources",
+    "skillsRequired": [
+      "Recruitment",
+      "Labour Law",
+      "Employee Relations",
+      "Payroll"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Remote",
+    "location": {
+      "city": "Remote",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "84000"
+      },
+      "max": {
+        "$numberInt": "119000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "0"
+      },
+      "max": {
+        "$numberInt": "3"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1748873391652"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1750601391652"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "2"
+      },
+      "views": {
+        "$numberInt": "156"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236c2"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e6c0"
+    },
+    "company": {
+      "name": "Softpak Works",
+      "industry": "Software House"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e6bf"
+    },
+    "title": "HR Business Partner",
+    "description": "Softpak Works is hiring a HR Business Partner in Lahore. You will work with Payroll, Excel, Labour Law and collaborate with a human resources team. 1-2 years of experience required.",
+    "category": "Human Resources",
+    "skillsRequired": [
+      "Payroll",
+      "Excel",
+      "Labour Law",
+      "Recruitment",
+      "Onboarding",
+      "Performance Management",
+      "HRIS"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "77000"
+      },
+      "max": {
+        "$numberInt": "107000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "1"
+      },
+      "max": {
+        "$numberInt": "2"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1742970596756"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1746858596756"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "1"
+      },
+      "views": {
+        "$numberInt": "109"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236c3"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e7e5"
+    },
+    "company": {
+      "name": "Softswift Innovations",
+      "industry": "Information Technology"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e7e3"
+    },
+    "title": "Senior Java Developer",
+    "description": "Softswift Innovations is hiring a Senior Java Developer in Karachi. You will work with Laravel, Java, Django and collaborate with a software development team. 5-8 years of experience required.",
+    "category": "Software Development",
+    "skillsRequired": [
+      "Laravel",
+      "Java",
+      "Django",
+      "C#",
+      "Flutter",
+      "Spring Boot",
+      "Python"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "243000"
+      },
+      "max": {
+        "$numberInt": "372000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "5"
+      },
+      "max": {
+        "$numberInt": "8"
+      }
+    },
+    "openings": {
+      "$numberInt": "2"
+    },
+    "status": "Open",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1794217736678"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1798019336678"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "2"
+      },
+      "views": {
+        "$numberInt": "206"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236c4"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e637"
+    },
+    "company": {
+      "name": "Smartcloud Systems",
+      "industry": "Information Technology"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e635"
+    },
+    "title": "Social Media Manager",
+    "description": "Smartcloud Systems is hiring a Social Media Manager in Lahore. You will work with Google Analytics, HubSpot, Copywriting and collaborate with a digital marketing team. 1-5 years of experience required.",
+    "category": "Digital Marketing",
+    "skillsRequired": [
+      "Google Analytics",
+      "HubSpot",
+      "Copywriting",
+      "Facebook Ads",
+      "Content Writing"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Remote",
+    "location": {
+      "city": "Remote",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "72000"
+      },
+      "max": {
+        "$numberInt": "109000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "1"
+      },
+      "max": {
+        "$numberInt": "5"
+      }
+    },
+    "openings": {
+      "$numberInt": "3"
+    },
+    "status": "Open",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1796164330736"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1798151530736"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "3"
+      },
+      "views": {
+        "$numberInt": "171"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236c5"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e7d6"
+    },
+    "company": {
+      "name": "Margallagreen Logic",
+      "industry": "Software House"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e7d4"
+    },
+    "title": "Java Developer",
+    "description": "Margallagreen Logic is hiring a Java Developer in Peshawar. You will work with Angular, TypeScript, Spring Boot and collaborate with a software development team. 2-3 years of experience required.",
+    "category": "Software Development",
+    "skillsRequired": [
+      "Angular",
+      "TypeScript",
+      "Spring Boot",
+      "MySQL",
+      "Python"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Hybrid",
+    "location": {
+      "city": "Peshawar",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "115000"
+      },
+      "max": {
+        "$numberInt": "162000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "2"
+      },
+      "max": {
+        "$numberInt": "3"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1751762572994"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1753058572994"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "1"
+      },
+      "views": {
+        "$numberInt": "64"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236c6"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e6f7"
+    },
+    "company": {
+      "name": "Dataravi Innovations",
+      "industry": "FMCG"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e6f6"
+    },
+    "title": "Payroll Officer",
+    "description": "Dataravi Innovations is hiring a Payroll Officer in Faisalabad. You will work with Labour Law, Training, HRIS and collaborate with a human resources team. 2-5 years of experience required.",
+    "category": "Human Resources",
+    "skillsRequired": [
+      "Labour Law",
+      "Training",
+      "HRIS"
+    ],
+    "employmentType": "Contract",
+    "workMode": "Remote",
+    "location": {
+      "city": "Remote",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "95000"
+      },
+      "max": {
+        "$numberInt": "122000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "2"
+      },
+      "max": {
+        "$numberInt": "5"
+      }
+    },
+    "openings": {
+      "$numberInt": "2"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1753159442774"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1756356242774"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "57"
+      },
+      "views": {
+        "$numberInt": "344"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236c7"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e64f"
+    },
+    "company": {
+      "name": "Netsoft Works",
+      "industry": "Information Technology"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e64e"
+    },
+    "title": "Senior Mobile App Developer",
+    "description": "Netsoft Works is hiring a Senior Mobile App Developer in Lahore. You will work with Flutter, Angular, PHP and collaborate with a software development team. 5-6 years of experience required.",
+    "category": "Software Development",
+    "skillsRequired": [
+      "Flutter",
+      "Angular",
+      "PHP",
+      "MySQL"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Remote",
+    "location": {
+      "city": "Remote",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "261000"
+      },
+      "max": {
+        "$numberInt": "390000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "5"
+      },
+      "max": {
+        "$numberInt": "6"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1794710444659"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1797129644659"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "0"
+      },
+      "views": {
+        "$numberInt": "79"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236c8"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e5e0"
+    },
+    "company": {
+      "name": "Datanova Logic",
+      "industry": "Software House"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e5df"
+    },
+    "title": "Junior UI/UX Designer",
+    "description": "Datanova Logic is hiring a Junior UI/UX Designer in Lahore. You will work with Photoshop, Wireframing, Design Systems and collaborate with a ui/ux design team. 0-2 years of experience required.",
+    "category": "UI/UX Design",
+    "skillsRequired": [
+      "Photoshop",
+      "Wireframing",
+      "Design Systems",
+      "Illustrator",
+      "HTML",
+      "Adobe XD"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "101000"
+      },
+      "max": {
+        "$numberInt": "160000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "0"
+      },
+      "max": {
+        "$numberInt": "2"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1755488212340"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1757302612340"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "1"
+      },
+      "views": {
+        "$numberInt": "56"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236c9"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e83e"
+    },
+    "company": {
+      "name": "Swiftindus Digital",
+      "industry": "Education"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e83d"
+    },
+    "title": "Junior Audit Associate",
+    "description": "Swiftindus Digital is hiring a Junior Audit Associate in Quetta. You will work with IFRS, Excel, Accounting and collaborate with a finance & accounting team. 0-3 years of experience required.",
+    "category": "Finance & Accounting",
+    "skillsRequired": [
+      "IFRS",
+      "Excel",
+      "Accounting"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Hybrid",
+    "location": {
+      "city": "Quetta",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "54000"
+      },
+      "max": {
+        "$numberInt": "78000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "0"
+      },
+      "max": {
+        "$numberInt": "3"
+      }
+    },
+    "openings": {
+      "$numberInt": "2"
+    },
+    "status": "Open",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1796840269042"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1799950669042"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "10"
+      },
+      "views": {
+        "$numberInt": "232"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236ca"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e537"
+    },
+    "company": {
+      "name": "Zetabright Labs",
+      "industry": "Software House"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e535"
+    },
+    "title": "Business Intelligence Analyst",
+    "description": "Zetabright Labs is hiring a Business Intelligence Analyst in Lahore. You will work with LLMs, NLP, SQL and collaborate with a data science & ai team. 1-5 years of experience required.",
+    "category": "Data Science & AI",
+    "skillsRequired": [
+      "LLMs",
+      "NLP",
+      "SQL",
+      "NumPy",
+      "Statistics"
+    ],
+    "employmentType": "Contract",
+    "workMode": "Hybrid",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "184000"
+      },
+      "max": {
+        "$numberInt": "249000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "1"
+      },
+      "max": {
+        "$numberInt": "5"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1768514689722"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1770847489722"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "4"
+      },
+      "views": {
+        "$numberInt": "62"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236cb"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e800"
+    },
+    "company": {
+      "name": "Crescentravi Global",
+      "industry": "Information Technology"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e7fd"
+    },
+    "title": "Junior Business Development Manager",
+    "description": "Crescentravi Global is hiring a Junior Business Development Manager in Karachi. You will work with Negotiation, Lead Generation, Communication and collaborate with a sales team. 0-3 years of experience required.",
+    "category": "Sales",
+    "skillsRequired": [
+      "Negotiation",
+      "Lead Generation",
+      "Communication",
+      "Market Research",
+      "B2B Sales",
+      "Excel"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "68000"
+      },
+      "max": {
+        "$numberInt": "90000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "0"
+      },
+      "max": {
+        "$numberInt": "3"
+      }
+    },
+    "openings": {
+      "$numberInt": "5"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1765884665047"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1768735865047"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "35"
+      },
+      "views": {
+        "$numberInt": "371"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236cc"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e842"
+    },
+    "company": {
+      "name": "Codedata Ventures",
+      "industry": "Banking & Finance"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e840"
+    },
+    "title": "Tax Consultant",
+    "description": "Codedata Ventures is hiring a Tax Consultant in Karachi. You will work with SAP, IFRS, Power BI and collaborate with a finance & accounting team. 1-2 years of experience required.",
+    "category": "Finance & Accounting",
+    "skillsRequired": [
+      "SAP",
+      "IFRS",
+      "Power BI",
+      "Budgeting",
+      "Taxation"
+    ],
+    "employmentType": "Contract",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "99000"
+      },
+      "max": {
+        "$numberInt": "139000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "1"
+      },
+      "max": {
+        "$numberInt": "2"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1773700752851"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1776551952851"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "2"
+      },
+      "views": {
+        "$numberInt": "109"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236cd"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e78f"
+    },
+    "company": {
+      "name": "Codenet Logic",
+      "industry": "Information Technology"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e78d"
+    },
+    "title": "Junior Customer Success Associate",
+    "description": "Codenet Logic is hiring a Junior Customer Success Associate in Multan. You will work with Zendesk, English, Excel and collaborate with a customer support team. 0-4 years of experience required.",
+    "category": "Customer Support",
+    "skillsRequired": [
+      "Zendesk",
+      "English",
+      "Excel",
+      "Problem Solving",
+      "Communication"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Remote",
+    "location": {
+      "city": "Remote",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "45000"
+      },
+      "max": {
+        "$numberInt": "57000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "0"
+      },
+      "max": {
+        "$numberInt": "4"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Draft",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1754712528472"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1757736528472"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "0"
+      },
+      "views": {
+        "$numberInt": "18"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236ce"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e7e7"
+    },
+    "company": {
+      "name": "Swiftravi Global",
+      "industry": "E-commerce"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e7e6"
+    },
+    "title": "Social Media Manager",
+    "description": "Swiftravi Global is hiring a Social Media Manager in Lahore. You will work with Google Analytics, SEO, Copywriting and collaborate with a digital marketing team. 1-2 years of experience required.",
+    "category": "Digital Marketing",
+    "skillsRequired": [
+      "Google Analytics",
+      "SEO",
+      "Copywriting"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Hybrid",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "91000"
+      },
+      "max": {
+        "$numberInt": "141000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "1"
+      },
+      "max": {
+        "$numberInt": "2"
+      }
+    },
+    "openings": {
+      "$numberInt": "2"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1745623795569"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1747178995569"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "2"
+      },
+      "views": {
+        "$numberInt": "138"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236cf"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e82d"
+    },
+    "company": {
+      "name": "Techmargalla Works",
+      "industry": "FMCG"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e82c"
+    },
+    "title": "Senior .NET Developer",
+    "description": "Techmargalla Works is hiring a Senior .NET Developer in Multan. You will work with Angular, Laravel, React and collaborate with a software development team. 8-9 years of experience required.",
+    "category": "Software Development",
+    "skillsRequired": [
+      "Angular",
+      "Laravel",
+      "React",
+      "PostgreSQL",
+      "GraphQL",
+      "PHP",
+      "Python"
+    ],
+    "employmentType": "Internship",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Multan",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "78000"
+      },
+      "max": {
+        "$numberInt": "115000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "8"
+      },
+      "max": {
+        "$numberInt": "9"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1760552074888"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1764440074888"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "34"
+      },
+      "views": {
+        "$numberInt": "448"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236d0"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e703"
+    },
+    "company": {
+      "name": "Pakcrescent Innovations",
+      "industry": "Banking & Finance"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e701"
+    },
+    "title": "DevOps Engineer",
+    "description": "Pakcrescent Innovations is hiring a DevOps Engineer in Karachi. You will work with Git, GCP, Prometheus and collaborate with a devops & cloud team. 2-6 years of experience required.",
+    "category": "DevOps & Cloud",
+    "skillsRequired": [
+      "Git",
+      "GCP",
+      "Prometheus",
+      "Azure",
+      "AWS"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "262000"
+      },
+      "max": {
+        "$numberInt": "400000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "2"
+      },
+      "max": {
+        "$numberInt": "6"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1748359882098"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1751383882098"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "49"
+      },
+      "views": {
+        "$numberInt": "370"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236d1"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e5c4"
+    },
+    "company": {
+      "name": "Brightbright Digital",
+      "industry": "Textile"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e5c0"
+    },
+    "title": "Machine Learning Engineer",
+    "description": "Brightbright Digital is hiring a Machine Learning Engineer in Lahore. You will work with NumPy, Deep Learning, NLP and collaborate with a data science & ai team. 1-5 years of experience required.",
+    "category": "Data Science & AI",
+    "skillsRequired": [
+      "NumPy",
+      "Deep Learning",
+      "NLP",
+      "Computer Vision"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "156000"
+      },
+      "max": {
+        "$numberInt": "233000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "1"
+      },
+      "max": {
+        "$numberInt": "5"
+      }
+    },
+    "openings": {
+      "$numberInt": "2"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1747544768539"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1749531968539"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "13"
+      },
+      "views": {
+        "$numberInt": "237"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236d2"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e5ab"
+    },
+    "company": {
+      "name": "Raviprime Consulting",
+      "industry": "Software House"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e5a9"
+    },
+    "title": "Audit Associate",
+    "description": "Raviprime Consulting is hiring a Audit Associate in Islamabad. You will work with Financial Reporting, Accounting, Power BI and collaborate with a finance & accounting team. 1-4 years of experience required.",
+    "category": "Finance & Accounting",
+    "skillsRequired": [
+      "Financial Reporting",
+      "Accounting",
+      "Power BI",
+      "Taxation",
+      "SAP",
+      "QuickBooks"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Hybrid",
+    "location": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "123000"
+      },
+      "max": {
+        "$numberInt": "161000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "1"
+      },
+      "max": {
+        "$numberInt": "4"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1781726786647"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1784750786647"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "23"
+      },
+      "views": {
+        "$numberInt": "187"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236d3"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e771"
+    },
+    "company": {
+      "name": "Swiftcrescent Logic",
+      "industry": "Information Technology"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e770"
+    },
+    "title": "Junior Graphic Designer",
+    "description": "Swiftcrescent Logic is hiring a Junior Graphic Designer in Islamabad. You will work with Design Systems, Wireframing, Illustrator and collaborate with a ui/ux design team. 0-2 years of experience required.",
+    "category": "UI/UX Design",
+    "skillsRequired": [
+      "Design Systems",
+      "Wireframing",
+      "Illustrator"
+    ],
+    "employmentType": "Contract",
+    "workMode": "Hybrid",
+    "location": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "100000"
+      },
+      "max": {
+        "$numberInt": "160000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "0"
+      },
+      "max": {
+        "$numberInt": "2"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1746791228458"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1748778428458"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "7"
+      },
+      "views": {
+        "$numberInt": "181"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236d4"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e82d"
+    },
+    "company": {
+      "name": "Techmargalla Works",
+      "industry": "FMCG"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e82c"
+    },
+    "title": "Junior Site Reliability Engineer",
+    "description": "Techmargalla Works is hiring a Junior Site Reliability Engineer in Karachi. You will work with Jenkins, Azure, Bash and collaborate with a devops & cloud team. 0-1 years of experience required.",
+    "category": "DevOps & Cloud",
+    "skillsRequired": [
+      "Jenkins",
+      "Azure",
+      "Bash",
+      "Ansible"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "185000"
+      },
+      "max": {
+        "$numberInt": "275000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "0"
+      },
+      "max": {
+        "$numberInt": "1"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1745314063365"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1749202063365"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "31"
+      },
+      "views": {
+        "$numberInt": "451"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236d5"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e839"
+    },
+    "company": {
+      "name": "Smarttech Systems",
+      "industry": "Textile"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e836"
+    },
+    "title": "Junior Audit Associate",
+    "description": "Smarttech Systems is hiring a Junior Audit Associate in Lahore. You will work with Excel, Power BI, IFRS and collaborate with a finance & accounting team. 0-1 years of experience required.",
+    "category": "Finance & Accounting",
+    "skillsRequired": [
+      "Excel",
+      "Power BI",
+      "IFRS",
+      "Taxation"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "82000"
+      },
+      "max": {
+        "$numberInt": "119000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "0"
+      },
+      "max": {
+        "$numberInt": "1"
+      }
+    },
+    "openings": {
+      "$numberInt": "2"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1735806524395"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1739348924395"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "39"
+      },
+      "views": {
+        "$numberInt": "493"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236d6"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e665"
+    },
+    "company": {
+      "name": "Crescentnet Logic",
+      "industry": "Software House"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e663"
+    },
+    "title": "Senior Data Analyst",
+    "description": "Crescentnet Logic is hiring a Senior Data Analyst in Faisalabad. You will work with NLP, Statistics, Data Visualization and collaborate with a data science & ai team. 5-7 years of experience required.",
+    "category": "Data Science & AI",
+    "skillsRequired": [
+      "NLP",
+      "Statistics",
+      "Data Visualization",
+      "Spark",
+      "Python",
+      "Power BI",
+      "Scikit-learn"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Faisalabad",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "245000"
+      },
+      "max": {
+        "$numberInt": "373000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "5"
+      },
+      "max": {
+        "$numberInt": "7"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1751201018402"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1754916218402"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "0"
+      },
+      "views": {
+        "$numberInt": "127"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236d7"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e67d"
+    },
+    "company": {
+      "name": "Margallasmart Consulting",
+      "industry": "Information Technology"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e67c"
+    },
+    "title": "Accountant",
+    "description": "Margallasmart Consulting is hiring a Accountant in Karachi. You will work with Taxation, Financial Reporting, Power BI and collaborate with a finance & accounting team. 2-3 years of experience required.",
+    "category": "Finance & Accounting",
+    "skillsRequired": [
+      "Taxation",
+      "Financial Reporting",
+      "Power BI",
+      "QuickBooks",
+      "SAP",
+      "Budgeting",
+      "Accounting"
+    ],
+    "employmentType": "Part-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "126000"
+      },
+      "max": {
+        "$numberInt": "165000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "2"
+      },
+      "max": {
+        "$numberInt": "3"
+      }
+    },
+    "openings": {
+      "$numberInt": "2"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1748421569244"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1751445569244"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "1"
+      },
+      "views": {
+        "$numberInt": "148"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236d8"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e5c4"
+    },
+    "company": {
+      "name": "Brightbright Digital",
+      "industry": "Textile"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e5c3"
+    },
+    "title": "Junior DevOps Engineer",
+    "description": "Brightbright Digital is hiring a Junior DevOps Engineer in Lahore. You will work with CI/CD, Azure, AWS and collaborate with a devops & cloud team. 0-4 years of experience required.",
+    "category": "DevOps & Cloud",
+    "skillsRequired": [
+      "CI/CD",
+      "Azure",
+      "AWS",
+      "Bash",
+      "Git"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Hybrid",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "129000"
+      },
+      "max": {
+        "$numberInt": "183000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "0"
+      },
+      "max": {
+        "$numberInt": "4"
+      }
+    },
+    "openings": {
+      "$numberInt": "2"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1768984337119"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1771835537119"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "27"
+      },
+      "views": {
+        "$numberInt": "472"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236d9"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e766"
+    },
+    "company": {
+      "name": "Pakgreen Consulting",
+      "industry": "E-commerce"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e762"
+    },
+    "title": "Junior Computer Vision Engineer",
+    "description": "Pakgreen Consulting is hiring a Junior Computer Vision Engineer in Islamabad. You will work with Computer Vision, Data Visualization, Machine Learning and collaborate with a data science & ai team. 0-1 years of experience required.",
+    "category": "Data Science & AI",
+    "skillsRequired": [
+      "Computer Vision",
+      "Data Visualization",
+      "Machine Learning",
+      "Pandas",
+      "LLMs"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Hybrid",
+    "location": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "182000"
+      },
+      "max": {
+        "$numberInt": "231000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "0"
+      },
+      "max": {
+        "$numberInt": "1"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1790094062960"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1792081262960"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "2"
+      },
+      "views": {
+        "$numberInt": "182"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236da"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e5fe"
+    },
+    "company": {
+      "name": "Codenova Logic",
+      "industry": "E-commerce"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e5fd"
+    },
+    "title": "Senior Sales Executive",
+    "description": "Codenova Logic is hiring a Senior Sales Executive in Rawalpindi. You will work with Salesforce, Negotiation, Excel and collaborate with a sales team. 8-10 years of experience required.",
+    "category": "Sales",
+    "skillsRequired": [
+      "Salesforce",
+      "Negotiation",
+      "Excel"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Remote",
+    "location": {
+      "city": "Remote",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "157000"
+      },
+      "max": {
+        "$numberInt": "224000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "8"
+      },
+      "max": {
+        "$numberInt": "10"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1737148574037"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1739740574037"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "2"
+      },
+      "views": {
+        "$numberInt": "48"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236db"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e6f9"
+    },
+    "company": {
+      "name": "Datacrescent Consulting",
+      "industry": "Information Technology"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e6f8"
+    },
+    "title": "Talent Acquisition Specialist",
+    "description": "Datacrescent Consulting is hiring a Talent Acquisition Specialist in Karachi. You will work with Employee Relations, Payroll, HRIS and collaborate with a human resources team. 2-4 years of experience required.",
+    "category": "Human Resources",
+    "skillsRequired": [
+      "Employee Relations",
+      "Payroll",
+      "HRIS"
+    ],
+    "employmentType": "Contract",
+    "workMode": "Remote",
+    "location": {
+      "city": "Remote",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "104000"
+      },
+      "max": {
+        "$numberInt": "158000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "2"
+      },
+      "max": {
+        "$numberInt": "4"
+      }
+    },
+    "openings": {
+      "$numberInt": "2"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1785669303094"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1788779703094"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "6"
+      },
+      "views": {
+        "$numberInt": "59"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236dc"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e7fc"
+    },
+    "company": {
+      "name": "Indusswift Digital",
+      "industry": "Information Technology"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e7fb"
+    },
+    "title": "Call Centre Agent",
+    "description": "Indusswift Digital is hiring a Call Centre Agent in Islamabad. You will work with Communication, Zendesk, CRM and collaborate with a customer support team. 2-3 years of experience required.",
+    "category": "Customer Support",
+    "skillsRequired": [
+      "Communication",
+      "Zendesk",
+      "CRM"
+    ],
+    "employmentType": "Internship",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "28000"
+      },
+      "max": {
+        "$numberInt": "35000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "2"
+      },
+      "max": {
+        "$numberInt": "3"
+      }
+    },
+    "openings": {
+      "$numberInt": "3"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1762797363035"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1764352563035"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "15"
+      },
+      "views": {
+        "$numberInt": "177"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236dd"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e895"
+    },
+    "company": {
+      "name": "Novaorbit Labs",
+      "industry": "Software House"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e893"
+    },
+    "title": "Senior Sales Executive",
+    "description": "Novaorbit Labs is hiring a Senior Sales Executive in Lahore. You will work with B2B Sales, Negotiation, Cold Calling and collaborate with a sales team. 5-9 years of experience required.",
+    "category": "Sales",
+    "skillsRequired": [
+      "B2B Sales",
+      "Negotiation",
+      "Cold Calling",
+      "CRM"
+    ],
+    "employmentType": "Internship",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "34000"
+      },
+      "max": {
+        "$numberInt": "48000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "5"
+      },
+      "max": {
+        "$numberInt": "9"
+      }
+    },
+    "openings": {
+      "$numberInt": "3"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1760545901110"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1761928301110"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "3"
+      },
+      "views": {
+        "$numberInt": "145"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236de"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e645"
+    },
+    "company": {
+      "name": "Techsmart Consulting",
+      "industry": "E-commerce"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e644"
+    },
+    "title": "Mobile App Developer",
+    "description": "Techsmart Consulting is hiring a Mobile App Developer in Karachi. You will work with .NET, PostgreSQL, Spring Boot and collaborate with a software development team. 2-6 years of experience required.",
+    "category": "Software Development",
+    "skillsRequired": [
+      ".NET",
+      "PostgreSQL",
+      "Spring Boot",
+      "MySQL",
+      "React"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "161000"
+      },
+      "max": {
+        "$numberInt": "225000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "2"
+      },
+      "max": {
+        "$numberInt": "6"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1765732903110"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1767460903110"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "52"
+      },
+      "views": {
+        "$numberInt": "550"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236df"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e672"
+    },
+    "company": {
+      "name": "Zetacrescent Technologies",
+      "industry": "Information Technology"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e66f"
+    },
+    "title": "Junior Business Development Manager",
+    "description": "Zetacrescent Technologies is hiring a Junior Business Development Manager in Islamabad. You will work with Negotiation, Salesforce, Market Research and collaborate with a sales team. 0-1 years of experience required.",
+    "category": "Sales",
+    "skillsRequired": [
+      "Negotiation",
+      "Salesforce",
+      "Market Research"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Hybrid",
+    "location": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "65000"
+      },
+      "max": {
+        "$numberInt": "101000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "0"
+      },
+      "max": {
+        "$numberInt": "1"
+      }
+    },
+    "openings": {
+      "$numberInt": "5"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1793748695851"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1794958295851"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "4"
+      },
+      "views": {
+        "$numberInt": "69"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236e0"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e68c"
+    },
+    "company": {
+      "name": "Apexswift Logic",
+      "industry": "Information Technology"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e68b"
+    },
+    "title": "Senior Java Developer",
+    "description": "Apexswift Logic is hiring a Senior Java Developer in Multan. You will work with Laravel, Angular, PHP and collaborate with a software development team. 5-9 years of experience required.",
+    "category": "Software Development",
+    "skillsRequired": [
+      "Laravel",
+      "Angular",
+      "PHP",
+      "Node.js",
+      "Python",
+      "C#",
+      "JavaScript"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Hybrid",
+    "location": {
+      "city": "Multan",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "223000"
+      },
+      "max": {
+        "$numberInt": "349000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "5"
+      },
+      "max": {
+        "$numberInt": "9"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1741703723139"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1744727723139"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "1"
+      },
+      "views": {
+        "$numberInt": "88"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236e1"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e5d8"
+    },
+    "company": {
+      "name": "Swiftpak Logic",
+      "industry": "Software House"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e5d6"
+    },
+    "title": "Senior Data Analyst",
+    "description": "Swiftpak Logic is hiring a Senior Data Analyst in Lahore. You will work with Data Visualization, NumPy, Pandas and collaborate with a data science & ai team. 5-9 years of experience required.",
+    "category": "Data Science & AI",
+    "skillsRequired": [
+      "Data Visualization",
+      "NumPy",
+      "Pandas",
+      "MongoDB",
+      "Power BI",
+      "TensorFlow"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "257000"
+      },
+      "max": {
+        "$numberInt": "353000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "5"
+      },
+      "max": {
+        "$numberInt": "9"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1769697917648"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1773153917648"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "4"
+      },
+      "views": {
+        "$numberInt": "222"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236e2"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e61b"
+    },
+    "company": {
+      "name": "Novaorbit Solutions",
+      "industry": "Healthcare"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e619"
+    },
+    "title": "Senior Social Media Manager",
+    "description": "Novaorbit Solutions is hiring a Senior Social Media Manager in Peshawar. You will work with Facebook Ads, Copywriting, Email Marketing and collaborate with a digital marketing team. 5-8 years of experience required.",
+    "category": "Digital Marketing",
+    "skillsRequired": [
+      "Facebook Ads",
+      "Copywriting",
+      "Email Marketing",
+      "Social Media",
+      "SEO",
+      "Canva"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Peshawar",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "117000"
+      },
+      "max": {
+        "$numberInt": "150000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "5"
+      },
+      "max": {
+        "$numberInt": "8"
+      }
+    },
+    "openings": {
+      "$numberInt": "5"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1764582686260"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1766051486260"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "14"
+      },
+      "views": {
+        "$numberInt": "311"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236e3"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e5a7"
+    },
+    "company": {
+      "name": "Smartcode Group",
+      "industry": "Healthcare"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e5a4"
+    },
+    "title": "NLP Engineer",
+    "description": "Smartcode Group is hiring a NLP Engineer in Karachi. You will work with SQL, MongoDB, Deep Learning and collaborate with a data science & ai team. 1-4 years of experience required.",
+    "category": "Data Science & AI",
+    "skillsRequired": [
+      "SQL",
+      "MongoDB",
+      "Deep Learning",
+      "Power BI",
+      "Python",
+      "NLP"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "176000"
+      },
+      "max": {
+        "$numberInt": "272000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "1"
+      },
+      "max": {
+        "$numberInt": "4"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1794086182452"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1796764582452"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "12"
+      },
+      "views": {
+        "$numberInt": "182"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236e4"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e79a"
+    },
+    "company": {
+      "name": "Netsoft Logic",
+      "industry": "Software House"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e798"
+    },
+    "title": "Penetration Tester",
+    "description": "Netsoft Logic is hiring a Penetration Tester in Lahore. You will work with Vulnerability Assessment, Penetration Testing, SOC and collaborate with a cyber security team. 2-5 years of experience required.",
+    "category": "Cyber Security",
+    "skillsRequired": [
+      "Vulnerability Assessment",
+      "Penetration Testing",
+      "SOC",
+      "Network Security",
+      "Python",
+      "Cloud Security",
+      "ISO 27001"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "217000"
+      },
+      "max": {
+        "$numberInt": "290000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "2"
+      },
+      "max": {
+        "$numberInt": "5"
+      }
+    },
+    "openings": {
+      "$numberInt": "5"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1778224233076"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1780038633076"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "4"
+      },
+      "views": {
+        "$numberInt": "207"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236e5"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e839"
+    },
+    "company": {
+      "name": "Smarttech Systems",
+      "industry": "Textile"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e838"
+    },
+    "title": "NLP Engineer",
+    "description": "Smarttech Systems is hiring a NLP Engineer in Multan. You will work with NLP, Power BI, Deep Learning and collaborate with a data science & ai team. 2-6 years of experience required.",
+    "category": "Data Science & AI",
+    "skillsRequired": [
+      "NLP",
+      "Power BI",
+      "Deep Learning",
+      "Spark",
+      "NumPy",
+      "Statistics"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Remote",
+    "location": {
+      "city": "Remote",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "165000"
+      },
+      "max": {
+        "$numberInt": "254000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "2"
+      },
+      "max": {
+        "$numberInt": "6"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1749755777263"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1752779777263"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "2"
+      },
+      "views": {
+        "$numberInt": "107"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236e6"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e786"
+    },
+    "company": {
+      "name": "Vertexcloud Group",
+      "industry": "Information Technology"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e784"
+    },
+    "title": "Call Centre Agent",
+    "description": "Vertexcloud Group is hiring a Call Centre Agent in Lahore. You will work with English, Problem Solving, CRM and collaborate with a customer support team. 2-4 years of experience required.",
+    "category": "Customer Support",
+    "skillsRequired": [
+      "English",
+      "Problem Solving",
+      "CRM"
+    ],
+    "employmentType": "Internship",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "21000"
+      },
+      "max": {
+        "$numberInt": "31000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "2"
+      },
+      "max": {
+        "$numberInt": "4"
+      }
+    },
+    "openings": {
+      "$numberInt": "2"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1751579225673"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1754084825673"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "28"
+      },
+      "views": {
+        "$numberInt": "263"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236e7"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e793"
+    },
+    "company": {
+      "name": "Netindus Ventures",
+      "industry": "Information Technology"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e791"
+    },
+    "title": "Platform Engineer",
+    "description": "Netindus Ventures is hiring a Platform Engineer in Karachi. You will work with Azure, Python, Jenkins and collaborate with a devops & cloud team. 1-2 years of experience required.",
+    "category": "DevOps & Cloud",
+    "skillsRequired": [
+      "Azure",
+      "Python",
+      "Jenkins"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Hybrid",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "226000"
+      },
+      "max": {
+        "$numberInt": "359000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "1"
+      },
+      "max": {
+        "$numberInt": "2"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1761485331763"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1764595731763"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "9"
+      },
+      "views": {
+        "$numberInt": "143"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236e8"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e6a1"
+    },
+    "company": {
+      "name": "Margallacode Global",
+      "industry": "Healthcare"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e69d"
+    },
+    "title": "Junior Financial Analyst",
+    "description": "Margallacode Global is hiring a Junior Financial Analyst in Lahore. You will work with SAP, Financial Reporting, Budgeting and collaborate with a finance & accounting team. 0-4 years of experience required.",
+    "category": "Finance & Accounting",
+    "skillsRequired": [
+      "SAP",
+      "Financial Reporting",
+      "Budgeting",
+      "Excel",
+      "QuickBooks",
+      "Accounting"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Hybrid",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "86000"
+      },
+      "max": {
+        "$numberInt": "132000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "0"
+      },
+      "max": {
+        "$numberInt": "4"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1784430085882"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1785985285882"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "24"
+      },
+      "views": {
+        "$numberInt": "418"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236e9"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e595"
+    },
+    "company": {
+      "name": "Netprime Innovations",
+      "industry": "Information Technology"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e593"
+    },
+    "title": ".NET Developer",
+    "description": "Netprime Innovations is hiring a .NET Developer in Islamabad. You will work with Java, Spring Boot, TypeScript and collaborate with a software development team. 3-4 years of experience required.",
+    "category": "Software Development",
+    "skillsRequired": [
+      "Java",
+      "Spring Boot",
+      "TypeScript",
+      "MongoDB",
+      "Node.js"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "231000"
+      },
+      "max": {
+        "$numberInt": "309000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "3"
+      },
+      "max": {
+        "$numberInt": "4"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1740060304173"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1743429904173"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "31"
+      },
+      "views": {
+        "$numberInt": "309"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236ea"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e70b"
+    },
+    "company": {
+      "name": "Techblue Systems",
+      "industry": "Banking & Finance"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e709"
+    },
+    "title": "Mobile App Developer",
+    "description": "Techblue Systems is hiring a Mobile App Developer in Karachi. You will work with PostgreSQL, Java, Django and collaborate with a software development team. 1-5 years of experience required.",
+    "category": "Software Development",
+    "skillsRequired": [
+      "PostgreSQL",
+      "Java",
+      "Django",
+      "GraphQL",
+      "Laravel",
+      "Node.js"
+    ],
+    "employmentType": "Internship",
+    "workMode": "Remote",
+    "location": {
+      "city": "Remote",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "47000"
+      },
+      "max": {
+        "$numberInt": "65000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "1"
+      },
+      "max": {
+        "$numberInt": "5"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1761397336307"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1762693336307"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "2"
+      },
+      "views": {
+        "$numberInt": "53"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236eb"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e73a"
+    },
+    "company": {
+      "name": "Netswift Ventures",
+      "industry": "Healthcare"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e737"
+    },
+    "title": "Penetration Tester",
+    "description": "Netswift Ventures is hiring a Penetration Tester in Lahore. You will work with Python, Network Security, Linux and collaborate with a cyber security team. 2-3 years of experience required.",
+    "category": "Cyber Security",
+    "skillsRequired": [
+      "Python",
+      "Network Security",
+      "Linux",
+      "SOC",
+      "SIEM",
+      "Cloud Security",
+      "Vulnerability Assessment"
+    ],
+    "employmentType": "Contract",
+    "workMode": "Hybrid",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "202000"
+      },
+      "max": {
+        "$numberInt": "292000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "2"
+      },
+      "max": {
+        "$numberInt": "3"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1756838796867"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1760035596867"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "2"
+      },
+      "views": {
+        "$numberInt": "205"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236ec"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e59f"
+    },
+    "company": {
+      "name": "Crescentcloud Group",
+      "industry": "Software House"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e59d"
+    },
+    "title": "Senior Frontend Developer",
+    "description": "Crescentcloud Group is hiring a Senior Frontend Developer in Karachi. You will work with C#, JavaScript, Spring Boot and collaborate with a software development team. 8-11 years of experience required.",
+    "category": "Software Development",
+    "skillsRequired": [
+      "C#",
+      "JavaScript",
+      "Spring Boot"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "364000"
+      },
+      "max": {
+        "$numberInt": "474000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "8"
+      },
+      "max": {
+        "$numberInt": "11"
+      }
+    },
+    "openings": {
+      "$numberInt": "3"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1743040596209"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1746237396209"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "11"
+      },
+      "views": {
+        "$numberInt": "149"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236ed"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e5f8"
+    },
+    "company": {
+      "name": "Indusinfo Consulting",
+      "industry": "Telecom"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e5f5"
+    },
+    "title": "Senior Talent Acquisition Specialist",
+    "description": "Indusinfo Consulting is hiring a Senior Talent Acquisition Specialist in Rawalpindi. You will work with Labour Law, Payroll, Excel and collaborate with a human resources team. 5-7 years of experience required.",
+    "category": "Human Resources",
+    "skillsRequired": [
+      "Labour Law",
+      "Payroll",
+      "Excel",
+      "Recruitment"
+    ],
+    "employmentType": "Contract",
+    "workMode": "Hybrid",
+    "location": {
+      "city": "Rawalpindi",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "131000"
+      },
+      "max": {
+        "$numberInt": "167000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "5"
+      },
+      "max": {
+        "$numberInt": "7"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1775497195617"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1778434795617"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "52"
+      },
+      "views": {
+        "$numberInt": "703"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236ee"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e76b"
+    },
+    "company": {
+      "name": "Crescentzeta Solutions",
+      "industry": "Information Technology"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e767"
+    },
+    "title": "Junior AI Engineer",
+    "description": "Crescentzeta Solutions is hiring a Junior AI Engineer in Karachi. You will work with Statistics, PyTorch, TensorFlow and collaborate with a data science & ai team. 0-4 years of experience required.",
+    "category": "Data Science & AI",
+    "skillsRequired": [
+      "Statistics",
+      "PyTorch",
+      "TensorFlow",
+      "Python",
+      "NumPy"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Hybrid",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "168000"
+      },
+      "max": {
+        "$numberInt": "244000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "0"
+      },
+      "max": {
+        "$numberInt": "4"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1763136028510"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1765555228510"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "15"
+      },
+      "views": {
+        "$numberInt": "278"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236ef"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e56d"
+    },
+    "company": {
+      "name": "Softcrescent Innovations",
+      "industry": "Textile"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e56a"
+    },
+    "title": "Junior Financial Analyst",
+    "description": "Softcrescent Innovations is hiring a Junior Financial Analyst in Karachi. You will work with Financial Reporting, Excel, QuickBooks and collaborate with a finance & accounting team. 0-3 years of experience required.",
+    "category": "Finance & Accounting",
+    "skillsRequired": [
+      "Financial Reporting",
+      "Excel",
+      "QuickBooks",
+      "Taxation",
+      "Auditing"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "98000"
+      },
+      "max": {
+        "$numberInt": "132000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "0"
+      },
+      "max": {
+        "$numberInt": "3"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1785894725521"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1789696325521"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "52"
+      },
+      "views": {
+        "$numberInt": "457"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4a951f95aa36e236f0"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e5c4"
+    },
+    "company": {
+      "name": "Brightbright Digital",
+      "industry": "Textile"
+    },
+    "postedBy": {
+      "$oid": "6b294a48951f95aa36e1e5c2"
+    },
+    "title": "Junior Machine Learning Engineer",
+    "description": "Brightbright Digital is hiring a Junior Machine Learning Engineer in Lahore. You will work with Scikit-learn, TensorFlow, LLMs and collaborate with a data science & ai team. 0-1 years of experience required.",
+    "category": "Data Science & AI",
+    "skillsRequired": [
+      "Scikit-learn",
+      "TensorFlow",
+      "LLMs",
+      "Spark"
+    ],
+    "employmentType": "Full-time",
+    "workMode": "Onsite",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "salary": {
+      "min": {
+        "$numberInt": "145000"
+      },
+      "max": {
+        "$numberInt": "226000"
+      },
+      "currency": "PKR"
+    },
+    "experienceRequired": {
+      "min": {
+        "$numberInt": "0"
+      },
+      "max": {
+        "$numberInt": "1"
+      }
+    },
+    "openings": {
+      "$numberInt": "1"
+    },
+    "status": "Closed",
+    "postedAt": {
+      "$date": {
+        "$numberLong": "1770429717730"
+      }
+    },
+    "deadline": {
+      "$date": {
+        "$numberLong": "1774317717730"
+      }
+    },
+    "stats": {
+      "applications": {
+        "$numberInt": "50"
+      },
+      "views": {
+        "$numberInt": "512"
+      }
+    }
+  }
+]

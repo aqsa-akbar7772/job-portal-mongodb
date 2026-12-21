@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1740" height="836" viewBox="0 0 1740 836" font-family="Inter, DejaVu Sans, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="many" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto"><path d="M11,6 L1,1 M11,6 L1,11 M11,6 L1,6" stroke="#333" stroke-width="1.3" fill="none"/></marker><marker id="one" viewBox="0 0 12 12" refX="1" refY="6" markerWidth="12" markerHeight="12" orient="auto"><path d="M4,1 L4,11 M7,1 L7,11" stroke="#333" stroke-width="1.3"/></marker></defs>
+<path d="M420,100 L680,100" fill="none" stroke="#333" stroke-width="1.5"  marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M870.0,420 L870.0,530" fill="none" stroke="#333" stroke-width="1.5"  marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M420,680 L680,680" fill="none" stroke="#333" stroke-width="1.5"  marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M1060,590 L1320,590" fill="none" stroke="#333" stroke-width="1.5"  marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M420,247 L550,247 L550,570 L680,570" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="6 4" marker-start="url(#one)" marker-end="url(#many)"/>
+<rect x="40" y="40" width="380" height="247" rx="6" fill="#ffffff" stroke="#555" stroke-width="1.2"/>
+<path d="M40,70 V46 Q40,40 46,40 H414 Q420,40 420,46 V70 Z" fill="#dae8fc" stroke="#555" stroke-width="1.2"/>
+<text x="230.0" y="60" text-anchor="middle" font-size="15" font-weight="700" fill="#222">companies</text>
+<text x="48" y="84" font-size="11.5" fill="#222"><tspan font-weight="700">_id</tspan><tspan fill="#555"> : ObjectId</tspan></text>
+<text x="412" y="84" text-anchor="end" font-size="11" font-weight="700" fill="#b85450">[PK]</text>
+<rect x="41" y="89" width="378" height="19" fill="#fafafa"/>
+<text x="48" y="103" font-size="11.5" fill="#222"><tspan font-weight="700">name</tspan><tspan fill="#555"> : string</tspan></text>
+<text x="48" y="122" font-size="11.5" fill="#222"><tspan font-weight="700">registrationNo</tspan><tspan fill="#555"> : string  SECP-######</tspan></text>
+<text x="412" y="122" text-anchor="end" font-size="11" font-weight="700" fill="#9673a6">[UQ]</text>
+<rect x="41" y="127" width="378" height="19" fill="#fafafa"/>
+<text x="48" y="141" font-size="11.5" fill="#222"><tspan font-weight="700">industry</tspan><tspan fill="#555"> : string</tspan></text>
+<text x="48" y="160" font-size="11.5" fill="#222"><tspan font-weight="700">size</tspan><tspan fill="#555"> : enum</tspan></text>
+<rect x="41" y="165" width="378" height="19" fill="#fafafa"/>
+<text x="48" y="179" font-size="11.5" fill="#222"><tspan font-weight="700">website</tspan><tspan fill="#555"> : string</tspan></text>
+<text x="48" y="198" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">headquarters</tspan><tspan fill="#555"> : { city, country }</tspan></text>
+<text x="412" y="198" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<rect x="41" y="203" width="378" height="19" fill="#fafafa"/>
+<text x="48" y="217" font-size="11.5" fill="#222"><tspan font-weight="700">verified</tspan><tspan fill="#555"> : bool</tspan></text>
+<text x="48" y="236" font-size="11.5" fill="#222"><tspan font-weight="700">rating</tspan><tspan fill="#555"> : double 0–5</tspan></text>
+<rect x="41" y="241" width="378" height="19" fill="#fafafa"/>
+<text x="48" y="255" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">recruiters[ ]</tspan><tspan fill="#555"> : { recruiterId, name, email, designation }  ≤25</tspan></text>
+<text x="412" y="255" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<text x="48" y="274" font-size="11.5" fill="#222"><tspan font-weight="700">createdAt</tspan><tspan fill="#555"> : date</tspan></text>
+<rect x="680" y="40" width="380" height="380" rx="6" fill="#ffffff" stroke="#555" stroke-width="1.2"/>
+<path d="M680,70 V46 Q680,40 686,40 H1054 Q1060,40 1060,46 V70 Z" fill="#d5e8d4" stroke="#555" stroke-width="1.2"/>
+<text x="870.0" y="60" text-anchor="middle" font-size="15" font-weight="700" fill="#222">jobs</text>
+<text x="688" y="84" font-size="11.5" fill="#222"><tspan font-weight="700">_id</tspan><tspan fill="#555"> : ObjectId</tspan></text>
+<text x="1052" y="84" text-anchor="end" font-size="11" font-weight="700" fill="#b85450">[PK]</text>
+<rect x="681" y="89" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="103" font-size="11.5" fill="#222"><tspan font-weight="700">companyId</tspan><tspan fill="#555"> : ObjectId → companies</tspan></text>
+<text x="1052" y="103" text-anchor="end" font-size="11" font-weight="700" fill="#6c8ebf">[FK]</text>
+<text x="688" y="122" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">company</tspan><tspan fill="#555"> : { name, industry }  snapshot</tspan></text>
+<text x="1052" y="122" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<rect x="681" y="127" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="141" font-size="11.5" fill="#222"><tspan font-weight="700">postedBy</tspan><tspan fill="#555"> : ObjectId → companies.recruiters</tspan></text>
+<text x="1052" y="141" text-anchor="end" font-size="11" font-weight="700" fill="#6c8ebf">[FK]</text>
+<text x="688" y="160" font-size="11.5" fill="#222"><tspan font-weight="700">title</tspan><tspan fill="#555"> : string</tspan></text>
+<rect x="681" y="165" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="179" font-size="11.5" fill="#222"><tspan font-weight="700">description</tspan><tspan fill="#555"> : string</tspan></text>
+<text x="688" y="198" font-size="11.5" fill="#222"><tspan font-weight="700">category</tspan><tspan fill="#555"> : enum (10)</tspan></text>
+<rect x="681" y="203" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="217" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">skillsRequired[ ]</tspan><tspan fill="#555"> : string, unique items</tspan></text>
+<text x="1052" y="217" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<text x="688" y="236" font-size="11.5" fill="#222"><tspan font-weight="700">employmentType</tspan><tspan fill="#555"> : enum</tspan></text>
+<rect x="681" y="241" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="255" font-size="11.5" fill="#222"><tspan font-weight="700">workMode</tspan><tspan fill="#555"> : enum Onsite/Remote/Hybrid</tspan></text>
+<text x="688" y="274" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">location</tspan><tspan fill="#555"> : { city, country }</tspan></text>
+<text x="1052" y="274" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<rect x="681" y="279" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="293" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">salary</tspan><tspan fill="#555"> : { min ≤ max, currency }</tspan></text>
+<text x="1052" y="293" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<text x="688" y="312" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">experienceRequired</tspan><tspan fill="#555"> : { min ≤ max }</tspan></text>
+<text x="1052" y="312" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<rect x="681" y="317" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="331" font-size="11.5" fill="#222"><tspan font-weight="700">openings</tspan><tspan fill="#555"> : int 1–500</tspan></text>
+<text x="688" y="350" font-size="11.5" fill="#222"><tspan font-weight="700">status</tspan><tspan fill="#555"> : enum Draft/Open/Closed</tspan></text>
+<rect x="681" y="355" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="369" font-size="11.5" fill="#222"><tspan font-weight="700">postedAt</tspan><tspan fill="#555"> : date</tspan></text>
+<text x="688" y="388" font-size="11.5" fill="#222"><tspan font-weight="700">deadline</tspan><tspan fill="#555"> : date &gt; postedAt</tspan></text>
+<rect x="681" y="393" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="407" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">stats</tspan><tspan fill="#555"> : { applications, views }  counters</tspan></text>
+<text x="1052" y="407" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<rect x="40" y="470" width="380" height="323" rx="6" fill="#ffffff" stroke="#555" stroke-width="1.2"/>
+<path d="M40,500 V476 Q40,470 46,470 H414 Q420,470 420,476 V500 Z" fill="#ffe6cc" stroke="#555" stroke-width="1.2"/>
+<text x="230.0" y="490" text-anchor="middle" font-size="15" font-weight="700" fill="#222">candidates</text>
+<text x="48" y="514" font-size="11.5" fill="#222"><tspan font-weight="700">_id</tspan><tspan fill="#555"> : ObjectId</tspan></text>
+<text x="412" y="514" text-anchor="end" font-size="11" font-weight="700" fill="#b85450">[PK]</text>
+<rect x="41" y="519" width="378" height="19" fill="#fafafa"/>
+<text x="48" y="533" font-size="11.5" fill="#222"><tspan font-weight="700">fullName</tspan><tspan fill="#555"> : string</tspan></text>
+<text x="48" y="552" font-size="11.5" fill="#222"><tspan font-weight="700">email</tspan><tspan fill="#555"> : string lower-case</tspan></text>
+<text x="412" y="552" text-anchor="end" font-size="11" font-weight="700" fill="#9673a6">[UQ]</text>
+<rect x="41" y="557" width="378" height="19" fill="#fafafa"/>
+<text x="48" y="571" font-size="11.5" fill="#222"><tspan font-weight="700">phone</tspan><tspan fill="#555"> : string +92-3XX-XXXXXXX</tspan></text>
+<text x="48" y="590" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">location</tspan><tspan fill="#555"> : { city, country }</tspan></text>
+<text x="412" y="590" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<rect x="41" y="595" width="378" height="19" fill="#fafafa"/>
+<text x="48" y="609" font-size="11.5" fill="#222"><tspan font-weight="700">headline</tspan><tspan fill="#555"> : string</tspan></text>
+<text x="48" y="628" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">skills[ ]</tspan><tspan fill="#555"> : string, 1–30, unique items</tspan></text>
+<text x="412" y="628" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<rect x="41" y="633" width="378" height="19" fill="#fafafa"/>
+<text x="48" y="647" font-size="11.5" fill="#222"><tspan font-weight="700">experienceYears</tspan><tspan fill="#555"> : number 0–50</tspan></text>
+<text x="48" y="666" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">education[ ]</tspan><tspan fill="#555"> : { degree, field, institute, year, cgpa 0–4 }</tspan></text>
+<text x="412" y="666" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<rect x="41" y="671" width="378" height="19" fill="#fafafa"/>
+<text x="48" y="685" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">workHistory[ ]</tspan><tspan fill="#555"> : { company, title, from, to }</tspan></text>
+<text x="412" y="685" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<text x="48" y="704" font-size="11.5" fill="#222"><tspan font-weight="700">expectedSalary</tspan><tspan fill="#555"> : number</tspan></text>
+<rect x="41" y="709" width="378" height="19" fill="#fafafa"/>
+<text x="48" y="723" font-size="11.5" fill="#222"><tspan font-weight="700">preferredWorkMode</tspan><tspan fill="#555"> : enum</tspan></text>
+<text x="48" y="742" font-size="11.5" fill="#222"><tspan font-weight="700">resumeUrl</tspan><tspan fill="#555"> : string (optional)</tspan></text>
+<rect x="41" y="747" width="378" height="19" fill="#fafafa"/>
+<text x="48" y="761" font-size="11.5" fill="#222"><tspan font-weight="700">isActive</tspan><tspan fill="#555"> : bool</tspan></text>
+<text x="48" y="780" font-size="11.5" fill="#222"><tspan font-weight="700">createdAt</tspan><tspan fill="#555"> : date</tspan></text>
+<rect x="680" y="530" width="380" height="247" rx="6" fill="#ffffff" stroke="#555" stroke-width="1.2"/>
+<path d="M680,560 V536 Q680,530 686,530 H1054 Q1060,530 1060,536 V560 Z" fill="#f8cecc" stroke="#555" stroke-width="1.2"/>
+<text x="870.0" y="550" text-anchor="middle" font-size="15" font-weight="700" fill="#222">applications</text>
+<text x="688" y="574" font-size="11.5" fill="#222"><tspan font-weight="700">_id</tspan><tspan fill="#555"> : ObjectId</tspan></text>
+<text x="1052" y="574" text-anchor="end" font-size="11" font-weight="700" fill="#b85450">[PK]</text>
+<rect x="681" y="579" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="593" font-size="11.5" fill="#222"><tspan font-weight="700">jobId</tspan><tspan fill="#555"> : ObjectId → jobs</tspan></text>
+<text x="1052" y="593" text-anchor="end" font-size="11" font-weight="700" fill="#6c8ebf">[FK]</text>
+<text x="688" y="612" font-size="11.5" fill="#222"><tspan font-weight="700">candidateId</tspan><tspan fill="#555"> : ObjectId → candidates</tspan></text>
+<text x="1052" y="612" text-anchor="end" font-size="11" font-weight="700" fill="#6c8ebf">[FK]</text>
+<rect x="681" y="617" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="631" font-size="11.5" fill="#222"><tspan font-weight="700">companyId</tspan><tspan fill="#555"> : ObjectId → companies (for reports)</tspan></text>
+<text x="1052" y="631" text-anchor="end" font-size="11" font-weight="700" fill="#6c8ebf">[FK]</text>
+<text x="688" y="650" font-size="11.5" fill="#222"><tspan font-weight="700">(jobId, candidateId)</tspan><tspan fill="#555"> : one application per job</tspan></text>
+<text x="1052" y="650" text-anchor="end" font-size="11" font-weight="700" fill="#9673a6">[UQ]</text>
+<rect x="681" y="655" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="669" font-size="11.5" fill="#222"><tspan font-weight="700">status</tspan><tspan fill="#555"> : enum (7 stages)</tspan></text>
+<text x="688" y="688" font-size="11.5" fill="#222"><tspan font-weight="700">appliedAt</tspan><tspan fill="#555"> : date</tspan></text>
+<rect x="681" y="693" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="707" font-size="11.5" fill="#222"><tspan font-weight="700">coverLetter</tspan><tspan fill="#555"> : string (optional)</tspan></text>
+<text x="688" y="726" font-size="11.5" fill="#222"><tspan font-weight="700">expectedSalary</tspan><tspan fill="#555"> : number</tspan></text>
+<rect x="681" y="731" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="745" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">statusHistory[ ]</tspan><tspan fill="#555"> : { status, at, note }  audit trail</tspan></text>
+<text x="1052" y="745" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<text x="688" y="764" font-size="11.5" fill="#222"><tspan font-weight="700">updatedAt</tspan><tspan fill="#555"> : date</tspan></text>
+<rect x="1320" y="530" width="380" height="266" rx="6" fill="#ffffff" stroke="#555" stroke-width="1.2"/>
+<path d="M1320,560 V536 Q1320,530 1326,530 H1694 Q1700,530 1700,536 V560 Z" fill="#e1d5e7" stroke="#555" stroke-width="1.2"/>
+<text x="1510.0" y="550" text-anchor="middle" font-size="15" font-weight="700" fill="#222">interviews</text>
+<text x="1328" y="574" font-size="11.5" fill="#222"><tspan font-weight="700">_id</tspan><tspan fill="#555"> : ObjectId</tspan></text>
+<text x="1692" y="574" text-anchor="end" font-size="11" font-weight="700" fill="#b85450">[PK]</text>
+<rect x="1321" y="579" width="378" height="19" fill="#fafafa"/>
+<text x="1328" y="593" font-size="11.5" fill="#222"><tspan font-weight="700">applicationId</tspan><tspan fill="#555"> : ObjectId → applications</tspan></text>
+<text x="1692" y="593" text-anchor="end" font-size="11" font-weight="700" fill="#6c8ebf">[FK]</text>
+<text x="1328" y="612" font-size="11.5" fill="#222"><tspan font-weight="700">jobId</tspan><tspan fill="#555"> : ObjectId → jobs</tspan></text>
+<text x="1692" y="612" text-anchor="end" font-size="11" font-weight="700" fill="#6c8ebf">[FK]</text>
+<rect x="1321" y="617" width="378" height="19" fill="#fafafa"/>
+<text x="1328" y="631" font-size="11.5" fill="#222"><tspan font-weight="700">candidateId</tspan><tspan fill="#555"> : ObjectId → candidates</tspan></text>
+<text x="1692" y="631" text-anchor="end" font-size="11" font-weight="700" fill="#6c8ebf">[FK]</text>
+<text x="1328" y="650" font-size="11.5" fill="#222"><tspan font-weight="700">(applicationId, round)</tspan><tspan fill="#555"> : one row per round</tspan></text>
+<text x="1692" y="650" text-anchor="end" font-size="11" font-weight="700" fill="#9673a6">[UQ]</text>
+<rect x="1321" y="655" width="378" height="19" fill="#fafafa"/>
+<text x="1328" y="669" font-size="11.5" fill="#222"><tspan font-weight="700">round</tspan><tspan fill="#555"> : int 1–5</tspan></text>
+<text x="1328" y="688" font-size="11.5" fill="#222"><tspan font-weight="700">scheduledAt</tspan><tspan fill="#555"> : date</tspan></text>
+<rect x="1321" y="693" width="378" height="19" fill="#fafafa"/>
+<text x="1328" y="707" font-size="11.5" fill="#222"><tspan font-weight="700">mode</tspan><tspan fill="#555"> : enum Onsite/Video/Phone</tspan></text>
+<text x="1328" y="726" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">interviewers[ ]</tspan><tspan fill="#555"> : string</tspan></text>
+<text x="1692" y="726" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<rect x="1321" y="731" width="378" height="19" fill="#fafafa"/>
+<text x="1328" y="745" font-size="11.5" fill="#222"><tspan font-weight="700">durationMins</tspan><tspan fill="#555"> : int</tspan></text>
+<text x="1328" y="764" font-size="11.5" fill="#222"><tspan font-weight="700">result</tspan><tspan fill="#555"> : enum (5)</tspan></text>
+<rect x="1321" y="769" width="378" height="19" fill="#fafafa"/>
+<text x="1328" y="783" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">feedback</tspan><tspan fill="#555"> : { rating 1–5, comments }</tspan></text>
+<text x="1692" y="783" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<rect x="498.2" y="82.0" width="103.60000000000001" height="36" rx="3" fill="#ffffff" stroke="#bbb" stroke-width="0.6"/>
+<text x="550.0" y="96.0" text-anchor="middle" font-size="11" fill="#333">1 : N  posts</text>
+<text x="550.0" y="112.0" text-anchor="middle" font-size="11" fill="#333">jobs.companyId</text>
+<rect x="805.4" y="457.0" width="129.2" height="36" rx="3" fill="#ffffff" stroke="#bbb" stroke-width="0.6"/>
+<text x="870.0" y="471.0" text-anchor="middle" font-size="11" fill="#333">1 : N  receives</text>
+<text x="870.0" y="487.0" text-anchor="middle" font-size="11" fill="#333">applications.jobId</text>
+<rect x="466.2" y="662.0" width="167.60000000000002" height="36" rx="3" fill="#ffffff" stroke="#bbb" stroke-width="0.6"/>
+<text x="550.0" y="676.0" text-anchor="middle" font-size="11" fill="#333">1 : N  submits</text>
+<text x="550.0" y="692.0" text-anchor="middle" font-size="11" fill="#333">applications.candidateId</text>
+<rect x="1106.2" y="572.0" width="167.60000000000002" height="36" rx="3" fill="#ffffff" stroke="#bbb" stroke-width="0.6"/>
+<text x="1190.0" y="586.0" text-anchor="middle" font-size="11" fill="#333">1 : N  rounds</text>
+<text x="1190.0" y="602.0" text-anchor="middle" font-size="11" fill="#333">interviews.applicationId</text>
+<rect x="472.6" y="382.5" width="154.8" height="52" rx="3" fill="#ffffff" stroke="#bbb" stroke-width="0.6"/>
+<text x="550.0" y="396.5" text-anchor="middle" font-size="11" fill="#333">1 : N</text>
+<text x="550.0" y="412.5" text-anchor="middle" font-size="11" fill="#333">applications.companyId</text>
+<text x="550.0" y="428.5" text-anchor="middle" font-size="11" fill="#333">copied for reports</text>
+<rect x="1320" y="40" width="380" height="140" rx="6" fill="#f5f5f5" stroke="#999"/>
+<text x="1332" y="62" font-size="13" font-weight="700">Legend</text>
+<text x="1332" y="84" font-size="11.5" font-weight="700" fill="#b85450">[PK]</text><text x="1368" y="84" font-size="11.5" fill="#333">primary key (_id)</text>
+<text x="1332" y="103" font-size="11.5" font-weight="700" fill="#6c8ebf">[FK]</text><text x="1368" y="103" font-size="11.5" fill="#333">reference to another collection</text>
+<text x="1332" y="122" font-size="11.5" font-weight="700" fill="#9673a6">[UQ]</text><text x="1368" y="122" font-size="11.5" fill="#333">unique index (no duplicates)</text>
+<text x="1332" y="141" font-size="11.5" font-weight="700" fill="#82b366">[E]</text><text x="1368" y="141" font-size="11.5" fill="#333">embedded document / array</text>
+<text x="1332" y="160" font-size="11.5" font-weight="700" fill="#666666">•</text><text x="1368" y="160" font-size="11.5" fill="#333">$jsonSchema validator + $expr rules on every collection</text>
+<text x="1320" y="230" font-size="17" font-weight="700" fill="#222">Job Portal &amp; Recruitment System</text>
+<text x="1320" y="252" font-size="13" fill="#444">MongoDB database design — jobPortalDB</text>
+<text x="1320" y="280" font-size="12" fill="#444">5 collections · 2 hard rules for choosing:</text>
+<text x="1320" y="298" font-size="12" fill="#444">• REFERENCE data that is unbounded or queried</text>
+<text x="1320" y="316" font-size="12" fill="#444">   on its own (applications, interviews, jobs)</text>
+<text x="1320" y="334" font-size="12" fill="#444">• EMBED small, bounded data that is owned and</text>
+<text x="1320" y="352" font-size="12" fill="#444">   read together (education, recruiters, history)</text>
+</svg>

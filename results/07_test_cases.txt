@@ -1,0 +1,49 @@
+ID    CAT            DESC                                                           EXPECTED               ACTUAL                             RESULT
+----- -------------- -------------------------------------------------------------- ---------------------- ---------------------------------- ------
+TC01  Duplicate      Register a candidate with an email that already exists         rejected, code 11000   rejected, code 11000               PASS  
+TC02  Duplicate      Same email in UPPER case (emails must be stored lower-case)    rejected, code 121     rejected, code 121                 PASS  
+TC03  Duplicate      Candidate applies twice to the same job                        rejected, code 11000   rejected, code 11000               PASS  
+TC04  Duplicate      Two companies with the same SECP registration number           rejected, code 11000   rejected, code 11000               PASS  
+TC05  Duplicate      Two interviews with the same round for one application         rejected, code 11000   rejected, code 11000               PASS  
+TC06  Duplicate      Duplicate value inside the skills array                        rejected, code 121     rejected, code 121                 PASS  
+TC07  Duplicate      $addToSet does not add a skill the candidate already has       skills count unchanged 8 → 8                              PASS  
+TC08  Invalid data   Invalid email format 'ali@@mail'                               rejected, code 121     rejected, code 121                 PASS  
+TC09  Invalid data   Phone not in +92-3XX-XXXXXXX format                            rejected, code 121     rejected, code 121                 PASS  
+TC10  Invalid data   Negative minimum salary                                        rejected, code 121     rejected, code 121                 PASS  
+TC11  Invalid data   salary.min greater than salary.max ($expr rule)                rejected, code 121     rejected, code 121                 PASS  
+TC12  Invalid data   Deadline before the posting date ($expr rule)                  rejected, code 121     rejected, code 121                 PASS  
+TC13  Invalid data   workMode not in enum ('Work from beach')                       rejected, code 121     rejected, code 121                 PASS  
+TC14  Invalid data   Wrong data type: openings = 'five'                             rejected, code 121     rejected, code 121                 PASS  
+TC15  Invalid data   CGPA 4.5 (allowed range 0–4)                                   rejected, code 121     rejected, code 121                 PASS  
+TC16  Invalid data   Application status 'Pending' (not in enum)                     rejected, code 121     rejected, code 121                 PASS  
+TC17  Invalid data   UPDATE that would make a valid job invalid (salary.min = -1)   rejected, code 121     rejected, code 121                 PASS  
+TC18  Invalid data   Interview feedback rating 6 (allowed 1–5)                      rejected, code 121     rejected, code 121                 PASS  
+TC19  Invalid data   experienceYears = 60 (allowed 0–50)                            rejected, code 121     rejected, code 121                 PASS  
+TC20  Missing fields Job without a title                                            rejected, code 121     rejected, code 121                 PASS  
+TC21  Missing fields Candidate without an email                                     rejected, code 121     rejected, code 121                 PASS  
+TC22  Missing fields Application without jobId                                      rejected, code 121     rejected, code 121                 PASS  
+TC23  Missing fields Company without registrationNo                                 rejected, code 121     rejected, code 121                 PASS  
+TC24  Missing fields $unset a required field (candidate phone) via update           rejected, code 121     rejected, code 121                 PASS  
+TC25  Missing fields Candidate with an empty skills array (minItems 1)              rejected, code 121     rejected, code 121                 PASS  
+TC26  Missing fields Application with an empty statusHistory                        rejected, code 121     rejected, code 121                 PASS  
+TC27  Missing fields POSITIVE CONTROL: a fully valid job is accepted                inserted               inserted                           PASS  
+TC28  Integrity      No application points to a missing job                         0 orphans              0 orphans                          PASS  
+TC29  Integrity      No application points to a missing candidate                   0 orphans              0 orphans                          PASS  
+TC30  Integrity      No interview points to a missing application                   0 orphans              0 orphans                          PASS  
+TC31  Integrity      jobs.stats.applications equals the real number of applications 0 mismatches           0 mismatches                       PASS  
+TC32  Integrity      Company name snapshot in jobs matches companies.name           0 mismatches           0 mismatches                       PASS  
+TC33  Integrity      Each application's status equals its last statusHistory entry  0 mismatches           0 mismatches                       PASS  
+TC34  Integrity      No candidate is hired by more than one company                 0 candidates           0 candidates                       PASS  
+TC35  Performance    After indexing, none of the 11 workload queries uses COLLSCAN  0 COLLSCAN             0 COLLSCAN (11 queries)            PASS  
+TC36  Performance    Docs examined after indexing ≤ docs returned (P1–P9)           ratio ≤ 1 for all      ratio ≤ 1 for all                  PASS  
+TC37  Performance    Covered query (P5) examines 0 documents                        0 docs examined        0 docs examined                    PASS  
+TC38  Performance    Total docs examined by the workload drops by more than 90%     > 90% reduction        710,788 → 3,631 (−99.5%)           PASS  
+TC39  Performance    LIVE: candidate-applications query uses the index now (explai… IXSCAN                 IXSCAN                             PASS  
+TC40  Performance    LIVE: forced COLLSCAN ($natural hint) is slower than the index index faster           COLLSCAN 63 ms vs IXSCAN 2 ms      PASS  
+
+40/40 tests passed ✔
+   Duplicate       7/7
+   Invalid data    12/12
+   Missing fields  8/8
+   Integrity       7/7
+   Performance     6/6

@@ -1,0 +1,170 @@
+
+================================================================================
+REPORT 1: Hiring funnel by job category (how many applications reached each stage)
+================================================================================
+   category             | applied | shortlisted | interviewed | offered | hired | shortlist% | hire% | offer→hire%
+   ---------------------+---------+-------------+-------------+---------+-------+------------+-------+------------
+   Software Development | 42,165  | 14,139      | 6,981       | 2,317   | 1,193 | 33.50      | 2.83  | 51.50      
+   Data Science & AI    | 20,358  | 6,767       | 3,422       | 1,212   | 656   | 33.20      | 3.22  | 54.10      
+   Digital Marketing    | 14,802  | 5,063       | 2,573       | 896     | 457   | 34.20      | 3.09  | 51         
+   Sales                | 12,477  | 4,129       | 2,069       | 725     | 379   | 33.10      | 3.04  | 52.30      
+   Finance & Accounting | 12,309  | 4,143       | 2,099       | 707     | 362   | 33.70      | 2.94  | 51.20      
+   DevOps & Cloud       | 12,192  | 4,131       | 2,114       | 725     | 384   | 33.90      | 3.15  | 53         
+   Human Resources      | 9,590   | 3,278       | 1,638       | 573     | 270   | 34.20      | 2.82  | 47.10      
+   Customer Support     | 9,393   | 3,140       | 1,547       | 558     | 294   | 33.40      | 3.13  | 52.70      
+   UI/UX Design         | 9,345   | 3,204       | 1,643       | 549     | 262   | 34.30      | 2.80  | 47.70      
+   Cyber Security       | 7,370   | 2,486       | 1,227       | 419     | 205   | 33.70      | 2.78  | 48.90      
+
+================================================================================
+REPORT 2: Skill-gap analysis: demand (open jobs) vs supply (active candidates) — $unionWith
+================================================================================
+   skill            | openJobsNeedingIt | candidatesWithIt | candidatesPerJob
+   -----------------+-------------------+------------------+-----------------
+   Docker           | 22                | 541              | 24.60           
+   Kubernetes       | 17                | 567              | 33.40           
+   Network Security | 15                | 523              | 34.90           
+   Spark            | 22                | 916              | 41.60           
+   LLMs             | 19                | 888              | 46.70           
+   PostgreSQL       | 31                | 1,556            | 50.20           
+   SQL              | 18                | 920              | 51.10           
+   Python           | 67                | 3,565            | 53.20           
+   Facebook Ads     | 20                | 1,085            | 54.20           
+   Node.js          | 28                | 1,524            | 54.40           
+   JavaScript       | 28                | 1,549            | 55.30           
+   Content Writing  | 19                | 1,075            | 56.60           
+   → lower 'candidatesPerJob' = scarcer skill = higher hiring difficulty.
+
+================================================================================
+REPORT 3: Average monthly salary (mid-point, PKR) by category and city — pivot table
+================================================================================
+   category             | jobs  | Overall | Islamabad | Karachi | Lahore  | Faisalabad | Remote 
+   ---------------------+-------+---------+-----------+---------+---------+------------+--------
+   DevOps & Cloud       | 573   | 239,000 | 276,000   | 251,000 | 249,000 | 220,000    | 235,000
+   Data Science & AI    | 1,029 | 233,000 | 247,000   | 250,000 | 240,000 | 203,000    | 234,000
+   Cyber Security       | 369   | 225,000 | 254,000   | 240,000 | 237,000 | 202,000    | 223,000
+   Software Development | 2,128 | 196,000 | 214,000   | 210,000 | 197,000 | 171,000    | 202,000
+   UI/UX Design         | 451   | 164,000 | 185,000   | 174,000 | 166,000 | 149,000    | 158,000
+   Finance & Accounting | 639   | 132,000 | 147,000   | 138,000 | 134,000 | 119,000    | 136,000
+   Digital Marketing    | 734   | 118,000 | 134,000   | 121,000 | 121,000 | 101,000    | 118,000
+   Human Resources      | 457   | 114,000 | 125,000   | 125,000 | 113,000 | 103,000    | 115,000
+   Sales                | 579   | 108,000 | 123,000   | 118,000 | 113,000 | 93,000     | 103,000
+   Customer Support     | 424   | 90,000  | 95,000    | 96,000  | 93,000  | 91,000     | 92,000 
+
+================================================================================
+REPORT 4: Company hiring performance → saved with $merge into 'company_hiring_stats'
+================================================================================
+   company_hiring_stats now holds 251 documents (materialised report).
+   Top 10 companies by number of hires:
+   company               | industry               | jobsPosted | applications | hires | hireRatePct | avgDaysToHire | unprocessedPct
+   ----------------------+------------------------+------------+--------------+-------+-------------+---------------+---------------
+   Cloudsmart Solutions  | Information Technology | 49         | 939          | 38    | 4.05        | 22.80         | 46.90         
+   Infonova Consulting   | Information Technology | 44         | 836          | 37    | 4.43        | 20.60         | 42.70         
+   Zetanet Logic         | Information Technology | 51         | 1,014        | 35    | 3.45        | 20.70         | 41.80         
+   Swiftcrescent Logic   | Information Technology | 44         | 869          | 33    | 3.80        | 22.60         | 45            
+   Cloudpak Consulting   | Information Technology | 52         | 785          | 30    | 3.82        | 22            | 43.10         
+   Vertexapex Consulting | Textile                | 37         | 823          | 30    | 3.65        | 21.70         | 47.50         
+   Softapex Innovations  | Textile                | 34         | 703          | 29    | 4.13        | 22.10         | 46.80         
+   Brightdata Works      | Information Technology | 51         | 732          | 29    | 3.96        | 22.80         | 44.40         
+   Softsmart Works       | E-commerce             | 44         | 759          | 29    | 3.82        | 20.10         | 46            
+   Crescentdata Global   | Software House         | 50         | 787          | 29    | 3.68        | 23.60         | 43.70         
+
+================================================================================
+REPORT 5: Monthly application trend (2026) with month-over-month growth and 3-month moving average — $setWindowFields
+================================================================================
+   month   | applications | growth% | movingAvg3 | hiredLater
+   --------+--------------+---------+------------+-----------
+   2026-01 | 6,707        | 4.70    | 6,555      | 207       
+   2026-02 | 5,985        | -10.80  | 6,365      | 195       
+   2026-03 | 6,654        | 11.20   | 6,449      | 207       
+   2026-04 | 6,222        | -6.50   | 6,287      | 194       
+   2026-05 | 6,243        | 0.30    | 6,373      | 210       
+   2026-06 | 6,303        | 1       | 6,256      | 199       
+   2026-07 | 6,428        | 2       | 6,325      | 197       
+   2026-08 | 6,810        | 5.90    | 6,514      | 212       
+   2026-09 | 6,309        | -7.40   | 6,516      | 197       
+   2026-10 | 6,352        | 0.70    | 6,490      | 195       
+   2026-11 | 6,436        | 1.30    | 6,366      | 202       
+
+================================================================================
+REPORT 6: Job recommendations for Ahmed Aslam (weighted match score)
+================================================================================
+   score | title                         | company                | city       | salary.max | matched                                
+   ------+-------------------------------+------------------------+------------+------------+----------------------------------------
+   100   | Data Scientist                | Novacrescent Group     | Islamabad  | 245,000    | Deep Learning, NLP, PyTorch, Statistics
+   93    | Business Intelligence Analyst | Netzeta Consulting     | Remote     | 311,000    | MongoDB, NLP, PyTorch, Statistics      
+   80    | Data Analyst                  | Cloudorbit Innovations | Sialkot    | 295,000    | Deep Learning, Statistics              
+   74.30 | NLP Engineer                  | Cloudinfo Technologies | Faisalabad | 191,000    | Machine Learning, MongoDB, NLP, PyTorch
+   70    | Data Analyst                  | Infonova Logic         | Peshawar   | 280,000    | Deep Learning, Machine Learning, NLP   
+   70    | Junior Data Scientist         | Pakcrescent Systems    | Multan     | 188,000    | Deep Learning, Machine Learning, NLP   
+   69    | Business Intelligence Analyst | Bluebright Global      | Lahore     | 302,000    | PyTorch, Statistics                    
+   65    | Machine Learning Engineer     | Indussoft Consulting   | Lahore     | 291,000    | NLP                                    
+
+================================================================================
+REPORT 7: Salary distribution of open full-time jobs — $bucket
+================================================================================
+   salaryMax range (PKR) | jobs | avgOpenings
+   ----------------------+------+------------
+   0k – 100k             | 25   | 1.40       
+   100k – 150k           | 49   | 2.10       
+   150k – 200k           | 50   | 1.88       
+   200k – 300k           | 92   | 1.82       
+   300k – 400k           | 26   | 2.38       
+   400k – 600k           | 4    | 1.50       
+   600k +                | 3    | 2.67       
+
+================================================================================
+REPORT 8: Admin dashboard in ONE query — $facet
+================================================================================
+   Open jobs: 333 | total openings: 652 | avg applicants per job: 15.5
+   By work mode:        Onsite 185 | Hybrid 86 | Remote 62
+   By employment type:  Full-time 249 | Contract 40 | Internship 23 | Part-time 21
+   Top cities:          Karachi 69 | Remote 62 | Lahore 62 | Islamabad 42 | Faisalabad 26
+   Most competitive open jobs:
+   title                 | company             | applicantsPerOpening
+   ----------------------+---------------------+---------------------
+   Senior Data Analyst   | Softswift Digital   | 67                  
+   SOC Analyst           | Orbitpak Ventures   | 65                  
+   Junior Java Developer | Vertexcloud Global  | 58                  
+   Junior SOC Analyst    | Swiftpak Logic      | 56                  
+   SEO Specialist        | Techdata Consulting | 55                  
+
+================================================================================
+REPORT 9: Interview analytics: pass rate and average rating by round and mode
+================================================================================
+   round | mode   | interviews | pass% | noShow% | avgRating
+   ------+--------+------------+-------+---------+----------
+   1     | Onsite | 9,640      | 89.90 | 1.50    | 3.81     
+   1     | Phone  | 2,369      | 90.20 | 1.20    | 3.84     
+   1     | Video  | 11,958     | 89.70 | 1.60    | 3.82     
+   2     | Onsite | 6,215      | 83.80 | 2.40    | 3.72     
+   2     | Phone  | 1,502      | 84    | 2.90    | 3.75     
+   2     | Video  | 7,824      | 83.90 | 2.60    | 3.73     
+   3     | Onsite | 2,843      | 64.90 | 4.80    | 3.35     
+   3     | Phone  | 720        | 66.20 | 5.40    | 3.39     
+   3     | Video  | 3,498      | 66    | 4.60    | 3.38     
+   Upcoming (scheduled) interviews in the next 14 days: 3820
+
+================================================================================
+REPORT 10: Most successful candidates (2+ offers) — $lookup to candidates
+================================================================================
+   candidate       | city       | experience | skills | offers | hired
+   ----------------+------------+------------+--------+--------+------
+   Sana Tariq      | Islamabad  | 3          | 8      | 5      | 1    
+   Hamza Butt      | Lahore     | 2          | 6      | 5      | 1    
+   Ahmed Rana      | Sialkot    | 1          | 8      | 4      | 1    
+   Amna Butt       | Karachi    | 3          | 5      | 4      | 1    
+   Esha Farooq     | Faisalabad | 10         | 10     | 4      | 1    
+   Areeba Chaudhry | Islamabad  | 0          | 8      | 4      | 1    
+   Zainab Qureshi  | Rawalpindi | 7          | 4      | 4      | 1    
+   Sana Sheikh     | Lahore     | 0          | 10     | 4      | 1    
+
+================================================================================
+REPORT 11: Read-only VIEW for the public job board: v_open_jobs
+================================================================================
+   View created. It exposes 333 open jobs without internal fields (companyId, postedBy, stats).
+   title                         | deadline   | company            | salaryRange        
+   ------------------------------+------------+--------------------+--------------------
+   SOC Analyst                   | 2027-01-17 | Orbitpak Ventures  | 131000 - 186000 PKR
+   Penetration Tester            | 2026-12-27 | Brightcode Works   | 152000 - 199000 PKR
+   Data Scientist                | 2026-12-31 | Primecloud Works   | 129000 - 203000 PKR
+   Business Intelligence Analyst | 2027-01-21 | Blueorbit Ventures | 44000 - 60000 PKR  

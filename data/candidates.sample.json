@@ -1,0 +1,3819 @@
+[
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e89f"
+    },
+    "fullName": "Ahmed Aslam",
+    "email": "ahmed.aslam.0@example.com",
+    "phone": "+92-335-8015356",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "headline": "Data Analyst | 2 yrs experience",
+    "skills": [
+      "Deep Learning",
+      "MongoDB",
+      "PyTorch",
+      "Machine Learning",
+      "NLP",
+      "Statistics",
+      "Problem Solving",
+      "Teamwork"
+    ],
+    "experienceYears": {
+      "$numberInt": "2"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Artificial Intelligence",
+        "institute": "Riphah International University",
+        "graduationYear": {
+          "$numberInt": "2024"
+        },
+        "cgpa": {
+          "$numberDouble": "2.83"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Pak Systems",
+        "title": "Business Intelligence Analyst",
+        "from": {
+          "$date": {
+            "$numberLong": "1719792000000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "185000"
+    },
+    "preferredWorkMode": "Hybrid",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1713733383588"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e89f.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8a0"
+    },
+    "fullName": "Fatima Hussain",
+    "email": "fatima.hussain.1@example.com",
+    "phone": "+92-314-5288115",
+    "location": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "headline": "Sales Coordinator | 0 yrs experience",
+    "skills": [
+      "Salesforce",
+      "Excel",
+      "B2B Sales",
+      "Cold Calling",
+      "CRM",
+      "Market Research",
+      "Lead Generation",
+      "Negotiation",
+      "Communication",
+      "English",
+      "Teamwork"
+    ],
+    "experienceYears": {
+      "$numberInt": "0"
+    },
+    "education": [
+      {
+        "degree": "Intermediate",
+        "field": "Business Administration",
+        "institute": "UET Lahore",
+        "graduationYear": {
+          "$numberInt": "2025"
+        },
+        "cgpa": {
+          "$numberDouble": "3.7"
+        }
+      }
+    ],
+    "workHistory": [],
+    "expectedSalary": {
+      "$numberInt": "70000"
+    },
+    "preferredWorkMode": "Hybrid",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1717545161877"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8a0.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8a1"
+    },
+    "fullName": "Waleed Aslam",
+    "email": "waleed.aslam.2@example.com",
+    "phone": "+92-324-7198058",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "headline": "Content Writer | 4 yrs experience",
+    "skills": [
+      "SEO",
+      "Content Writing",
+      "Google Analytics",
+      "Facebook Ads",
+      "Problem Solving"
+    ],
+    "experienceYears": {
+      "$numberInt": "4"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Marketing",
+        "institute": "The University of Faisalabad",
+        "graduationYear": {
+          "$numberInt": "2022"
+        },
+        "cgpa": {
+          "$numberDouble": "2.91"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Green Technologies",
+        "title": "Digital Marketing Executive",
+        "from": {
+          "$date": {
+            "$numberLong": "1656633600000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1751241600000"
+          }
+        }
+      },
+      {
+        "company": "Crescent Solutions",
+        "title": "Social Media Manager",
+        "from": {
+          "$date": {
+            "$numberLong": "1751241600000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "132000"
+    },
+    "preferredWorkMode": "Remote",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1785263546252"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8a2"
+    },
+    "fullName": "Noor Chaudhry",
+    "email": "noor.chaudhry.3@example.com",
+    "phone": "+92-329-1317000",
+    "location": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "headline": "Information Security Officer | 0 yrs experience",
+    "skills": [
+      "Penetration Testing",
+      "SOC",
+      "Network Security",
+      "ISO 27001",
+      "SIEM",
+      "Linux",
+      "Firewalls",
+      "Cloud Security"
+    ],
+    "experienceYears": {
+      "$numberInt": "0"
+    },
+    "education": [
+      {
+        "degree": "Intermediate",
+        "field": "Cyber Security",
+        "institute": "UET Lahore",
+        "graduationYear": {
+          "$numberInt": "2025"
+        },
+        "cgpa": {
+          "$numberDouble": "2.9"
+        }
+      }
+    ],
+    "workHistory": [],
+    "expectedSalary": {
+      "$numberInt": "148000"
+    },
+    "preferredWorkMode": "Hybrid",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1767557782737"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8a2.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8a3"
+    },
+    "fullName": "Fatima Ahmed",
+    "email": "fatima.ahmed.4@example.com",
+    "phone": "+92-304-0036014",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "headline": "Audit Associate | 4 yrs experience",
+    "skills": [
+      "Power BI",
+      "QuickBooks",
+      "Budgeting",
+      "Auditing",
+      "Excel",
+      "SAP"
+    ],
+    "experienceYears": {
+      "$numberInt": "4"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Accounting & Finance",
+        "institute": "University of Agriculture Faisalabad",
+        "graduationYear": {
+          "$numberInt": "2022"
+        },
+        "cgpa": {
+          "$numberDouble": "3.44"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Bright Solutions",
+        "title": "Accountant",
+        "from": {
+          "$date": {
+            "$numberLong": "1656633600000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "165000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1778825776461"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8a3.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8a4"
+    },
+    "fullName": "Rabia Anwar",
+    "email": "rabia.anwar.5@example.com",
+    "phone": "+92-302-7861009",
+    "location": {
+      "city": "Peshawar",
+      "country": "Pakistan"
+    },
+    "headline": ".NET Developer | 10 yrs experience",
+    "skills": [
+      "Java",
+      "React",
+      "Spring Boot",
+      "Laravel",
+      "Node.js",
+      "Django",
+      "REST APIs",
+      "Teamwork",
+      "Communication"
+    ],
+    "experienceYears": {
+      "$numberInt": "10"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Computer Science",
+        "institute": "University of the Punjab",
+        "graduationYear": {
+          "$numberInt": "2016"
+        },
+        "cgpa": {
+          "$numberDouble": "2.63"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Net Logic",
+        "title": ".NET Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1467331200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1498867200000"
+          }
+        }
+      },
+      {
+        "company": "Net Digital",
+        "title": "MERN Stack Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1498867200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1625011200000"
+          }
+        }
+      },
+      {
+        "company": "Cloud Solutions",
+        "title": "Mobile App Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1625011200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1688083200000"
+          }
+        }
+      },
+      {
+        "company": "Swift Innovations",
+        "title": "MERN Stack Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1688083200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1751155200000"
+          }
+        }
+      },
+      {
+        "company": "Smart Solutions",
+        "title": "Mobile App Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1751155200000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "241000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1753205822267"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8a4.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8a5"
+    },
+    "fullName": "Fahad Tariq",
+    "email": "fahad.tariq.6@example.com",
+    "phone": "+92-339-1136081",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "headline": ".NET Developer | 0 yrs experience",
+    "skills": [
+      "REST APIs",
+      "JavaScript",
+      "GraphQL",
+      "C#",
+      "Laravel",
+      "Communication"
+    ],
+    "experienceYears": {
+      "$numberInt": "0"
+    },
+    "education": [
+      {
+        "degree": "Intermediate",
+        "field": "Computer Science",
+        "institute": "COMSATS",
+        "graduationYear": {
+          "$numberInt": "2025"
+        },
+        "cgpa": {
+          "$numberDouble": "3.83"
+        }
+      }
+    ],
+    "workHistory": [],
+    "expectedSalary": {
+      "$numberInt": "126000"
+    },
+    "preferredWorkMode": "Remote",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1739724815538"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8a5.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8a6"
+    },
+    "fullName": "Shahzaib Butt",
+    "email": "shahzaib.butt.7@example.com",
+    "phone": "+92-320-0586292",
+    "location": {
+      "city": "Rawalpindi",
+      "country": "Pakistan"
+    },
+    "headline": "Graphic Designer | 1 yrs experience",
+    "skills": [
+      "CSS",
+      "Photoshop",
+      "Adobe XD",
+      "Wireframing",
+      "User Research",
+      "Figma",
+      "HTML",
+      "Design Systems",
+      "Illustrator",
+      "Excel"
+    ],
+    "experienceYears": {
+      "$numberInt": "1"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Design",
+        "institute": "IBA Karachi",
+        "graduationYear": {
+          "$numberInt": "2025"
+        },
+        "cgpa": {
+          "$numberDouble": "2.64"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Crescent Solutions",
+        "title": "UI/UX Designer",
+        "from": {
+          "$date": {
+            "$numberLong": "1751328000000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "132000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1711628353069"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8a6.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8a7"
+    },
+    "fullName": "Saba Raza",
+    "email": "saba.raza.8@example.com",
+    "phone": "+92-316-1827700",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "headline": "Graphic Designer | 2 yrs experience",
+    "skills": [
+      "Illustrator",
+      "Figma",
+      "Adobe XD",
+      "Design Systems",
+      "Wireframing",
+      "HTML",
+      "English"
+    ],
+    "experienceYears": {
+      "$numberInt": "2"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Design",
+        "institute": "LUMS",
+        "graduationYear": {
+          "$numberInt": "2024"
+        },
+        "cgpa": {
+          "$numberDouble": "2.47"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Margalla Labs",
+        "title": "Product Designer",
+        "from": {
+          "$date": {
+            "$numberLong": "1719792000000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1751328000000"
+          }
+        }
+      },
+      {
+        "company": "Info Global",
+        "title": "Product Designer",
+        "from": {
+          "$date": {
+            "$numberLong": "1751328000000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "127000"
+    },
+    "preferredWorkMode": "Hybrid",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1763845104241"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8a7.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8a8"
+    },
+    "fullName": "Ahmed Saleem",
+    "email": "ahmed.saleem.9@example.com",
+    "phone": "+92-342-2164822",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "headline": "Audit Associate | 0 yrs experience",
+    "skills": [
+      "Taxation",
+      "Financial Reporting",
+      "Power BI",
+      "Budgeting",
+      "SAP",
+      "QuickBooks",
+      "Auditing",
+      "English",
+      "Communication"
+    ],
+    "experienceYears": {
+      "$numberInt": "0"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Accounting & Finance",
+        "institute": "University of Agriculture Faisalabad",
+        "graduationYear": {
+          "$numberInt": "2026"
+        },
+        "cgpa": {
+          "$numberDouble": "2.46"
+        }
+      }
+    ],
+    "workHistory": [],
+    "expectedSalary": {
+      "$numberInt": "100000"
+    },
+    "preferredWorkMode": "Remote",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1753298199655"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8a8.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8a9"
+    },
+    "fullName": "Mahnoor Malik",
+    "email": "mahnoor.malik.10@example.com",
+    "phone": "+92-335-8467296",
+    "location": {
+      "city": "Quetta",
+      "country": "Pakistan"
+    },
+    "headline": "Tax Consultant | 0 yrs experience",
+    "skills": [
+      "Auditing",
+      "Power BI",
+      "Budgeting",
+      "Accounting",
+      "Taxation",
+      "QuickBooks",
+      "Teamwork",
+      "Communication"
+    ],
+    "experienceYears": {
+      "$numberInt": "0"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Accounting & Finance",
+        "institute": "GC University Faisalabad",
+        "graduationYear": {
+          "$numberInt": "2025"
+        },
+        "cgpa": {
+          "$numberDouble": "2.75"
+        }
+      }
+    ],
+    "workHistory": [],
+    "expectedSalary": {
+      "$numberInt": "75000"
+    },
+    "preferredWorkMode": "Hybrid",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1750262979790"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8a9.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8aa"
+    },
+    "fullName": "Faisal Akhtar",
+    "email": "faisal.akhtar.11@example.com",
+    "phone": "+92-346-0735371",
+    "location": {
+      "city": "Hyderabad",
+      "country": "Pakistan"
+    },
+    "headline": "Cloud Engineer | 0 yrs experience",
+    "skills": [
+      "Jenkins",
+      "AWS",
+      "Linux",
+      "Prometheus",
+      "GCP",
+      "CI/CD"
+    ],
+    "experienceYears": {
+      "$numberInt": "0"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Software Engineering",
+        "institute": "NED University",
+        "graduationYear": {
+          "$numberInt": "2025"
+        },
+        "cgpa": {
+          "$numberDouble": "3.59"
+        }
+      }
+    ],
+    "workHistory": [],
+    "expectedSalary": {
+      "$numberInt": "112000"
+    },
+    "preferredWorkMode": "Remote",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1783898508844"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8aa.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8ab"
+    },
+    "fullName": "Kashif Siddiqui",
+    "email": "kashif.siddiqui.12@example.com",
+    "phone": "+92-340-6313266",
+    "location": {
+      "city": "Faisalabad",
+      "country": "Pakistan"
+    },
+    "headline": "Site Reliability Engineer | 3 yrs experience",
+    "skills": [
+      "Python",
+      "Ansible",
+      "Azure",
+      "AWS",
+      "Jenkins",
+      "Prometheus",
+      "Networking",
+      "CI/CD",
+      "Communication"
+    ],
+    "experienceYears": {
+      "$numberInt": "3"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Software Engineering",
+        "institute": "IBA Karachi",
+        "graduationYear": {
+          "$numberInt": "2022"
+        },
+        "cgpa": {
+          "$numberDouble": "3.74"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Data Technologies",
+        "title": "Cloud Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1656633600000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1719705600000"
+          }
+        }
+      },
+      {
+        "company": "Soft Systems",
+        "title": "Platform Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1719705600000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "240000"
+    },
+    "preferredWorkMode": "Hybrid",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1714909661207"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8ab.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8ac"
+    },
+    "fullName": "Hafsa Aslam",
+    "email": "hafsa.aslam.13@example.com",
+    "phone": "+92-313-2678022",
+    "location": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "headline": "MERN Stack Developer | 1 yrs experience",
+    "skills": [
+      "GraphQL",
+      "Django",
+      "PHP",
+      "PostgreSQL",
+      "Git"
+    ],
+    "experienceYears": {
+      "$numberInt": "1"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Computer Science",
+        "institute": "NED University",
+        "graduationYear": {
+          "$numberInt": "2025"
+        },
+        "cgpa": {
+          "$numberDouble": "3.98"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Crescent Solutions",
+        "title": ".NET Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1751328000000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "180000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1774376071903"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8ac.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8ad"
+    },
+    "fullName": "Amna Javed",
+    "email": "amna.javed.14@example.com",
+    "phone": "+92-307-2995383",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "headline": "NLP Engineer | 6 yrs experience",
+    "skills": [
+      "MongoDB",
+      "Machine Learning",
+      "Spark",
+      "Data Visualization",
+      "Pandas",
+      "LLMs",
+      "NLP",
+      "Deep Learning",
+      "SQL"
+    ],
+    "experienceYears": {
+      "$numberInt": "6"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Artificial Intelligence",
+        "institute": "University of Agriculture Faisalabad",
+        "graduationYear": {
+          "$numberInt": "2020"
+        },
+        "cgpa": {
+          "$numberDouble": "3.05"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Pak Systems",
+        "title": "NLP Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1593561600000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1688169600000"
+          }
+        }
+      },
+      {
+        "company": "Zeta Systems",
+        "title": "AI Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1688169600000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "358000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1726696765365"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8ad.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8ae"
+    },
+    "fullName": "Noor Farooq",
+    "email": "noor.farooq.15@example.com",
+    "phone": "+92-303-4294797",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "headline": "Digital Marketing Executive | 5 yrs experience",
+    "skills": [
+      "Canva",
+      "Google Analytics",
+      "HubSpot"
+    ],
+    "experienceYears": {
+      "$numberInt": "5"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Marketing",
+        "institute": "Bahria University",
+        "graduationYear": {
+          "$numberInt": "2020"
+        },
+        "cgpa": {
+          "$numberDouble": "2.39"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Vertex Technologies",
+        "title": "Digital Marketing Executive",
+        "from": {
+          "$date": {
+            "$numberLong": "1593561600000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1688169600000"
+          }
+        }
+      },
+      {
+        "company": "Apex Solutions",
+        "title": "Social Media Manager",
+        "from": {
+          "$date": {
+            "$numberLong": "1688169600000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "164000"
+    },
+    "preferredWorkMode": "Hybrid",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1788949348116"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8ae.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8af"
+    },
+    "fullName": "Mehwish Javed",
+    "email": "mehwish.javed.16@example.com",
+    "phone": "+92-302-2159522",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "headline": "Mobile App Developer | 4 yrs experience",
+    "skills": [
+      "Flutter",
+      "Java",
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "Teamwork"
+    ],
+    "experienceYears": {
+      "$numberInt": "4"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Computer Science",
+        "institute": "FAST-NUCES",
+        "graduationYear": {
+          "$numberInt": "2021"
+        },
+        "cgpa": {
+          "$numberDouble": "2.76"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Info Consulting",
+        "title": "Full Stack Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1625097600000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "253000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1708257925387"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8af.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8b0"
+    },
+    "fullName": "Areeba Sheikh",
+    "email": "areeba.sheikh.17@example.com",
+    "phone": "+92-346-1446224",
+    "location": {
+      "city": "Multan",
+      "country": "Pakistan"
+    },
+    "headline": "MERN Stack Developer | 1 yrs experience",
+    "skills": [
+      "Flutter",
+      "C#",
+      "JavaScript",
+      "MongoDB",
+      "Git",
+      "REST APIs",
+      "Node.js",
+      "PostgreSQL"
+    ],
+    "experienceYears": {
+      "$numberInt": "1"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Computer Science",
+        "institute": "University of the Punjab",
+        "graduationYear": {
+          "$numberInt": "2025"
+        },
+        "cgpa": {
+          "$numberDouble": "2.86"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Orbit Systems",
+        "title": "Backend Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1751328000000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "111000"
+    },
+    "preferredWorkMode": "Hybrid",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1783680759032"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8b0.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8b1"
+    },
+    "fullName": "Hafsa Khan",
+    "email": "hafsa.khan.18@example.com",
+    "phone": "+92-337-3482894",
+    "location": {
+      "city": "Faisalabad",
+      "country": "Pakistan"
+    },
+    "headline": "Software Engineer | 3 yrs experience",
+    "skills": [
+      "Django",
+      "PHP",
+      "PostgreSQL",
+      "Git",
+      "Teamwork"
+    ],
+    "experienceYears": {
+      "$numberInt": "3"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Computer Science",
+        "institute": "UET Lahore",
+        "graduationYear": {
+          "$numberInt": "2023"
+        },
+        "cgpa": {
+          "$numberDouble": "2.58"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Prime Works",
+        "title": "Full Stack Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1688169600000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "189000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1760568976692"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8b2"
+    },
+    "fullName": "Hamza Khan",
+    "email": "hamza.khan.19@example.com",
+    "phone": "+92-311-6105691",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "headline": "Full Stack Developer | 2 yrs experience",
+    "skills": [
+      "Git",
+      "JavaScript",
+      "MySQL",
+      "Laravel",
+      "TypeScript",
+      "REST APIs",
+      "Teamwork"
+    ],
+    "experienceYears": {
+      "$numberInt": "2"
+    },
+    "education": [
+      {
+        "degree": "BBA",
+        "field": "Computer Science",
+        "institute": "University of the Punjab",
+        "graduationYear": {
+          "$numberInt": "2023"
+        },
+        "cgpa": {
+          "$numberDouble": "3.58"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Vertex Works",
+        "title": "Frontend Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1688169600000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "211000"
+    },
+    "preferredWorkMode": "Remote",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1773409285544"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8b3"
+    },
+    "fullName": "Saba Abbasi",
+    "email": "saba.abbasi.20@example.com",
+    "phone": "+92-341-3665885",
+    "location": {
+      "city": "Rawalpindi",
+      "country": "Pakistan"
+    },
+    "headline": "Data Scientist | 0 yrs experience",
+    "skills": [
+      "SQL",
+      "PyTorch",
+      "Machine Learning",
+      "English",
+      "Git"
+    ],
+    "experienceYears": {
+      "$numberInt": "0"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Artificial Intelligence",
+        "institute": "NED University",
+        "graduationYear": {
+          "$numberInt": "2025"
+        },
+        "cgpa": {
+          "$numberDouble": "2.45"
+        }
+      }
+    ],
+    "workHistory": [],
+    "expectedSalary": {
+      "$numberInt": "114000"
+    },
+    "preferredWorkMode": "Remote",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1717355111382"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8b4"
+    },
+    "fullName": "Hassan Mirza",
+    "email": "hassan.mirza.21@example.com",
+    "phone": "+92-327-2230839",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "headline": "Content Writer | 0 yrs experience",
+    "skills": [
+      "Copywriting",
+      "Content Writing",
+      "Facebook Ads",
+      "Canva",
+      "Email Marketing",
+      "Social Media",
+      "Problem Solving",
+      "Excel"
+    ],
+    "experienceYears": {
+      "$numberInt": "0"
+    },
+    "education": [
+      {
+        "degree": "BBA",
+        "field": "Marketing",
+        "institute": "University of the Punjab",
+        "graduationYear": {
+          "$numberInt": "2025"
+        },
+        "cgpa": {
+          "$numberDouble": "3.63"
+        }
+      }
+    ],
+    "workHistory": [],
+    "expectedSalary": {
+      "$numberInt": "65000"
+    },
+    "preferredWorkMode": "Remote",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1738859572157"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8b4.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8b5"
+    },
+    "fullName": "Maryam Chaudhry",
+    "email": "maryam.chaudhry.22@example.com",
+    "phone": "+92-328-3013532",
+    "location": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "headline": "Site Reliability Engineer | 1 yrs experience",
+    "skills": [
+      "GCP",
+      "Networking",
+      "Python",
+      "Git"
+    ],
+    "experienceYears": {
+      "$numberInt": "1"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Software Engineering",
+        "institute": "The University of Faisalabad",
+        "graduationYear": {
+          "$numberInt": "2025"
+        },
+        "cgpa": {
+          "$numberDouble": "2.51"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Pak Innovations",
+        "title": "Site Reliability Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1751328000000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "183000"
+    },
+    "preferredWorkMode": "Hybrid",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1729312538948"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8b6"
+    },
+    "fullName": "Anum Chaudhry",
+    "email": "anum.chaudhry.23@example.com",
+    "phone": "+92-309-1845056",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "headline": "Site Reliability Engineer | 1 yrs experience",
+    "skills": [
+      "Terraform",
+      "Git",
+      "Docker",
+      "Jenkins",
+      "GCP",
+      "Linux",
+      "Communication",
+      "English"
+    ],
+    "experienceYears": {
+      "$numberInt": "1"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Software Engineering",
+        "institute": "NED University",
+        "graduationYear": {
+          "$numberInt": "2023"
+        },
+        "cgpa": {
+          "$numberDouble": "2.69"
+        }
+      },
+      {
+        "degree": "MS",
+        "field": "Software Engineering",
+        "institute": "Bahria University",
+        "graduationYear": {
+          "$numberInt": "2025"
+        },
+        "cgpa": {
+          "$numberDouble": "2.63"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Zeta Ventures",
+        "title": "DevOps Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1751328000000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "200000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1787481460009"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8b6.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8b7"
+    },
+    "fullName": "Bilal Ahmed",
+    "email": "bilal.ahmed.24@example.com",
+    "phone": "+92-320-5849688",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "headline": "Computer Vision Engineer | 12 yrs experience",
+    "skills": [
+      "NumPy",
+      "SQL",
+      "Statistics",
+      "Computer Vision",
+      "NLP",
+      "Spark",
+      "Machine Learning",
+      "Deep Learning"
+    ],
+    "experienceYears": {
+      "$numberInt": "12"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Artificial Intelligence",
+        "institute": "The University of Faisalabad",
+        "graduationYear": {
+          "$numberInt": "2013"
+        },
+        "cgpa": {
+          "$numberDouble": "3.48"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Crescent Technologies",
+        "title": "Data Scientist",
+        "from": {
+          "$date": {
+            "$numberLong": "1372636800000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1404172800000"
+          }
+        }
+      },
+      {
+        "company": "Vertex Systems",
+        "title": "Computer Vision Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1404172800000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1530316800000"
+          }
+        }
+      },
+      {
+        "company": "Net Global",
+        "title": "Machine Learning Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1530316800000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1624924800000"
+          }
+        }
+      },
+      {
+        "company": "Swift Systems",
+        "title": "NLP Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1624924800000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1656460800000"
+          }
+        }
+      },
+      {
+        "company": "Prime Works",
+        "title": "Business Intelligence Analyst",
+        "from": {
+          "$date": {
+            "$numberLong": "1656460800000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1719532800000"
+          }
+        }
+      },
+      {
+        "company": "Zeta Works",
+        "title": "Machine Learning Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1719532800000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "468000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1773198778641"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8b7.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8b8"
+    },
+    "fullName": "Umar Javed",
+    "email": "umar.javed.25@example.com",
+    "phone": "+92-349-2691534",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "headline": "Content Writer | 5 yrs experience",
+    "skills": [
+      "SEO",
+      "Copywriting",
+      "Content Writing",
+      "Facebook Ads",
+      "Google Ads",
+      "Canva",
+      "Google Analytics",
+      "Social Media"
+    ],
+    "experienceYears": {
+      "$numberInt": "5"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Marketing",
+        "institute": "LUMS",
+        "graduationYear": {
+          "$numberInt": "2018"
+        },
+        "cgpa": {
+          "$numberDouble": "3.18"
+        }
+      },
+      {
+        "degree": "MS",
+        "field": "Marketing",
+        "institute": "Bahria University",
+        "graduationYear": {
+          "$numberInt": "2020"
+        },
+        "cgpa": {
+          "$numberDouble": "2.83"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Pak Logic",
+        "title": "Digital Marketing Executive",
+        "from": {
+          "$date": {
+            "$numberLong": "1593561600000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1656633600000"
+          }
+        }
+      },
+      {
+        "company": "Indus Innovations",
+        "title": "Social Media Manager",
+        "from": {
+          "$date": {
+            "$numberLong": "1656633600000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "127000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1719000048943"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8b8.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8b9"
+    },
+    "fullName": "Iqra Iqbal",
+    "email": "iqra.iqbal.26@example.com",
+    "phone": "+92-306-3939021",
+    "location": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "headline": "SOC Analyst | 1 yrs experience",
+    "skills": [
+      "SIEM",
+      "Network Security",
+      "Cloud Security"
+    ],
+    "experienceYears": {
+      "$numberInt": "1"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Cyber Security",
+        "institute": "COMSATS",
+        "graduationYear": {
+          "$numberInt": "2025"
+        },
+        "cgpa": {
+          "$numberDouble": "3.44"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Vertex Labs",
+        "title": "Penetration Tester",
+        "from": {
+          "$date": {
+            "$numberLong": "1751328000000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "197000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1713006369945"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8b9.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8ba"
+    },
+    "fullName": "Muhammad Farooq",
+    "email": "muhammad.farooq.27@example.com",
+    "phone": "+92-333-8659119",
+    "location": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "headline": "Sales Coordinator | 15 yrs experience",
+    "skills": [
+      "Cold Calling",
+      "Lead Generation",
+      "Market Research",
+      "Communication",
+      "CRM",
+      "Negotiation",
+      "B2B Sales",
+      "Problem Solving"
+    ],
+    "experienceYears": {
+      "$numberInt": "15"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Business Administration",
+        "institute": "UET Lahore",
+        "graduationYear": {
+          "$numberInt": "2011"
+        },
+        "cgpa": {
+          "$numberDouble": "3.36"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Swift Innovations",
+        "title": "Business Development Manager",
+        "from": {
+          "$date": {
+            "$numberLong": "1309478400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1341014400000"
+          }
+        }
+      },
+      {
+        "company": "Apex Technologies",
+        "title": "Account Manager",
+        "from": {
+          "$date": {
+            "$numberLong": "1341014400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1404086400000"
+          }
+        }
+      },
+      {
+        "company": "Blue Solutions",
+        "title": "Sales Coordinator",
+        "from": {
+          "$date": {
+            "$numberLong": "1404086400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1498694400000"
+          }
+        }
+      },
+      {
+        "company": "Soft Innovations",
+        "title": "Sales Executive",
+        "from": {
+          "$date": {
+            "$numberLong": "1498694400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1530230400000"
+          }
+        }
+      },
+      {
+        "company": "Prime Group",
+        "title": "Business Development Manager",
+        "from": {
+          "$date": {
+            "$numberLong": "1530230400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1624838400000"
+          }
+        }
+      },
+      {
+        "company": "Ravi Labs",
+        "title": "Sales Executive",
+        "from": {
+          "$date": {
+            "$numberLong": "1624838400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1656374400000"
+          }
+        }
+      },
+      {
+        "company": "Green Group",
+        "title": "Sales Coordinator",
+        "from": {
+          "$date": {
+            "$numberLong": "1656374400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1687910400000"
+          }
+        }
+      },
+      {
+        "company": "Orbit Ventures",
+        "title": "Account Manager",
+        "from": {
+          "$date": {
+            "$numberLong": "1687910400000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "288000"
+    },
+    "preferredWorkMode": "Hybrid",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1756131478508"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8ba.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8bb"
+    },
+    "fullName": "Saad Mirza",
+    "email": "saad.mirza.28@example.com",
+    "phone": "+92-343-4691960",
+    "location": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "headline": "MERN Stack Developer | 0 yrs experience",
+    "skills": [
+      "Node.js",
+      "Angular",
+      "Git",
+      "GraphQL",
+      ".NET",
+      "TypeScript"
+    ],
+    "experienceYears": {
+      "$numberInt": "0"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Computer Science",
+        "institute": "Riphah International University",
+        "graduationYear": {
+          "$numberInt": "2026"
+        },
+        "cgpa": {
+          "$numberDouble": "3.98"
+        }
+      }
+    ],
+    "workHistory": [],
+    "expectedSalary": {
+      "$numberInt": "161000"
+    },
+    "preferredWorkMode": "Hybrid",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1729135655355"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8bb.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8bc"
+    },
+    "fullName": "Talha Aslam",
+    "email": "talha.aslam.29@example.com",
+    "phone": "+92-310-4556257",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "headline": "Frontend Developer | 1 yrs experience",
+    "skills": [
+      "TypeScript",
+      "Java",
+      "Flutter",
+      ".NET",
+      "Angular",
+      "PHP",
+      "React",
+      "JavaScript",
+      "Spring Boot"
+    ],
+    "experienceYears": {
+      "$numberInt": "1"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Computer Science",
+        "institute": "LUMS",
+        "graduationYear": {
+          "$numberInt": "2025"
+        },
+        "cgpa": {
+          "$numberDouble": "2.42"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Pak Consulting",
+        "title": "Mobile App Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1751328000000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "154000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1711741094955"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8bd"
+    },
+    "fullName": "Abdullah Qureshi",
+    "email": "abdullah.qureshi.30@example.com",
+    "phone": "+92-349-2845537",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "headline": "Java Developer | 4 yrs experience",
+    "skills": [
+      "PHP",
+      "Node.js",
+      "Laravel",
+      "JavaScript",
+      "Flutter",
+      "React",
+      "Django",
+      "Excel",
+      "Git"
+    ],
+    "experienceYears": {
+      "$numberInt": "4"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Computer Science",
+        "institute": "NUST",
+        "graduationYear": {
+          "$numberInt": "2021"
+        },
+        "cgpa": {
+          "$numberDouble": "2.99"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Info Consulting",
+        "title": "MERN Stack Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1625097600000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "205000"
+    },
+    "preferredWorkMode": "Hybrid",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1793450343511"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8bd.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8be"
+    },
+    "fullName": "Waleed Nawaz",
+    "email": "waleed.nawaz.31@example.com",
+    "phone": "+92-313-5331473",
+    "location": {
+      "city": "Faisalabad",
+      "country": "Pakistan"
+    },
+    "headline": "Account Manager | 7 yrs experience",
+    "skills": [
+      "Communication",
+      "B2B Sales",
+      "CRM"
+    ],
+    "experienceYears": {
+      "$numberInt": "7"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Business Administration",
+        "institute": "UET Lahore",
+        "graduationYear": {
+          "$numberInt": "2019"
+        },
+        "cgpa": {
+          "$numberDouble": "2.84"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Code Solutions",
+        "title": "Sales Executive",
+        "from": {
+          "$date": {
+            "$numberLong": "1561939200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1625011200000"
+          }
+        }
+      },
+      {
+        "company": "Pak Works",
+        "title": "Sales Coordinator",
+        "from": {
+          "$date": {
+            "$numberLong": "1625011200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1656547200000"
+          }
+        }
+      },
+      {
+        "company": "Data Innovations",
+        "title": "Account Manager",
+        "from": {
+          "$date": {
+            "$numberLong": "1656547200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1719619200000"
+          }
+        }
+      },
+      {
+        "company": "Zeta Innovations",
+        "title": "Business Development Manager",
+        "from": {
+          "$date": {
+            "$numberLong": "1719619200000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "107000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1792020603395"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8be.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8bf"
+    },
+    "fullName": "Noor Butt",
+    "email": "noor.butt.32@example.com",
+    "phone": "+92-345-5718038",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "headline": "Software Engineer | 12 yrs experience",
+    "skills": [
+      "REST APIs",
+      "React",
+      "Java",
+      "Git",
+      "English",
+      "Teamwork"
+    ],
+    "experienceYears": {
+      "$numberInt": "12"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Computer Science",
+        "institute": "The University of Faisalabad",
+        "graduationYear": {
+          "$numberInt": "2014"
+        },
+        "cgpa": {
+          "$numberDouble": "2.55"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Digi Ventures",
+        "title": "Frontend Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1404172800000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1467244800000"
+          }
+        }
+      },
+      {
+        "company": "Indus Technologies",
+        "title": "Java Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1467244800000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1561852800000"
+          }
+        }
+      },
+      {
+        "company": "Apex Works",
+        "title": "Full Stack Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1561852800000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1687996800000"
+          }
+        }
+      },
+      {
+        "company": "Net Digital",
+        "title": "Full Stack Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1687996800000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "451000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1741400938019"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8bf.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8c0"
+    },
+    "fullName": "Abdullah Javed",
+    "email": "abdullah.javed.33@example.com",
+    "phone": "+92-301-0484270",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "headline": ".NET Developer | 5 yrs experience",
+    "skills": [
+      "MongoDB",
+      "Flutter",
+      "Spring Boot",
+      "REST APIs",
+      "Python",
+      "Angular",
+      "GraphQL"
+    ],
+    "experienceYears": {
+      "$numberInt": "5"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Computer Science",
+        "institute": "COMSATS",
+        "graduationYear": {
+          "$numberInt": "2021"
+        },
+        "cgpa": {
+          "$numberDouble": "2.7"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Margalla Innovations",
+        "title": "Software Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1625097600000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1656633600000"
+          }
+        }
+      },
+      {
+        "company": "Net Logic",
+        "title": "Frontend Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1656633600000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1688169600000"
+          }
+        }
+      },
+      {
+        "company": "Nova Innovations",
+        "title": "Software Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1688169600000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "224000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1773745578417"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8c0.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8c1"
+    },
+    "fullName": "Sana Siddiqui",
+    "email": "sana.siddiqui.34@example.com",
+    "phone": "+92-334-3349213",
+    "location": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "headline": "Accountant | 15 yrs experience",
+    "skills": [
+      "Power BI",
+      "Budgeting",
+      "Accounting",
+      "QuickBooks",
+      "Auditing"
+    ],
+    "experienceYears": {
+      "$numberInt": "15"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Accounting & Finance",
+        "institute": "The University of Faisalabad",
+        "graduationYear": {
+          "$numberInt": "2010"
+        },
+        "cgpa": {
+          "$numberDouble": "3.37"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Crescent Works",
+        "title": "Accountant",
+        "from": {
+          "$date": {
+            "$numberLong": "1277942400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1341014400000"
+          }
+        }
+      },
+      {
+        "company": "Data Systems",
+        "title": "Tax Consultant",
+        "from": {
+          "$date": {
+            "$numberLong": "1341014400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1404086400000"
+          }
+        }
+      },
+      {
+        "company": "Green Solutions",
+        "title": "Audit Associate",
+        "from": {
+          "$date": {
+            "$numberLong": "1404086400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1467158400000"
+          }
+        }
+      },
+      {
+        "company": "Info Labs",
+        "title": "Financial Analyst",
+        "from": {
+          "$date": {
+            "$numberLong": "1467158400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1498694400000"
+          }
+        }
+      },
+      {
+        "company": "Blue Innovations",
+        "title": "Tax Consultant",
+        "from": {
+          "$date": {
+            "$numberLong": "1498694400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1593302400000"
+          }
+        }
+      },
+      {
+        "company": "Margalla Digital",
+        "title": "Financial Analyst",
+        "from": {
+          "$date": {
+            "$numberLong": "1593302400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1719446400000"
+          }
+        }
+      },
+      {
+        "company": "Pak Consulting",
+        "title": "Tax Consultant",
+        "from": {
+          "$date": {
+            "$numberLong": "1719446400000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "355000"
+    },
+    "preferredWorkMode": "Remote",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1759035518372"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8c1.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8c2"
+    },
+    "fullName": "Talha Abbasi",
+    "email": "talha.abbasi.35@example.com",
+    "phone": "+92-317-5146272",
+    "location": {
+      "city": "Peshawar",
+      "country": "Pakistan"
+    },
+    "headline": "Platform Engineer | 7 yrs experience",
+    "skills": [
+      "Git",
+      "Azure",
+      "Jenkins",
+      "Networking",
+      "GCP",
+      "Bash",
+      "Docker"
+    ],
+    "experienceYears": {
+      "$numberInt": "7"
+    },
+    "education": [
+      {
+        "degree": "Intermediate",
+        "field": "Software Engineering",
+        "institute": "IBA Karachi",
+        "graduationYear": {
+          "$numberInt": "2019"
+        },
+        "cgpa": {
+          "$numberDouble": "3.33"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Margalla Ventures",
+        "title": "Cloud Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1561939200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1625011200000"
+          }
+        }
+      },
+      {
+        "company": "Tech Labs",
+        "title": "DevOps Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1625011200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1751155200000"
+          }
+        }
+      },
+      {
+        "company": "Tech Labs",
+        "title": "Cloud Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1751155200000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "258000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1723977235286"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8c2.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8c3"
+    },
+    "fullName": "Areeba Malik",
+    "email": "areeba.malik.36@example.com",
+    "phone": "+92-307-9909401",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "headline": "Social Media Manager | 7 yrs experience",
+    "skills": [
+      "Email Marketing",
+      "Copywriting",
+      "Social Media",
+      "Google Analytics",
+      "SEO",
+      "Git"
+    ],
+    "experienceYears": {
+      "$numberInt": "7"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Marketing",
+        "institute": "IBA Karachi",
+        "graduationYear": {
+          "$numberInt": "2019"
+        },
+        "cgpa": {
+          "$numberDouble": "3.54"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Indus Works",
+        "title": "Social Media Manager",
+        "from": {
+          "$date": {
+            "$numberLong": "1561939200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1688083200000"
+          }
+        }
+      },
+      {
+        "company": "Crescent Consulting",
+        "title": "SEO Specialist",
+        "from": {
+          "$date": {
+            "$numberLong": "1688083200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1719619200000"
+          }
+        }
+      },
+      {
+        "company": "Ravi Systems",
+        "title": "Digital Marketing Executive",
+        "from": {
+          "$date": {
+            "$numberLong": "1719619200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1751155200000"
+          }
+        }
+      },
+      {
+        "company": "Info Group",
+        "title": "Digital Marketing Executive",
+        "from": {
+          "$date": {
+            "$numberLong": "1751155200000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "173000"
+    },
+    "preferredWorkMode": "Hybrid",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1713653302087"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8c3.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8c4"
+    },
+    "fullName": "Asad Malik",
+    "email": "asad.malik.37@example.com",
+    "phone": "+92-348-6640524",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "headline": "MERN Stack Developer | 6 yrs experience",
+    "skills": [
+      "MySQL",
+      "Angular",
+      "Django",
+      "PHP",
+      "Problem Solving"
+    ],
+    "experienceYears": {
+      "$numberInt": "6"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Computer Science",
+        "institute": "Air University",
+        "graduationYear": {
+          "$numberInt": "2020"
+        },
+        "cgpa": {
+          "$numberDouble": "3.94"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Zeta Works",
+        "title": "Frontend Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1593561600000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1656633600000"
+          }
+        }
+      },
+      {
+        "company": "Tech Solutions",
+        "title": "Backend Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1656633600000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1751241600000"
+          }
+        }
+      },
+      {
+        "company": "Ravi Logic",
+        "title": "Full Stack Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1751241600000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "232000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1729222996289"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8c4.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8c5"
+    },
+    "fullName": "Zainab Sheikh",
+    "email": "zainab.sheikh.38@example.com",
+    "phone": "+92-329-0609840",
+    "location": {
+      "city": "Sialkot",
+      "country": "Pakistan"
+    },
+    "headline": "MERN Stack Developer | 1 yrs experience",
+    "skills": [
+      "MongoDB",
+      "Node.js",
+      "Laravel",
+      "React",
+      "GraphQL",
+      "PostgreSQL"
+    ],
+    "experienceYears": {
+      "$numberInt": "1"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Computer Science",
+        "institute": "GC University Faisalabad",
+        "graduationYear": {
+          "$numberInt": "2025"
+        },
+        "cgpa": {
+          "$numberDouble": "2.86"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Bright Systems",
+        "title": "Software Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1751328000000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "117000"
+    },
+    "preferredWorkMode": "Hybrid",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1734160096227"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8c5.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8c6"
+    },
+    "fullName": "Ali Javed",
+    "email": "ali.javed.39@example.com",
+    "phone": "+92-317-1669126",
+    "location": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "headline": "UI/UX Designer | 8 yrs experience",
+    "skills": [
+      "Adobe XD",
+      "Prototyping",
+      "CSS",
+      "HTML",
+      "Figma",
+      "Usability Testing",
+      "User Research"
+    ],
+    "experienceYears": {
+      "$numberInt": "8"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Design",
+        "institute": "IBA Karachi",
+        "graduationYear": {
+          "$numberInt": "2016"
+        },
+        "cgpa": {
+          "$numberDouble": "2.96"
+        }
+      },
+      {
+        "degree": "MS",
+        "field": "Design",
+        "institute": "University of the Punjab",
+        "graduationYear": {
+          "$numberInt": "2018"
+        },
+        "cgpa": {
+          "$numberDouble": "3.14"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Soft Works",
+        "title": "Product Designer",
+        "from": {
+          "$date": {
+            "$numberLong": "1530403200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1625011200000"
+          }
+        }
+      },
+      {
+        "company": "Crescent Ventures",
+        "title": "UI/UX Designer",
+        "from": {
+          "$date": {
+            "$numberLong": "1625011200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1751155200000"
+          }
+        }
+      },
+      {
+        "company": "Prime Technologies",
+        "title": "UX Researcher",
+        "from": {
+          "$date": {
+            "$numberLong": "1751155200000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "274000"
+    },
+    "preferredWorkMode": "Hybrid",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1742303301143"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8c6.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8c7"
+    },
+    "fullName": "Hassan Saleem",
+    "email": "hassan.saleem.40@example.com",
+    "phone": "+92-317-5567834",
+    "location": {
+      "city": "Faisalabad",
+      "country": "Pakistan"
+    },
+    "headline": "SEO Specialist | 10 yrs experience",
+    "skills": [
+      "Copywriting",
+      "Content Writing",
+      "HubSpot",
+      "Google Analytics",
+      "SEO",
+      "Git",
+      "English"
+    ],
+    "experienceYears": {
+      "$numberInt": "10"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Marketing",
+        "institute": "GC University Faisalabad",
+        "graduationYear": {
+          "$numberInt": "2016"
+        },
+        "cgpa": {
+          "$numberDouble": "3.76"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Prime Digital",
+        "title": "Digital Marketing Executive",
+        "from": {
+          "$date": {
+            "$numberLong": "1467331200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1593475200000"
+          }
+        }
+      },
+      {
+        "company": "Indus Innovations",
+        "title": "Content Writer",
+        "from": {
+          "$date": {
+            "$numberLong": "1593475200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1688083200000"
+          }
+        }
+      },
+      {
+        "company": "Digi Systems",
+        "title": "Social Media Manager",
+        "from": {
+          "$date": {
+            "$numberLong": "1688083200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1719619200000"
+          }
+        }
+      },
+      {
+        "company": "Data Systems",
+        "title": "Social Media Manager",
+        "from": {
+          "$date": {
+            "$numberLong": "1719619200000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "172000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1795161981737"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8c7.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8c8"
+    },
+    "fullName": "Zain Malik",
+    "email": "zain.malik.41@example.com",
+    "phone": "+92-301-5009720",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "headline": "Mobile App Developer | 1 yrs experience",
+    "skills": [
+      "PHP",
+      "PostgreSQL",
+      "Laravel",
+      "C#",
+      "TypeScript",
+      "React",
+      "MongoDB",
+      "Flutter",
+      "Python",
+      "English"
+    ],
+    "experienceYears": {
+      "$numberInt": "1"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Computer Science",
+        "institute": "FAST-NUCES",
+        "graduationYear": {
+          "$numberInt": "2024"
+        },
+        "cgpa": {
+          "$numberDouble": "3.12"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Blue Innovations",
+        "title": ".NET Developer",
+        "from": {
+          "$date": {
+            "$numberLong": "1719792000000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "176000"
+    },
+    "preferredWorkMode": "Hybrid",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1730162086521"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8c8.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8c9"
+    },
+    "fullName": "Muhammad Aslam",
+    "email": "muhammad.aslam.42@example.com",
+    "phone": "+92-331-0325659",
+    "location": {
+      "city": "Rawalpindi",
+      "country": "Pakistan"
+    },
+    "headline": "Penetration Tester | 2 yrs experience",
+    "skills": [
+      "SOC",
+      "Firewalls",
+      "SIEM",
+      "Penetration Testing",
+      "ISO 27001",
+      "Python",
+      "Cloud Security",
+      "Communication"
+    ],
+    "experienceYears": {
+      "$numberInt": "2"
+    },
+    "education": [
+      {
+        "degree": "BBA",
+        "field": "Cyber Security",
+        "institute": "IBA Karachi",
+        "graduationYear": {
+          "$numberInt": "2023"
+        },
+        "cgpa": {
+          "$numberDouble": "2.81"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Apex Labs",
+        "title": "Security Analyst",
+        "from": {
+          "$date": {
+            "$numberLong": "1688169600000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "178000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1731280340603"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8c9.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8ca"
+    },
+    "fullName": "Haris Rana",
+    "email": "haris.rana.43@example.com",
+    "phone": "+92-348-1344699",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "headline": "Tax Consultant | 10 yrs experience",
+    "skills": [
+      "Accounting",
+      "Taxation",
+      "SAP",
+      "Power BI",
+      "Budgeting",
+      "Financial Reporting",
+      "Auditing",
+      "IFRS",
+      "Excel",
+      "Problem Solving"
+    ],
+    "experienceYears": {
+      "$numberInt": "10"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Accounting & Finance",
+        "institute": "COMSATS",
+        "graduationYear": {
+          "$numberInt": "2016"
+        },
+        "cgpa": {
+          "$numberDouble": "3.89"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Swift Ventures",
+        "title": "Audit Associate",
+        "from": {
+          "$date": {
+            "$numberLong": "1467331200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1593475200000"
+          }
+        }
+      },
+      {
+        "company": "Cloud Labs",
+        "title": "Audit Associate",
+        "from": {
+          "$date": {
+            "$numberLong": "1593475200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1688083200000"
+          }
+        }
+      },
+      {
+        "company": "Green Solutions",
+        "title": "Audit Associate",
+        "from": {
+          "$date": {
+            "$numberLong": "1688083200000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "224000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1738889398220"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8ca.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8cb"
+    },
+    "fullName": "Kiran Saleem",
+    "email": "kiran.saleem.44@example.com",
+    "phone": "+92-344-0247924",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "headline": "NLP Engineer | 0 yrs experience",
+    "skills": [
+      "NLP",
+      "Computer Vision",
+      "NumPy",
+      "Power BI",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "experienceYears": {
+      "$numberInt": "0"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Artificial Intelligence",
+        "institute": "IBA Karachi",
+        "graduationYear": {
+          "$numberInt": "2025"
+        },
+        "cgpa": {
+          "$numberDouble": "2.72"
+        }
+      }
+    ],
+    "workHistory": [],
+    "expectedSalary": {
+      "$numberInt": "171000"
+    },
+    "preferredWorkMode": "Remote",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1747289995177"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8cb.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8cc"
+    },
+    "fullName": "Muhammad Mirza",
+    "email": "muhammad.mirza.45@example.com",
+    "phone": "+92-333-2640845",
+    "location": {
+      "city": "Rawalpindi",
+      "country": "Pakistan"
+    },
+    "headline": "Platform Engineer | 15 yrs experience",
+    "skills": [
+      "Networking",
+      "Bash",
+      "Prometheus",
+      "Python",
+      "AWS",
+      "Linux"
+    ],
+    "experienceYears": {
+      "$numberInt": "15"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Software Engineering",
+        "institute": "GC University Faisalabad",
+        "graduationYear": {
+          "$numberInt": "2011"
+        },
+        "cgpa": {
+          "$numberDouble": "3.48"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Data Innovations",
+        "title": "DevOps Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1309478400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1341014400000"
+          }
+        }
+      },
+      {
+        "company": "Ravi Global",
+        "title": "Cloud Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1341014400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1372550400000"
+          }
+        }
+      },
+      {
+        "company": "Indus Global",
+        "title": "Site Reliability Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1372550400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1435622400000"
+          }
+        }
+      },
+      {
+        "company": "Green Ventures",
+        "title": "Site Reliability Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1435622400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1561766400000"
+          }
+        }
+      },
+      {
+        "company": "Nova Innovations",
+        "title": "Cloud Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1561766400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1656374400000"
+          }
+        }
+      },
+      {
+        "company": "Bright Works",
+        "title": "Cloud Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1656374400000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1750982400000"
+          }
+        }
+      },
+      {
+        "company": "Vertex Solutions",
+        "title": "DevOps Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1750982400000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "443000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1706873914036"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8cc.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8cd"
+    },
+    "fullName": "Waleed Mirza",
+    "email": "waleed.mirza.46@example.com",
+    "phone": "+92-333-8510101",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "headline": "Cloud Engineer | 3 yrs experience",
+    "skills": [
+      "Prometheus",
+      "Terraform",
+      "Docker",
+      "Bash",
+      "Git",
+      "Python",
+      "Kubernetes",
+      "Ansible",
+      "Azure",
+      "Teamwork",
+      "English"
+    ],
+    "experienceYears": {
+      "$numberInt": "3"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Software Engineering",
+        "institute": "IBA Karachi",
+        "graduationYear": {
+          "$numberInt": "2023"
+        },
+        "cgpa": {
+          "$numberDouble": "2.68"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Orbit Works",
+        "title": "Site Reliability Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1688169600000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "258000"
+    },
+    "preferredWorkMode": "Onsite",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1795680487829"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8cd.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8ce"
+    },
+    "fullName": "Muhammad Khan",
+    "email": "muhammad.khan.47@example.com",
+    "phone": "+92-328-7602100",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "headline": "SEO Specialist | 7 yrs experience",
+    "skills": [
+      "Google Ads",
+      "Copywriting",
+      "Facebook Ads",
+      "Email Marketing",
+      "HubSpot"
+    ],
+    "experienceYears": {
+      "$numberInt": "7"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Marketing",
+        "institute": "UET Lahore",
+        "graduationYear": {
+          "$numberInt": "2019"
+        },
+        "cgpa": {
+          "$numberDouble": "2.39"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Apex Group",
+        "title": "SEO Specialist",
+        "from": {
+          "$date": {
+            "$numberLong": "1561939200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1625011200000"
+          }
+        }
+      },
+      {
+        "company": "Digi Digital",
+        "title": "SEO Specialist",
+        "from": {
+          "$date": {
+            "$numberLong": "1625011200000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1719619200000"
+          }
+        }
+      },
+      {
+        "company": "Orbit Works",
+        "title": "SEO Specialist",
+        "from": {
+          "$date": {
+            "$numberLong": "1719619200000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "143000"
+    },
+    "preferredWorkMode": "Hybrid",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1729314734595"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8ce.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8cf"
+    },
+    "fullName": "Umar Qureshi",
+    "email": "umar.qureshi.48@example.com",
+    "phone": "+92-306-9453078",
+    "location": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "headline": "SEO Specialist | 3 yrs experience",
+    "skills": [
+      "Social Media",
+      "Facebook Ads",
+      "Google Analytics",
+      "SEO",
+      "Email Marketing",
+      "Communication",
+      "Problem Solving"
+    ],
+    "experienceYears": {
+      "$numberInt": "3"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Marketing",
+        "institute": "FAST-NUCES",
+        "graduationYear": {
+          "$numberInt": "2022"
+        },
+        "cgpa": {
+          "$numberDouble": "2.59"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Smart Solutions",
+        "title": "Digital Marketing Executive",
+        "from": {
+          "$date": {
+            "$numberLong": "1656633600000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "123000"
+    },
+    "preferredWorkMode": "Remote",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1793793971181"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8cf.pdf"
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e8d0"
+    },
+    "fullName": "Zainab Sheikh",
+    "email": "zainab.sheikh.49@example.com",
+    "phone": "+92-337-7533528",
+    "location": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "headline": "Computer Vision Engineer | 6 yrs experience",
+    "skills": [
+      "Pandas",
+      "MongoDB",
+      "TensorFlow",
+      "LLMs",
+      "Git",
+      "Communication"
+    ],
+    "experienceYears": {
+      "$numberInt": "6"
+    },
+    "education": [
+      {
+        "degree": "BS",
+        "field": "Artificial Intelligence",
+        "institute": "UET Lahore",
+        "graduationYear": {
+          "$numberInt": "2018"
+        },
+        "cgpa": {
+          "$numberDouble": "2.85"
+        }
+      },
+      {
+        "degree": "MS",
+        "field": "Artificial Intelligence",
+        "institute": "NUST",
+        "graduationYear": {
+          "$numberInt": "2020"
+        },
+        "cgpa": {
+          "$numberDouble": "3.54"
+        }
+      }
+    ],
+    "workHistory": [
+      {
+        "company": "Tech Consulting",
+        "title": "AI Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1593561600000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1688169600000"
+          }
+        }
+      },
+      {
+        "company": "Apex Digital",
+        "title": "NLP Engineer",
+        "from": {
+          "$date": {
+            "$numberLong": "1688169600000"
+          }
+        },
+        "to": {
+          "$date": {
+            "$numberLong": "1719705600000"
+          }
+        }
+      },
+      {
+        "company": "Green Technologies",
+        "title": "Data Scientist",
+        "from": {
+          "$date": {
+            "$numberLong": "1719705600000"
+          }
+        },
+        "to": null
+      }
+    ],
+    "expectedSalary": {
+      "$numberInt": "277000"
+    },
+    "preferredWorkMode": "Hybrid",
+    "isActive": true,
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1761441160672"
+      }
+    },
+    "resumeUrl": "https://cdn.jobportal.pk/resumes/6b294a48951f95aa36e1e8d0.pdf"
+  }
+]

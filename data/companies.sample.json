@@ -1,0 +1,2292 @@
+[
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e537"
+    },
+    "name": "Zetabright Labs",
+    "registrationNo": "SECP-100000",
+    "industry": "Software House",
+    "size": "11-50",
+    "website": "https://www.zetabrightlabs.pk",
+    "headquarters": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "3.7"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e535"
+        },
+        "name": "Waleed Khan",
+        "email": "waleed.khan0@zetabrightlabs.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e536"
+        },
+        "name": "Waleed Anwar",
+        "email": "waleed.anwar1@zetabrightlabs.pk",
+        "designation": "HR Manager"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1698310439249"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e53c"
+    },
+    "name": "Digiindus Works",
+    "registrationNo": "SECP-100037",
+    "industry": "FMCG",
+    "size": "11-50",
+    "website": "https://www.digiindusworks.pk",
+    "headquarters": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "4.9"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e538"
+        },
+        "name": "Anum Javed",
+        "email": "anum.javed0@digiindusworks.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e539"
+        },
+        "name": "Areeba Anwar",
+        "email": "areeba.anwar1@digiindusworks.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e53a"
+        },
+        "name": "Kashif Raza",
+        "email": "kashif.raza2@digiindusworks.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e53b"
+        },
+        "name": "Imran Rana",
+        "email": "imran.rana3@digiindusworks.pk",
+        "designation": "HR Manager"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1658068856078"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e53f"
+    },
+    "name": "Zetamargalla Logic",
+    "registrationNo": "SECP-100074",
+    "industry": "Information Technology",
+    "size": "201-1000",
+    "website": "https://www.zetamargallalogic.pk",
+    "headquarters": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "4.4"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e53d"
+        },
+        "name": "Noor Akhtar",
+        "email": "noor.akhtar0@zetamargallalogic.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e53e"
+        },
+        "name": "Rabia Ahmed",
+        "email": "rabia.ahmed1@zetamargallalogic.pk",
+        "designation": "Recruiter"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1698976640199"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e542"
+    },
+    "name": "Smartgreen Digital",
+    "registrationNo": "SECP-100111",
+    "industry": "Telecom",
+    "size": "201-1000",
+    "website": "https://www.smartgreendigital.pk",
+    "headquarters": {
+      "city": "Rawalpindi",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "3.1"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e540"
+        },
+        "name": "Rabia Malik",
+        "email": "rabia.malik0@smartgreendigital.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e541"
+        },
+        "name": "Umar Nawaz",
+        "email": "umar.nawaz1@smartgreendigital.pk",
+        "designation": "HR Executive"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1704650305006"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e545"
+    },
+    "name": "Smartswift Global",
+    "registrationNo": "SECP-100148",
+    "industry": "Information Technology",
+    "size": "11-50",
+    "website": "https://www.smartswiftglobal.pk",
+    "headquarters": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "4.3"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e543"
+        },
+        "name": "Shahzaib Aslam",
+        "email": "shahzaib.aslam0@smartswiftglobal.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e544"
+        },
+        "name": "Noor Raza",
+        "email": "noor.raza1@smartswiftglobal.pk",
+        "designation": "Recruiter"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1661528165148"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e548"
+    },
+    "name": "Netgreen Systems",
+    "registrationNo": "SECP-100185",
+    "industry": "E-commerce",
+    "size": "51-200",
+    "website": "https://www.netgreensystems.pk",
+    "headquarters": {
+      "city": "Peshawar",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "3.7"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e546"
+        },
+        "name": "Asad Raza",
+        "email": "asad.raza0@netgreensystems.pk",
+        "designation": "Talent Acquisition Lead"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e547"
+        },
+        "name": "Sana Anwar",
+        "email": "sana.anwar1@netgreensystems.pk",
+        "designation": "HR Manager"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1719357905981"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e54d"
+    },
+    "name": "Brightswift Systems",
+    "registrationNo": "SECP-100222",
+    "industry": "Information Technology",
+    "size": "201-1000",
+    "website": "https://www.brightswiftsystems.pk",
+    "headquarters": {
+      "city": "Faisalabad",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "4.8"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e549"
+        },
+        "name": "Rabia Sheikh",
+        "email": "rabia.sheikh0@brightswiftsystems.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e54a"
+        },
+        "name": "Hafsa Saleem",
+        "email": "hafsa.saleem1@brightswiftsystems.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e54b"
+        },
+        "name": "Iqra Khan",
+        "email": "iqra.khan2@brightswiftsystems.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e54c"
+        },
+        "name": "Danish Qureshi",
+        "email": "danish.qureshi3@brightswiftsystems.pk",
+        "designation": "HR Executive"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1658823459990"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e552"
+    },
+    "name": "Crescentinfo Global",
+    "registrationNo": "SECP-100259",
+    "industry": "Software House",
+    "size": "51-200",
+    "website": "https://www.crescentinfoglobal.pk",
+    "headquarters": {
+      "city": "Faisalabad",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "3.2"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e54e"
+        },
+        "name": "Mehwish Hussain",
+        "email": "mehwish.hussain0@crescentinfoglobal.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e54f"
+        },
+        "name": "Danish Malik",
+        "email": "danish.malik1@crescentinfoglobal.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e550"
+        },
+        "name": "Abdullah Qureshi",
+        "email": "abdullah.qureshi2@crescentinfoglobal.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e551"
+        },
+        "name": "Ayesha Nawaz",
+        "email": "ayesha.nawaz3@crescentinfoglobal.pk",
+        "designation": "Talent Acquisition Lead"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1685779729333"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e554"
+    },
+    "name": "Primezeta Technologies",
+    "registrationNo": "SECP-100296",
+    "industry": "Information Technology",
+    "size": "1-10",
+    "website": "https://www.primezetatechnologies.pk",
+    "headquarters": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "verified": false,
+    "rating": {
+      "$numberDouble": "4.6"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e553"
+        },
+        "name": "Fahad Farooq",
+        "email": "fahad.farooq0@primezetatechnologies.pk",
+        "designation": "Talent Acquisition Lead"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1644495448366"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e557"
+    },
+    "name": "Apexnova Global",
+    "registrationNo": "SECP-100333",
+    "industry": "Banking & Finance",
+    "size": "11-50",
+    "website": "https://www.apexnovaglobal.pk",
+    "headquarters": {
+      "city": "Peshawar",
+      "country": "Pakistan"
+    },
+    "verified": false,
+    "rating": {
+      "$numberDouble": "4.6"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e555"
+        },
+        "name": "Noor Javed",
+        "email": "noor.javed0@apexnovaglobal.pk",
+        "designation": "Talent Acquisition Lead"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e556"
+        },
+        "name": "Ali Iqbal",
+        "email": "ali.iqbal1@apexnovaglobal.pk",
+        "designation": "HR Manager"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1670726307272"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e55a"
+    },
+    "name": "Digibright Digital",
+    "registrationNo": "SECP-100370",
+    "industry": "Software House",
+    "size": "51-200",
+    "website": "https://www.digibrightdigital.pk",
+    "headquarters": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "3.6"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e558"
+        },
+        "name": "Asad Raza",
+        "email": "asad.raza0@digibrightdigital.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e559"
+        },
+        "name": "Fahad Rana",
+        "email": "fahad.rana1@digibrightdigital.pk",
+        "designation": "Recruiter"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1654800866041"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e55e"
+    },
+    "name": "Diginet Systems",
+    "registrationNo": "SECP-100407",
+    "industry": "Software House",
+    "size": "201-1000",
+    "website": "https://www.diginetsystems.pk",
+    "headquarters": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "4.3"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e55b"
+        },
+        "name": "Iqra Anwar",
+        "email": "iqra.anwar0@diginetsystems.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e55c"
+        },
+        "name": "Fahad Malik",
+        "email": "fahad.malik1@diginetsystems.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e55d"
+        },
+        "name": "Sana Tariq",
+        "email": "sana.tariq2@diginetsystems.pk",
+        "designation": "Recruiter"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1685658497432"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e562"
+    },
+    "name": "Netnet Labs",
+    "registrationNo": "SECP-100444",
+    "industry": "Information Technology",
+    "size": "11-50",
+    "website": "https://www.netnetlabs.pk",
+    "headquarters": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "2.9"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e55f"
+        },
+        "name": "Talha Saleem",
+        "email": "talha.saleem0@netnetlabs.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e560"
+        },
+        "name": "Shahzaib Abbasi",
+        "email": "shahzaib.abbasi1@netnetlabs.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e561"
+        },
+        "name": "Noor Rana",
+        "email": "noor.rana2@netnetlabs.pk",
+        "designation": "Recruiter"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1732492699956"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e566"
+    },
+    "name": "Zetaprime Digital",
+    "registrationNo": "SECP-100481",
+    "industry": "Information Technology",
+    "size": "51-200",
+    "website": "https://www.zetaprimedigital.pk",
+    "headquarters": {
+      "city": "Rawalpindi",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "4.2"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e563"
+        },
+        "name": "Abdullah Siddiqui",
+        "email": "abdullah.siddiqui0@zetaprimedigital.pk",
+        "designation": "Talent Acquisition Lead"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e564"
+        },
+        "name": "Mahnoor Nawaz",
+        "email": "mahnoor.nawaz1@zetaprimedigital.pk",
+        "designation": "Talent Acquisition Lead"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e565"
+        },
+        "name": "Hira Sheikh",
+        "email": "hira.sheikh2@zetaprimedigital.pk",
+        "designation": "HR Executive"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1672343953915"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e569"
+    },
+    "name": "Zetabright Group",
+    "registrationNo": "SECP-100518",
+    "industry": "Telecom",
+    "size": "51-200",
+    "website": "https://www.zetabrightgroup.pk",
+    "headquarters": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "verified": false,
+    "rating": {
+      "$numberDouble": "4.4"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e567"
+        },
+        "name": "Bilal Ahmed",
+        "email": "bilal.ahmed0@zetabrightgroup.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e568"
+        },
+        "name": "Iqra Butt",
+        "email": "iqra.butt1@zetabrightgroup.pk",
+        "designation": "HR Manager"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1663299587505"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e56d"
+    },
+    "name": "Softcrescent Innovations",
+    "registrationNo": "SECP-100555",
+    "industry": "Textile",
+    "size": "51-200",
+    "website": "https://www.softcrescentinnovations.pk",
+    "headquarters": {
+      "city": "Rawalpindi",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "3.5"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e56a"
+        },
+        "name": "Laiba Ahmed",
+        "email": "laiba.ahmed0@softcrescentinnovations.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e56b"
+        },
+        "name": "Haris Siddiqui",
+        "email": "haris.siddiqui1@softcrescentinnovations.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e56c"
+        },
+        "name": "Fahad Nawaz",
+        "email": "fahad.nawaz2@softcrescentinnovations.pk",
+        "designation": "HR Executive"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1722845670335"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e56f"
+    },
+    "name": "Pakravi Technologies",
+    "registrationNo": "SECP-100592",
+    "industry": "E-commerce",
+    "size": "1000+",
+    "website": "https://www.pakravitechnologies.pk",
+    "headquarters": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "2.9"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e56e"
+        },
+        "name": "Umar Akhtar",
+        "email": "umar.akhtar0@pakravitechnologies.pk",
+        "designation": "Talent Acquisition Lead"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1678935026047"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e574"
+    },
+    "name": "Primeinfo Consulting",
+    "registrationNo": "SECP-100629",
+    "industry": "Software House",
+    "size": "11-50",
+    "website": "https://www.primeinfoconsulting.pk",
+    "headquarters": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "4.7"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e570"
+        },
+        "name": "Noor Nawaz",
+        "email": "noor.nawaz0@primeinfoconsulting.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e571"
+        },
+        "name": "Imran Nawaz",
+        "email": "imran.nawaz1@primeinfoconsulting.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e572"
+        },
+        "name": "Saad Siddiqui",
+        "email": "saad.siddiqui2@primeinfoconsulting.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e573"
+        },
+        "name": "Bilal Hussain",
+        "email": "bilal.hussain3@primeinfoconsulting.pk",
+        "designation": "HR Executive"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1734509208769"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e578"
+    },
+    "name": "Primeswift Digital",
+    "registrationNo": "SECP-100666",
+    "industry": "Information Technology",
+    "size": "11-50",
+    "website": "https://www.primeswiftdigital.pk",
+    "headquarters": {
+      "city": "Quetta",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "2.9"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e575"
+        },
+        "name": "Faisal Hussain",
+        "email": "faisal.hussain0@primeswiftdigital.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e576"
+        },
+        "name": "Imran Chaudhry",
+        "email": "imran.chaudhry1@primeswiftdigital.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e577"
+        },
+        "name": "Imran Farooq",
+        "email": "imran.farooq2@primeswiftdigital.pk",
+        "designation": "Recruiter"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1685221253572"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e57b"
+    },
+    "name": "Pakzeta Digital",
+    "registrationNo": "SECP-100703",
+    "industry": "Information Technology",
+    "size": "11-50",
+    "website": "https://www.pakzetadigital.pk",
+    "headquarters": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "4.7"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e579"
+        },
+        "name": "Umar Hussain",
+        "email": "umar.hussain0@pakzetadigital.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e57a"
+        },
+        "name": "Fatima Anwar",
+        "email": "fatima.anwar1@pakzetadigital.pk",
+        "designation": "Recruiter"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1652035398119"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e57d"
+    },
+    "name": "Apexswift Consulting",
+    "registrationNo": "SECP-100740",
+    "industry": "Telecom",
+    "size": "51-200",
+    "website": "https://www.apexswiftconsulting.pk",
+    "headquarters": {
+      "city": "Sialkot",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "4.9"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e57c"
+        },
+        "name": "Talha Malik",
+        "email": "talha.malik0@apexswiftconsulting.pk",
+        "designation": "HR Executive"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1727423193375"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e580"
+    },
+    "name": "Greeninfo Digital",
+    "registrationNo": "SECP-100777",
+    "industry": "Information Technology",
+    "size": "1000+",
+    "website": "https://www.greeninfodigital.pk",
+    "headquarters": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "verified": false,
+    "rating": {
+      "$numberDouble": "3.4"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e57e"
+        },
+        "name": "Hamza Hussain",
+        "email": "hamza.hussain0@greeninfodigital.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e57f"
+        },
+        "name": "Faisal Sheikh",
+        "email": "faisal.sheikh1@greeninfodigital.pk",
+        "designation": "HR Manager"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1725486959873"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e585"
+    },
+    "name": "Cloudorbit Innovations",
+    "registrationNo": "SECP-100814",
+    "industry": "E-commerce",
+    "size": "11-50",
+    "website": "https://www.cloudorbitinnovations.pk",
+    "headquarters": {
+      "city": "Sialkot",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "3.7"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e581"
+        },
+        "name": "Zainab Khan",
+        "email": "zainab.khan0@cloudorbitinnovations.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e582"
+        },
+        "name": "Umar Iqbal",
+        "email": "umar.iqbal1@cloudorbitinnovations.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e583"
+        },
+        "name": "Imran Butt",
+        "email": "imran.butt2@cloudorbitinnovations.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e584"
+        },
+        "name": "Iqra Iqbal",
+        "email": "iqra.iqbal3@cloudorbitinnovations.pk",
+        "designation": "Recruiter"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1705387605787"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e588"
+    },
+    "name": "Datadata Global",
+    "registrationNo": "SECP-100851",
+    "industry": "Information Technology",
+    "size": "1000+",
+    "website": "https://www.datadataglobal.pk",
+    "headquarters": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "verified": false,
+    "rating": {
+      "$numberDouble": "2.9"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e586"
+        },
+        "name": "Zainab Hussain",
+        "email": "zainab.hussain0@datadataglobal.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e587"
+        },
+        "name": "Amna Iqbal",
+        "email": "amna.iqbal1@datadataglobal.pk",
+        "designation": "Recruiter"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1733693550953"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e58d"
+    },
+    "name": "Primesmart Labs",
+    "registrationNo": "SECP-100888",
+    "industry": "Information Technology",
+    "size": "1000+",
+    "website": "https://www.primesmartlabs.pk",
+    "headquarters": {
+      "city": "Faisalabad",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "3.6"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e589"
+        },
+        "name": "Saba Tariq",
+        "email": "saba.tariq0@primesmartlabs.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e58a"
+        },
+        "name": "Anum Akhtar",
+        "email": "anum.akhtar1@primesmartlabs.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e58b"
+        },
+        "name": "Hamza Rana",
+        "email": "hamza.rana2@primesmartlabs.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e58c"
+        },
+        "name": "Amna Mirza",
+        "email": "amna.mirza3@primesmartlabs.pk",
+        "designation": "HR Manager"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1685274496650"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e592"
+    },
+    "name": "Brightzeta Works",
+    "registrationNo": "SECP-100925",
+    "industry": "Information Technology",
+    "size": "11-50",
+    "website": "https://www.brightzetaworks.pk",
+    "headquarters": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberInt": "4"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e58e"
+        },
+        "name": "Zainab Qureshi",
+        "email": "zainab.qureshi0@brightzetaworks.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e58f"
+        },
+        "name": "Kiran Aslam",
+        "email": "kiran.aslam1@brightzetaworks.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e590"
+        },
+        "name": "Mehwish Nawaz",
+        "email": "mehwish.nawaz2@brightzetaworks.pk",
+        "designation": "Talent Acquisition Lead"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e591"
+        },
+        "name": "Saad Sheikh",
+        "email": "saad.sheikh3@brightzetaworks.pk",
+        "designation": "HR Manager"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1721439708667"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e595"
+    },
+    "name": "Netprime Innovations",
+    "registrationNo": "SECP-100962",
+    "industry": "Information Technology",
+    "size": "1000+",
+    "website": "https://www.netprimeinnovations.pk",
+    "headquarters": {
+      "city": "Faisalabad",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "3.9"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e593"
+        },
+        "name": "Saba Siddiqui",
+        "email": "saba.siddiqui0@netprimeinnovations.pk",
+        "designation": "Talent Acquisition Lead"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e594"
+        },
+        "name": "Laiba Aslam",
+        "email": "laiba.aslam1@netprimeinnovations.pk",
+        "designation": "Recruiter"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1657560073619"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e598"
+    },
+    "name": "Apexblue Global",
+    "registrationNo": "SECP-100999",
+    "industry": "Education",
+    "size": "51-200",
+    "website": "https://www.apexblueglobal.pk",
+    "headquarters": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "verified": false,
+    "rating": {
+      "$numberInt": "4"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e596"
+        },
+        "name": "Kashif Khan",
+        "email": "kashif.khan0@apexblueglobal.pk",
+        "designation": "Talent Acquisition Lead"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e597"
+        },
+        "name": "Esha Ahmed",
+        "email": "esha.ahmed1@apexblueglobal.pk",
+        "designation": "Talent Acquisition Lead"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1689129999858"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e59c"
+    },
+    "name": "Swiftapex Works",
+    "registrationNo": "SECP-101036",
+    "industry": "Information Technology",
+    "size": "11-50",
+    "website": "https://www.swiftapexworks.pk",
+    "headquarters": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "3.8"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e599"
+        },
+        "name": "Iqra Malik",
+        "email": "iqra.malik0@swiftapexworks.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e59a"
+        },
+        "name": "Haris Malik",
+        "email": "haris.malik1@swiftapexworks.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e59b"
+        },
+        "name": "Anum Tariq",
+        "email": "anum.tariq2@swiftapexworks.pk",
+        "designation": "HR Manager"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1691770728771"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e59f"
+    },
+    "name": "Crescentcloud Group",
+    "registrationNo": "SECP-101073",
+    "industry": "Software House",
+    "size": "51-200",
+    "website": "https://www.crescentcloudgroup.pk",
+    "headquarters": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "3.2"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e59d"
+        },
+        "name": "Saba Butt",
+        "email": "saba.butt0@crescentcloudgroup.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e59e"
+        },
+        "name": "Hafsa Qureshi",
+        "email": "hafsa.qureshi1@crescentcloudgroup.pk",
+        "designation": "Talent Acquisition Lead"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1644847325071"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5a2"
+    },
+    "name": "Smartprime Logic",
+    "registrationNo": "SECP-101110",
+    "industry": "Information Technology",
+    "size": "1-10",
+    "website": "https://www.smartprimelogic.pk",
+    "headquarters": {
+      "city": "Hyderabad",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "4.5"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5a0"
+        },
+        "name": "Fatima Anwar",
+        "email": "fatima.anwar0@smartprimelogic.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5a1"
+        },
+        "name": "Ali Ahmed",
+        "email": "ali.ahmed1@smartprimelogic.pk",
+        "designation": "HR Executive"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1729391123309"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5a7"
+    },
+    "name": "Smartcode Group",
+    "registrationNo": "SECP-101147",
+    "industry": "Healthcare",
+    "size": "201-1000",
+    "website": "https://www.smartcodegroup.pk",
+    "headquarters": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "4.6"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5a3"
+        },
+        "name": "Laiba Anwar",
+        "email": "laiba.anwar0@smartcodegroup.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5a4"
+        },
+        "name": "Iqra Akhtar",
+        "email": "iqra.akhtar1@smartcodegroup.pk",
+        "designation": "Talent Acquisition Lead"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5a5"
+        },
+        "name": "Hira Abbasi",
+        "email": "hira.abbasi2@smartcodegroup.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5a6"
+        },
+        "name": "Kiran Aslam",
+        "email": "kiran.aslam3@smartcodegroup.pk",
+        "designation": "Recruiter"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1648916344786"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5ab"
+    },
+    "name": "Raviprime Consulting",
+    "registrationNo": "SECP-101184",
+    "industry": "Software House",
+    "size": "1000+",
+    "website": "https://www.raviprimeconsulting.pk",
+    "headquarters": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "4.5"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5a8"
+        },
+        "name": "Kiran Farooq",
+        "email": "kiran.farooq0@raviprimeconsulting.pk",
+        "designation": "Talent Acquisition Lead"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5a9"
+        },
+        "name": "Saad Khan",
+        "email": "saad.khan1@raviprimeconsulting.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5aa"
+        },
+        "name": "Mehwish Saleem",
+        "email": "mehwish.saleem2@raviprimeconsulting.pk",
+        "designation": "HR Manager"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1659903253194"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5ad"
+    },
+    "name": "Crescentblue Global",
+    "registrationNo": "SECP-101221",
+    "industry": "Software House",
+    "size": "201-1000",
+    "website": "https://www.crescentblueglobal.pk",
+    "headquarters": {
+      "city": "Rawalpindi",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "3.8"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5ac"
+        },
+        "name": "Sana Ahmed",
+        "email": "sana.ahmed0@crescentblueglobal.pk",
+        "designation": "Recruiter"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1684588103731"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5b1"
+    },
+    "name": "Ravigreen Ventures",
+    "registrationNo": "SECP-101258",
+    "industry": "Information Technology",
+    "size": "11-50",
+    "website": "https://www.ravigreenventures.pk",
+    "headquarters": {
+      "city": "Multan",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "3.6"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5ae"
+        },
+        "name": "Imran Iqbal",
+        "email": "imran.iqbal0@ravigreenventures.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5af"
+        },
+        "name": "Kashif Malik",
+        "email": "kashif.malik1@ravigreenventures.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5b0"
+        },
+        "name": "Asad Tariq",
+        "email": "asad.tariq2@ravigreenventures.pk",
+        "designation": "Talent Acquisition Lead"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1645532587289"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5b6"
+    },
+    "name": "Primecloud Works",
+    "registrationNo": "SECP-101295",
+    "industry": "Information Technology",
+    "size": "51-200",
+    "website": "https://www.primecloudworks.pk",
+    "headquarters": {
+      "city": "Faisalabad",
+      "country": "Pakistan"
+    },
+    "verified": false,
+    "rating": {
+      "$numberDouble": "4.8"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5b2"
+        },
+        "name": "Noor Iqbal",
+        "email": "noor.iqbal0@primecloudworks.pk",
+        "designation": "Talent Acquisition Lead"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5b3"
+        },
+        "name": "Kiran Butt",
+        "email": "kiran.butt1@primecloudworks.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5b4"
+        },
+        "name": "Bilal Anwar",
+        "email": "bilal.anwar2@primecloudworks.pk",
+        "designation": "Talent Acquisition Lead"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5b5"
+        },
+        "name": "Bilal Ahmed",
+        "email": "bilal.ahmed3@primecloudworks.pk",
+        "designation": "Recruiter"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1688307794304"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5bb"
+    },
+    "name": "Pakorbit Technologies",
+    "registrationNo": "SECP-101332",
+    "industry": "Software House",
+    "size": "1000+",
+    "website": "https://www.pakorbittechnologies.pk",
+    "headquarters": {
+      "city": "Rawalpindi",
+      "country": "Pakistan"
+    },
+    "verified": false,
+    "rating": {
+      "$numberInt": "3"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5b7"
+        },
+        "name": "Kashif Akhtar",
+        "email": "kashif.akhtar0@pakorbittechnologies.pk",
+        "designation": "Talent Acquisition Lead"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5b8"
+        },
+        "name": "Areeba Mirza",
+        "email": "areeba.mirza1@pakorbittechnologies.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5b9"
+        },
+        "name": "Zainab Akhtar",
+        "email": "zainab.akhtar2@pakorbittechnologies.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5ba"
+        },
+        "name": "Sana Raza",
+        "email": "sana.raza3@pakorbittechnologies.pk",
+        "designation": "Recruiter"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1698752533199"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5bf"
+    },
+    "name": "Brightcode Works",
+    "registrationNo": "SECP-101369",
+    "industry": "Software House",
+    "size": "201-1000",
+    "website": "https://www.brightcodeworks.pk",
+    "headquarters": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "4.8"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5bc"
+        },
+        "name": "Imran Farooq",
+        "email": "imran.farooq0@brightcodeworks.pk",
+        "designation": "Talent Acquisition Lead"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5bd"
+        },
+        "name": "Danish Khan",
+        "email": "danish.khan1@brightcodeworks.pk",
+        "designation": "HR Manager"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5be"
+        },
+        "name": "Ayesha Hussain",
+        "email": "ayesha.hussain2@brightcodeworks.pk",
+        "designation": "HR Manager"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1663338900545"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5c4"
+    },
+    "name": "Brightbright Digital",
+    "registrationNo": "SECP-101406",
+    "industry": "Textile",
+    "size": "11-50",
+    "website": "https://www.brightbrightdigital.pk",
+    "headquarters": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "4.8"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5c0"
+        },
+        "name": "Abdullah Nawaz",
+        "email": "abdullah.nawaz0@brightbrightdigital.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5c1"
+        },
+        "name": "Saba Anwar",
+        "email": "saba.anwar1@brightbrightdigital.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5c2"
+        },
+        "name": "Haris Raza",
+        "email": "haris.raza2@brightbrightdigital.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5c3"
+        },
+        "name": "Bilal Ahmed",
+        "email": "bilal.ahmed3@brightbrightdigital.pk",
+        "designation": "HR Manager"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1720045688491"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5c6"
+    },
+    "name": "Smartnet Group",
+    "registrationNo": "SECP-101443",
+    "industry": "Information Technology",
+    "size": "1-10",
+    "website": "https://www.smartnetgroup.pk",
+    "headquarters": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberInt": "4"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5c5"
+        },
+        "name": "Hira Aslam",
+        "email": "hira.aslam0@smartnetgroup.pk",
+        "designation": "Recruiter"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1728315297548"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5ca"
+    },
+    "name": "Cloudravi Consulting",
+    "registrationNo": "SECP-101480",
+    "industry": "Banking & Finance",
+    "size": "201-1000",
+    "website": "https://www.cloudraviconsulting.pk",
+    "headquarters": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "verified": false,
+    "rating": {
+      "$numberDouble": "4.7"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5c7"
+        },
+        "name": "Kiran Javed",
+        "email": "kiran.javed0@cloudraviconsulting.pk",
+        "designation": "Talent Acquisition Lead"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5c8"
+        },
+        "name": "Esha Sheikh",
+        "email": "esha.sheikh1@cloudraviconsulting.pk",
+        "designation": "Talent Acquisition Lead"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5c9"
+        },
+        "name": "Usman Akhtar",
+        "email": "usman.akhtar2@cloudraviconsulting.pk",
+        "designation": "Talent Acquisition Lead"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1730408144629"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5cc"
+    },
+    "name": "Apexcode Systems",
+    "registrationNo": "SECP-101517",
+    "industry": "E-commerce",
+    "size": "51-200",
+    "website": "https://www.apexcodesystems.pk",
+    "headquarters": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "3.1"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5cb"
+        },
+        "name": "Anum Saleem",
+        "email": "anum.saleem0@apexcodesystems.pk",
+        "designation": "Talent Acquisition Lead"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1707540831845"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5d1"
+    },
+    "name": "Margallabright Logic",
+    "registrationNo": "SECP-101554",
+    "industry": "Information Technology",
+    "size": "51-200",
+    "website": "https://www.margallabrightlogic.pk",
+    "headquarters": {
+      "city": "Rawalpindi",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "3.2"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5cd"
+        },
+        "name": "Fahad Saleem",
+        "email": "fahad.saleem0@margallabrightlogic.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5ce"
+        },
+        "name": "Mahnoor Tariq",
+        "email": "mahnoor.tariq1@margallabrightlogic.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5cf"
+        },
+        "name": "Iqra Hussain",
+        "email": "iqra.hussain2@margallabrightlogic.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5d0"
+        },
+        "name": "Zainab Aslam",
+        "email": "zainab.aslam3@margallabrightlogic.pk",
+        "designation": "HR Executive"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1681737793572"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5d5"
+    },
+    "name": "Digicode Logic",
+    "registrationNo": "SECP-101591",
+    "industry": "Textile",
+    "size": "1000+",
+    "website": "https://www.digicodelogic.pk",
+    "headquarters": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberInt": "4"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5d2"
+        },
+        "name": "Saad Abbasi",
+        "email": "saad.abbasi0@digicodelogic.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5d3"
+        },
+        "name": "Fatima Qureshi",
+        "email": "fatima.qureshi1@digicodelogic.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5d4"
+        },
+        "name": "Maryam Raza",
+        "email": "maryam.raza2@digicodelogic.pk",
+        "designation": "Talent Acquisition Lead"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1700170390389"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5d8"
+    },
+    "name": "Swiftpak Logic",
+    "registrationNo": "SECP-101628",
+    "industry": "Software House",
+    "size": "51-200",
+    "website": "https://www.swiftpaklogic.pk",
+    "headquarters": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "3.2"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5d6"
+        },
+        "name": "Waleed Qureshi",
+        "email": "waleed.qureshi0@swiftpaklogic.pk",
+        "designation": "Talent Acquisition Lead"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5d7"
+        },
+        "name": "Ahmed Saleem",
+        "email": "ahmed.saleem1@swiftpaklogic.pk",
+        "designation": "HR Executive"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1652446271302"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5db"
+    },
+    "name": "Infocode Ventures",
+    "registrationNo": "SECP-101665",
+    "industry": "Information Technology",
+    "size": "1000+",
+    "website": "https://www.infocodeventures.pk",
+    "headquarters": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberInt": "4"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5d9"
+        },
+        "name": "Danish Siddiqui",
+        "email": "danish.siddiqui0@infocodeventures.pk",
+        "designation": "HR Executive"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5da"
+        },
+        "name": "Muhammad Anwar",
+        "email": "muhammad.anwar1@infocodeventures.pk",
+        "designation": "HR Manager"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1653860266848"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5dd"
+    },
+    "name": "Margallablue Labs",
+    "registrationNo": "SECP-101702",
+    "industry": "Software House",
+    "size": "1000+",
+    "website": "https://www.margallabluelabs.pk",
+    "headquarters": {
+      "city": "Karachi",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "3.3"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5dc"
+        },
+        "name": "Areeba Aslam",
+        "email": "areeba.aslam0@margallabluelabs.pk",
+        "designation": "Talent Acquisition Lead"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1659218775931"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5e0"
+    },
+    "name": "Datanova Logic",
+    "registrationNo": "SECP-101739",
+    "industry": "Software House",
+    "size": "51-200",
+    "website": "https://www.datanovalogic.pk",
+    "headquarters": {
+      "city": "Lahore",
+      "country": "Pakistan"
+    },
+    "verified": false,
+    "rating": {
+      "$numberDouble": "3.6"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5de"
+        },
+        "name": "Maryam Nawaz",
+        "email": "maryam.nawaz0@datanovalogic.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5df"
+        },
+        "name": "Saba Butt",
+        "email": "saba.butt1@datanovalogic.pk",
+        "designation": "HR Manager"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1730172015889"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5e4"
+    },
+    "name": "Codevertex Innovations",
+    "registrationNo": "SECP-101776",
+    "industry": "Banking & Finance",
+    "size": "51-200",
+    "website": "https://www.codevertexinnovations.pk",
+    "headquarters": {
+      "city": "Islamabad",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "4.2"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5e1"
+        },
+        "name": "Shahzaib Ahmed",
+        "email": "shahzaib.ahmed0@codevertexinnovations.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5e2"
+        },
+        "name": "Rabia Sheikh",
+        "email": "rabia.sheikh1@codevertexinnovations.pk",
+        "designation": "Recruiter"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5e3"
+        },
+        "name": "Fahad Mirza",
+        "email": "fahad.mirza2@codevertexinnovations.pk",
+        "designation": "HR Executive"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1727454219815"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a48951f95aa36e1e5e8"
+    },
+    "name": "Vertexindus Global",
+    "registrationNo": "SECP-101813",
+    "industry": "Education",
+    "size": "201-1000",
+    "website": "https://www.vertexindusglobal.pk",
+    "headquarters": {
+      "city": "Quetta",
+      "country": "Pakistan"
+    },
+    "verified": true,
+    "rating": {
+      "$numberDouble": "4.8"
+    },
+    "recruiters": [
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5e5"
+        },
+        "name": "Sana Khan",
+        "email": "sana.khan0@vertexindusglobal.pk",
+        "designation": "Talent Acquisition Lead"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5e6"
+        },
+        "name": "Fahad Khan",
+        "email": "fahad.khan1@vertexindusglobal.pk",
+        "designation": "Talent Acquisition Lead"
+      },
+      {
+        "recruiterId": {
+          "$oid": "6b294a48951f95aa36e1e5e7"
+        },
+        "name": "Mehwish Tariq",
+        "email": "mehwish.tariq2@vertexindusglobal.pk",
+        "designation": "Recruiter"
+      }
+    ],
+    "createdAt": {
+      "$date": {
+        "$numberLong": "1721549324357"
+      }
+    }
+  }
+]

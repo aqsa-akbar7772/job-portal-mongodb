@@ -1,0 +1,174 @@
+Reference candidate: Ahmed Aslam | Lahore | 2 yrs | skills: Deep Learning, MongoDB, PyTorch, Machine Learning, NLP, Statistics, Problem Solving, Teamwork
+
+------------------------------------------------------------------------------
+Q1. Open Software/AI jobs in Lahore or Islamabad that are Remote or Hybrid and pay at least PKR 250k (max), newest first
+------------------------------------------------------------------------------
+   title                         | company.name           | workMode | location.city | salary.max | postedAt  
+   ------------------------------+------------------------+----------+---------------+------------+-----------
+   Business Intelligence Analyst | Netzeta Consulting     | Remote   | Remote        | 311000     | 2026-12-12
+   Java Developer                | Techtech Global        | Remote   | Remote        | 331000     | 2026-12-11
+   Business Intelligence Analyst | Raviprime Consulting   | Hybrid   | Islamabad     | 332000     | 2026-12-07
+   Business Intelligence Analyst | Bluebright Global      | Hybrid   | Lahore        | 302000     | 2026-12-06
+   Senior Data Scientist         | Margallagreen Logic    | Remote   | Remote        | 341000     | 2026-12-06
+   Machine Learning Engineer     | Orbitpak Ventures      | Hybrid   | Islamabad     | 312000     | 2026-12-05
+   Full Stack Developer          | Margallacrescent Works | Remote   | Remote        | 262000     | 2026-12-05
+   Senior Java Developer         | Apexapex Logic         | Hybrid   | Islamabad     | 294000     | 2026-12-03
+
+------------------------------------------------------------------------------
+Q2. Jobs that require BOTH MongoDB and Python ($all)
+------------------------------------------------------------------------------
+   title                    | company.name         | status | skillsRequired                          
+   -------------------------+----------------------+--------+-----------------------------------------
+   NLP Engineer             | Smartcode Group      | Closed | SQL, MongoDB, Deep Learning, Power BI, …
+   Data Analyst             | Cloudravi Consulting | Closed | TensorFlow, Python, MongoDB             
+   .NET Developer           | Datadata Works       | Closed | C#, Python, Angular, PostgreSQL, GraphQ…
+   Senior AI Engineer       | Novainfo Labs        | Closed | Python, NLP, Deep Learning, MongoDB     
+   Data Analyst             | Vertexzeta Logic     | Closed | MongoDB, NumPy, Computer Vision, Deep L…
+   Senior Software Engineer | Datablue Solutions   | Closed | REST APIs, React, Python, GraphQL, Angu…
+   total: 245
+
+------------------------------------------------------------------------------
+Q3. Candidates with a BS in Computer Science with CGPA >= 3.7 AND 2–5 years of experience ($elemMatch on embedded array)
+------------------------------------------------------------------------------
+   fullName      | location.city | experienceYears | cgpa | institute                           
+   --------------+---------------+-----------------+------+-------------------------------------
+   Saba Chaudhry | Faisalabad    | 5               | 3.96 | NED University                      
+   Hafsa Rana    | Lahore        | 5               | 3.97 | University of Agriculture Faisalabad
+   Umar Siddiqui | Karachi       | 5               | 3.8  | GC University Faisalabad            
+   Hassan Tariq  | Karachi       | 5               | 3.7  | IBA Karachi                         
+   Imran Ahmed   | Karachi       | 5               | 3.99 | UET Lahore                          
+   Talha Hussain | Karachi       | 5               | 3.78 | FAST-NUCES                          
+   total: 340
+   NOTE: without $elemMatch, {"education.degree":"BS","education.cgpa":{$gte:3.7}} could match a BS from
+         one element and a 3.7 CGPA from a different element (e.g. the MS). $elemMatch keeps them together.
+
+------------------------------------------------------------------------------
+Q4. Open jobs where the reference candidate has at least 3 of the required skills ($expr + $setIntersection)
+------------------------------------------------------------------------------
+   title                           | company.name           | location.city | skillsRequired                          
+   --------------------------------+------------------------+---------------+-----------------------------------------
+   NLP Engineer                    | Cloudinfo Technologies | Faisalabad    | Spark, NLP, PyTorch, SQL, Machine Learn…
+   Junior Data Scientist           | Pakcrescent Systems    | Multan        | Deep Learning, Machine Learning, NLP, L…
+   Business Intelligence Analyst   | Netzeta Consulting     | Remote        | MongoDB, Statistics, Scikit-learn, NLP,…
+   Senior Computer Vision Engineer | Indusswift Digital     | Remote        | LLMs, Python, Statistics, NLP, Data Vis…
+   Data Scientist                  | Novacrescent Group     | Islamabad     | Statistics, Deep Learning, NLP, PyTorch 
+   Business Intelligence Analyst   | Blueorbit Ventures     | Faisalabad    | LLMs, Computer Vision, Scikit-learn, NL…
+
+------------------------------------------------------------------------------
+Q5. Jobs whose salary range fits the reference candidate's expectation and experience
+------------------------------------------------------------------------------
+   title                 | company.name           | salary.min | salary.max | experienceRequired.min | experienceRequired.max
+   ----------------------+------------------------+------------+------------+------------------------+-----------------------
+   DevOps Engineer       | Digigreen Consulting   | 159000     | 237000     | 2                      | 5                     
+   Junior .NET Developer | Techdata Consulting    | 141000     | 208000     | 0                      | 2                     
+   NLP Engineer          | Cloudinfo Technologies | 135000     | 191000     | 1                      | 2                     
+   Platform Engineer     | Apexpak Global         | 148000     | 201000     | 2                      | 3                     
+   Platform Engineer     | Raviprime Consulting   | 167000     | 262000     | 1                      | 2                     
+   Software Engineer     | Cloudnova Innovations  | 158000     | 249000     | 2                      | 6                     
+   (expected salary PKR 185,000, experience 2 yrs)
+
+------------------------------------------------------------------------------
+Q6. Open jobs closing in the next 7 days with more than one opening (deadline alert)
+------------------------------------------------------------------------------
+   title                       | company.name             | openings | deadline  
+   ----------------------------+--------------------------+----------+-----------
+   Junior MERN Stack Developer | Margallasmart Consulting | 2        | 2026-12-20
+   HR Business Partner         | Zetanet Logic            | 3        | 2026-12-20
+   Software Engineer           | Cloudorbit Innovations   | 2        | 2026-12-20
+   Junior Java Developer       | Smartsoft Labs           | 3        | 2026-12-20
+   Accountant                  | Digigreen Consulting     | 2        | 2026-12-20
+   Machine Learning Engineer   | Softpak Works            | 3        | 2026-12-20
+   MERN Stack Developer        | Softswift Innovations    | 10       | 2026-12-20
+   Junior Financial Analyst    | Vertexindus Global       | 5        | 2026-12-20
+
+------------------------------------------------------------------------------
+Q7. Pagination: page 3 (10 per page) of open jobs sorted by highest salary
+------------------------------------------------------------------------------
+   title                         | company.name         | salary.max
+   ------------------------------+----------------------+-----------
+   SOC Analyst                   | Infocode Consulting  | 338000    
+   DevOps Engineer               | Crescentprime Works  | 333000    
+   Senior Platform Engineer      | Smartsoft Labs       | 332000    
+   Business Intelligence Analyst | Raviprime Consulting | 332000    
+   Java Developer                | Techtech Global      | 331000    
+   Platform Engineer             | Crescentravi Global  | 331000    
+   Security Analyst              | Netprime Innovations | 329000    
+   AI Engineer                   | Zetabright Labs      | 328000    
+   Senior UI/UX Designer         | Bluecode Solutions   | 325000    
+   DevOps Engineer               | Novainfo Labs        | 323000    
+
+------------------------------------------------------------------------------
+Q8. Applications that reached the Interview stage in the last 30 days ($elemMatch on statusHistory)
+------------------------------------------------------------------------------
+   count: 1518
+   status    | appliedAt  | path                                    
+   ----------+------------+-----------------------------------------
+   Interview | 2026-12-11 | Applied → Shortlisted → Interview       
+   Rejected  | 2026-12-02 | Applied → Shortlisted → Interview → Rej…
+   Hired     | 2026-11-26 | Applied → Shortlisted → Interview → Off…
+   Offered   | 2026-12-04 | Applied → Shortlisted → Interview → Off…
+   Rejected  | 2026-11-10 | Applied → Shortlisted → Interview → Rej…
+
+------------------------------------------------------------------------------
+Q9. Verified companies that have an embedded recruiter with the designation 'HR Manager' and rating >= 4.5
+------------------------------------------------------------------------------
+   name                      | industry               | headquarters.city | rating
+   --------------------------+------------------------+-------------------+-------
+   Digiindus Works           | FMCG                   | Lahore            | 4.9   
+   Infoswift Ventures        | Information Technology | Lahore            | 4.9   
+   Techcode Logic            | Software House         | Islamabad         | 4.9   
+   Netdigi Consulting        | Information Technology | Faisalabad        | 4.9   
+   Apexmargalla Global       | Information Technology | Rawalpindi        | 4.9   
+   Zetacrescent Technologies | Information Technology | Islamabad         | 4.9   
+
+------------------------------------------------------------------------------
+Q10. Active candidates with NO resume uploaded ($exists) — to send a reminder
+------------------------------------------------------------------------------
+   count: 2180
+   fullName     | email                     
+   -------------+---------------------------
+   Waleed Aslam | waleed.aslam.2@example.com
+   Hafsa Khan   | hafsa.khan.18@example.com 
+   Hamza Khan   | hamza.khan.19@example.com 
+   Saba Abbasi  | saba.abbasi.20@example.com
+
+------------------------------------------------------------------------------
+Q11. Senior candidates (>= 8 yrs) with a large skill set (>= 8 skills) ($expr + $size)
+------------------------------------------------------------------------------
+   fullName        | experienceYears | headline                                
+   ----------------+-----------------+-----------------------------------------
+   Rabia Anwar     | 10              | .NET Developer | 10 yrs experience      
+   Bilal Ahmed     | 12              | Computer Vision Engineer | 12 yrs exper…
+   Muhammad Farooq | 15              | Sales Coordinator | 15 yrs experience   
+   Haris Rana      | 10              | Tax Consultant | 10 yrs experience      
+   Talha Ahmed     | 10              | Software Engineer | 10 yrs experience   
+
+------------------------------------------------------------------------------
+Q12. Case-insensitive title search for 'machine learning' or 'data scientist' ($regex)
+------------------------------------------------------------------------------
+   title                            | company.name        | location.city
+   ---------------------------------+---------------------+--------------
+   Junior Data Scientist            | Pakcrescent Systems | Multan       
+   Machine Learning Engineer        | Orbitpak Ventures   | Islamabad    
+   Junior Machine Learning Engineer | Codecode Consulting | Islamabad    
+   Machine Learning Engineer        | Zetaindus Logic     | Karachi      
+   Senior Data Scientist            | Margallagreen Logic | Remote       
+   Data Scientist                   | Primecloud Works    | Faisalabad   
+
+------------------------------------------------------------------------------
+Q13. Applications of the reference candidate that are still in progress ($nin) with job titles (manual join of 2 reads)
+------------------------------------------------------------------------------
+   job                       | status  | appliedAt 
+   --------------------------+---------+-----------
+   Machine Learning Engineer | Applied | 2026-09-10
+   NLP Engineer              | Applied | 2026-08-22
+   Machine Learning Engineer | Applied | 2026-10-05
+   Junior Data Scientist     | Applied | 2026-02-23
+   Data Scientist            | Applied | 2026-06-18
+   Junior Backend Developer  | Applied | 2026-01-24
+
+------------------------------------------------------------------------------
+Q14. distinct: cities with open jobs, and skills demanded by Cyber Security jobs
+------------------------------------------------------------------------------
+   cities: Faisalabad, Hyderabad, Islamabad, Karachi, Lahore, Multan, Peshawar, Quetta, Rawalpindi, Remote, Sialkot
+   cyber security skills: Cloud Security, Firewalls, ISO 27001, Incident Response, Linux, Network Security, Penetration Testing, Python, SIEM, SOC, Vulnerability Assessment

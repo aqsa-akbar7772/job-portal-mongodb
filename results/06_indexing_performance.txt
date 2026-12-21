@@ -1,0 +1,103 @@
+Step 1  removing performance indexes (unique integrity indexes are kept)...
+Step 2  measuring WITHOUT performance indexes...
+Step 3  creating performance indexes...
+        9 indexes built in 2152 ms
+        - jobs.ix_jobs_status_category_postedAt: Job search page: filter status+category (Equality), sort newest (Sort) — ESR rule
+        - jobs.ix_jobs_skills_status: Multikey index: search jobs by a skill
+        - jobs.ix_jobs_city_salaryMax: Filter by city, range/sort on salary
+        - jobs.ix_jobs_text: Keyword search with relevance ranking
+        - applications.ix_apps_candidate_appliedAt: 'My applications' page; also makes a COVERED query possible
+        - applications.ix_apps_company_status_appliedAt: Employer dashboard & company reports
+        - applications.ix_apps_job_status_appliedAt: Recruiter screens applicants of one job by status
+        - interviews.ix_iv_result_scheduledAt: Interview calendar: upcoming scheduled interviews
+        - candidates.ix_cand_skills_city_exp: Recruiter talent search (skill + city equality, experience range)
+Step 4  measuring WITH performance indexes...
+
+======================================================================================================================
+BEFORE vs AFTER (median of 7 runs; keys/docs from explain("executionStats"))
+======================================================================================================================
+ID  | Query                                          | Returned | Keys B→A  | Docs examined B→A | Time ms B→A | Speed-up
+----+------------------------------------------------+----------+-----------+-------------------+-------------+---------
+P1  | Open jobs in a category, newest first (top 20) | 20       | 0 → 20    | 10,001 → 20       | 11 → 2      | 5.5x    
+P2  | Open jobs requiring 'MongoDB' (multikey)       | 28       | 0 → 28    | 10,001 → 28       | 11 → 2      | 5.5x    
+P3  | Karachi jobs paying >= 300k, highest first     | 273      | 0 → 273   | 10,001 → 273      | 15 → 7      | 2.1x    
+P4  | A candidate's applications, newest first       | 20       | 0 → 20    | 150,001 → 20      | 68 → 2      | 34.0x   
+P5  | COVERED: candidate's application dates only    | 20       | 0 → 20    | 150,001 → 0       | 57 → 2      | 28.5x   
+P6  | A company's hired applications                 | 28       | 0 → 28    | 150,001 → 28      | 62 → 2      | 31.0x   
+P7  | Shortlisted applicants of one job              | 9        | 73 → 9    | 73 → 9            | 2 → 3       | 0.7x    
+P8  | Upcoming interviews in next 7 days             | 1,808    | 0 → 1,808 | 50,706 → 1,808    | 41 → 21     | 2.0x    
+P9  | Talent search: Python, Lahore, >= 3 yrs        | 464      | 0 → 464   | 20,001 → 464      | 22 → 14     | 1.6x    
+P10 | Company report: applications by status (aggreg | 7        | 0 → 1,015 | 150,001 → 0       | 64 → 9      | 7.1x    
+P11 | Keyword search 'machine learning' ($regex → $t | 565      | 0 → 1,546 | 10,001 → 981      | 19 → 31     | 0.6x    
+
+Winning plans:
+  P1   BEFORE: SORT ← COLLSCAN
+       AFTER : LIMIT ← FETCH ← IXSCAN(ix_jobs_status_category_postedAt)
+  P2   BEFORE: COLLSCAN
+       AFTER : FETCH ← IXSCAN(ix_jobs_skills_status)
+  P3   BEFORE: SORT ← COLLSCAN
+       AFTER : FETCH ← IXSCAN(ix_jobs_city_salaryMax)
+  P4   BEFORE: SORT ← COLLSCAN
+       AFTER : FETCH ← IXSCAN(ix_apps_candidate_appliedAt)
+  P5   BEFORE: SORT ← PROJECTION_SIMPLE ← COLLSCAN
+       AFTER : PROJECTION_COVERED ← IXSCAN(ix_apps_candidate_appliedAt)
+  P6   BEFORE: SORT ← COLLSCAN
+       AFTER : FETCH ← IXSCAN(ix_apps_company_status_appliedAt)
+  P7   BEFORE: SORT ← FETCH ← IXSCAN(uq_application_job_candidate)
+       AFTER : FETCH ← IXSCAN(ix_apps_job_status_appliedAt)
+  P8   BEFORE: SORT ← COLLSCAN
+       AFTER : FETCH ← IXSCAN(ix_iv_result_scheduledAt)
+  P9   BEFORE: COLLSCAN
+       AFTER : FETCH ← IXSCAN(ix_cand_skills_city_exp)
+  P10  BEFORE: GROUP ← COLLSCAN
+       AFTER : GROUP ← PROJECTION_COVERED ← IXSCAN(ix_apps_company_status_appliedAt)
+  P11  BEFORE: SUBPLAN ← COLLSCAN
+       AFTER : TEXT_MATCH(ix_jobs_text) ← FETCH ← OR ← IXSCAN(ix_jobs_text) ← IXSCAN(ix_jobs_text)
+
+======================================================================
+INDEX COST — storage used by indexes
+======================================================================
+  jobs          data    8088 KB | all indexes   3252 KB
+  applications  data   45106 KB | all indexes  10488 KB
+  interviews    data   15238 KB | all indexes   1680 KB
+  candidates    data   16362 KB | all indexes   1992 KB
+  companies     data     153 KB | all indexes     16 KB
+     jobs._id_                                             100 KB
+     jobs.ix_jobs_status_category_postedAt                 136 KB
+     jobs.ix_jobs_skills_status                            300 KB
+     jobs.ix_jobs_city_salaryMax                           116 KB
+     jobs.ix_jobs_text                                    2600 KB
+     applications._id_                                    1488 KB
+     applications.uq_application_job_candidate            2284 KB
+     applications.ix_apps_candidate_appliedAt             2664 KB
+     applications.ix_apps_company_status_appliedAt        1832 KB
+     applications.ix_apps_job_status_appliedAt            2220 KB
+     interviews._id_                                       524 KB
+     interviews.uq_interview_app_round                     568 KB
+     interviews.ix_iv_result_scheduledAt                   588 KB
+     candidates._id_                                       200 KB
+     candidates.uq_candidate_email                         684 KB
+     candidates.ix_cand_skills_city_exp                   1108 KB
+     companies._id_                                          8 KB
+     companies.uq_company_regNo                              8 KB
+
+======================================================================
+DESIGN EXPERIMENT A — extended reference vs $lookup
+======================================================================
+Task: list 500 most recent jobs with the company name (job board listing).
+  (A1) snapshot {name, industry} stored in job (chosen) : 13 ms, 1 collection read
+  (A2) pure reference + $lookup on companies           : 37 ms, 500 extra index lookups
+  Trade-off: if a company renames itself, A1 needs one updateMany on jobs (rare event);
+             A2 needs a join on every listing request (very frequent event).
+
+======================================================================
+DESIGN EXPERIMENT B — embed applications inside jobs?
+======================================================================
+  Average application document: 306 bytes; average job document: 830 bytes
+  Most-applied job in the dataset: 73 applications → embedded job document ≈ 23 KB
+  16 MB document limit would be hit at ≈ 54,911 applications for one job.
+  Even below the limit, every status change would rewrite a large job document, the job
+  listing would load all applications, and 'my applications' for a candidate would have to
+  scan every job. → Applications are a SEPARATE collection referencing jobId and candidateId.
+
+Saved results/performance.json

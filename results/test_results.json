@@ -1,0 +1,322 @@
+[
+  {
+    "id": "TC01",
+    "cat": "Duplicate",
+    "desc": "Register a candidate with an email that already exists",
+    "expected": "rejected, code 11000",
+    "actual": "rejected, code 11000",
+    "pass": true
+  },
+  {
+    "id": "TC02",
+    "cat": "Duplicate",
+    "desc": "Same email in UPPER case (emails must be stored lower-case)",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC03",
+    "cat": "Duplicate",
+    "desc": "Candidate applies twice to the same job",
+    "expected": "rejected, code 11000",
+    "actual": "rejected, code 11000",
+    "pass": true
+  },
+  {
+    "id": "TC04",
+    "cat": "Duplicate",
+    "desc": "Two companies with the same SECP registration number",
+    "expected": "rejected, code 11000",
+    "actual": "rejected, code 11000",
+    "pass": true
+  },
+  {
+    "id": "TC05",
+    "cat": "Duplicate",
+    "desc": "Two interviews with the same round for one application",
+    "expected": "rejected, code 11000",
+    "actual": "rejected, code 11000",
+    "pass": true
+  },
+  {
+    "id": "TC06",
+    "cat": "Duplicate",
+    "desc": "Duplicate value inside the skills array",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC07",
+    "cat": "Duplicate",
+    "desc": "$addToSet does not add a skill the candidate already has",
+    "expected": "skills count unchanged",
+    "actual": "8 → 8",
+    "pass": true
+  },
+  {
+    "id": "TC08",
+    "cat": "Invalid data",
+    "desc": "Invalid email format 'ali@@mail'",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC09",
+    "cat": "Invalid data",
+    "desc": "Phone not in +92-3XX-XXXXXXX format",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC10",
+    "cat": "Invalid data",
+    "desc": "Negative minimum salary",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC11",
+    "cat": "Invalid data",
+    "desc": "salary.min greater than salary.max ($expr rule)",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC12",
+    "cat": "Invalid data",
+    "desc": "Deadline before the posting date ($expr rule)",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC13",
+    "cat": "Invalid data",
+    "desc": "workMode not in enum ('Work from beach')",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC14",
+    "cat": "Invalid data",
+    "desc": "Wrong data type: openings = 'five'",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC15",
+    "cat": "Invalid data",
+    "desc": "CGPA 4.5 (allowed range 0–4)",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC16",
+    "cat": "Invalid data",
+    "desc": "Application status 'Pending' (not in enum)",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC17",
+    "cat": "Invalid data",
+    "desc": "UPDATE that would make a valid job invalid (salary.min = -1)",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC18",
+    "cat": "Invalid data",
+    "desc": "Interview feedback rating 6 (allowed 1–5)",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC19",
+    "cat": "Invalid data",
+    "desc": "experienceYears = 60 (allowed 0–50)",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC20",
+    "cat": "Missing fields",
+    "desc": "Job without a title",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC21",
+    "cat": "Missing fields",
+    "desc": "Candidate without an email",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC22",
+    "cat": "Missing fields",
+    "desc": "Application without jobId",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC23",
+    "cat": "Missing fields",
+    "desc": "Company without registrationNo",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC24",
+    "cat": "Missing fields",
+    "desc": "$unset a required field (candidate phone) via update",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC25",
+    "cat": "Missing fields",
+    "desc": "Candidate with an empty skills array (minItems 1)",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC26",
+    "cat": "Missing fields",
+    "desc": "Application with an empty statusHistory",
+    "expected": "rejected, code 121",
+    "actual": "rejected, code 121",
+    "pass": true
+  },
+  {
+    "id": "TC27",
+    "cat": "Missing fields",
+    "desc": "POSITIVE CONTROL: a fully valid job is accepted",
+    "expected": "inserted",
+    "actual": "inserted",
+    "pass": true
+  },
+  {
+    "id": "TC28",
+    "cat": "Integrity",
+    "desc": "No application points to a missing job",
+    "expected": "0 orphans",
+    "actual": "0 orphans",
+    "pass": true
+  },
+  {
+    "id": "TC29",
+    "cat": "Integrity",
+    "desc": "No application points to a missing candidate",
+    "expected": "0 orphans",
+    "actual": "0 orphans",
+    "pass": true
+  },
+  {
+    "id": "TC30",
+    "cat": "Integrity",
+    "desc": "No interview points to a missing application",
+    "expected": "0 orphans",
+    "actual": "0 orphans",
+    "pass": true
+  },
+  {
+    "id": "TC31",
+    "cat": "Integrity",
+    "desc": "jobs.stats.applications equals the real number of applications",
+    "expected": "0 mismatches",
+    "actual": "0 mismatches",
+    "pass": true
+  },
+  {
+    "id": "TC32",
+    "cat": "Integrity",
+    "desc": "Company name snapshot in jobs matches companies.name",
+    "expected": "0 mismatches",
+    "actual": "0 mismatches",
+    "pass": true
+  },
+  {
+    "id": "TC33",
+    "cat": "Integrity",
+    "desc": "Each application's status equals its last statusHistory entry",
+    "expected": "0 mismatches",
+    "actual": "0 mismatches",
+    "pass": true
+  },
+  {
+    "id": "TC34",
+    "cat": "Integrity",
+    "desc": "No candidate is hired by more than one company",
+    "expected": "0 candidates",
+    "actual": "0 candidates",
+    "pass": true
+  },
+  {
+    "id": "TC35",
+    "cat": "Performance",
+    "desc": "After indexing, none of the 11 workload queries uses COLLSCAN",
+    "expected": "0 COLLSCAN",
+    "actual": "0 COLLSCAN (11 queries)",
+    "pass": true
+  },
+  {
+    "id": "TC36",
+    "cat": "Performance",
+    "desc": "Docs examined after indexing ≤ docs returned (P1–P9)",
+    "expected": "ratio ≤ 1 for all",
+    "actual": "ratio ≤ 1 for all",
+    "pass": true
+  },
+  {
+    "id": "TC37",
+    "cat": "Performance",
+    "desc": "Covered query (P5) examines 0 documents",
+    "expected": "0 docs examined",
+    "actual": "0 docs examined",
+    "pass": true
+  },
+  {
+    "id": "TC38",
+    "cat": "Performance",
+    "desc": "Total docs examined by the workload drops by more than 90%",
+    "expected": "> 90% reduction",
+    "actual": "710,788 → 3,631 (−99.5%)",
+    "pass": true
+  },
+  {
+    "id": "TC39",
+    "cat": "Performance",
+    "desc": "LIVE: candidate-applications query uses the index now (explain)",
+    "expected": "IXSCAN",
+    "actual": "IXSCAN",
+    "pass": true
+  },
+  {
+    "id": "TC40",
+    "cat": "Performance",
+    "desc": "LIVE: forced COLLSCAN ($natural hint) is slower than the index",
+    "expected": "index faster",
+    "actual": "COLLSCAN 61 ms vs IXSCAN 2 ms",
+    "pass": true
+  }
+]

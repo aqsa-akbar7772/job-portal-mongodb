@@ -1,0 +1,2185 @@
+[
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25dcf"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e24127"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e21657"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e60a"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1759511696486"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "116000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1759511696486"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1759511696486"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25dd0"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e246fe"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e20ae2"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e5ad"
+    },
+    "status": "Shortlisted",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1788522801744"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "230000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1788522801744"
+          }
+        }
+      },
+      {
+        "status": "Shortlisted",
+        "at": {
+          "$date": {
+            "$numberLong": "1788753201744"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1788753201744"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the MERN Stack Developer role at Crescentblue Global."
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25dd1"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e25dc0"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e1fdf0"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e7c4"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1747644786915"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "236000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1747644786915"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1747644786915"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25dd2"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e24ed2"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e1f7b6"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e820"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1797019340728"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "170000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1797019340728"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1797019340728"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25dd3"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e256e7"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e2023b"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e78f"
+    },
+    "status": "Shortlisted",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1783407167902"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "383000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1783407167902"
+          }
+        }
+      },
+      {
+        "status": "Shortlisted",
+        "at": {
+          "$date": {
+            "$numberLong": "1783846367902"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1783846367902"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25dd4"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e2401a"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e2263e"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e695"
+    },
+    "status": "Rejected",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1738743506258"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "186000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1738743506258"
+          }
+        }
+      },
+      {
+        "status": "Rejected",
+        "at": {
+          "$date": {
+            "$numberLong": "1739200706258"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1739200706258"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25dd5"
+    },
+    "jobId": {
+      "$oid": "6b294a4a951f95aa36e237f6"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e20a15"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e870"
+    },
+    "status": "Rejected",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1768990626092"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "133000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1768990626092"
+          }
+        }
+      },
+      {
+        "status": "Shortlisted",
+        "at": {
+          "$date": {
+            "$numberLong": "1769350626092"
+          }
+        }
+      },
+      {
+        "status": "Rejected",
+        "at": {
+          "$date": {
+            "$numberLong": "1770193026092"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1770193026092"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the Social Media Manager role at Raviswift Labs."
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25dd6"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e2432f"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e1f76b"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e771"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1793832049738"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "181000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1793832049738"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1793832049738"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the .NET Developer role at Swiftcrescent Logic."
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25dd7"
+    },
+    "jobId": {
+      "$oid": "6b294a4a951f95aa36e23852"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e22ca7"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e73a"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1742375250651"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "138000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1742375250651"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1742375250651"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the Java Developer role at Netswift Ventures."
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25dd8"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e258ea"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e2098b"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e718"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1787270624526"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "137000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1787270624526"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1787270624526"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the Java Developer role at Apexapex Logic."
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25dd9"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e247b0"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e1f7ff"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e78b"
+    },
+    "status": "Shortlisted",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1796980815063"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "120000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1796980815063"
+          }
+        }
+      },
+      {
+        "status": "Shortlisted",
+        "at": {
+          "$date": {
+            "$numberLong": "1797704415063"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1797704415063"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25dda"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e24ed1"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e21622"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e81b"
+    },
+    "status": "Rejected",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1786799450952"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "53000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1786799450952"
+          }
+        }
+      },
+      {
+        "status": "Shortlisted",
+        "at": {
+          "$date": {
+            "$numberLong": "1787465450952"
+          }
+        }
+      },
+      {
+        "status": "Rejected",
+        "at": {
+          "$date": {
+            "$numberLong": "1787811050952"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1787811050952"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25ddb"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e24760"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e21b3e"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e7b1"
+    },
+    "status": "Withdrawn",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1789125699163"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "130000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1789125699163"
+          }
+        }
+      },
+      {
+        "status": "Withdrawn",
+        "at": {
+          "$date": {
+            "$numberLong": "1789467699163"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1789467699163"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the Junior MERN Stack Developer role at Greenbright Global."
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25ddc"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e24092"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e22309"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e5ca"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1786462819613"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "84000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1786462819613"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1786462819613"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25ddd"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e23ebf"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e1f5f6"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e645"
+    },
+    "status": "Rejected",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1776714057190"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "151000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1776714057190"
+          }
+        }
+      },
+      {
+        "status": "Rejected",
+        "at": {
+          "$date": {
+            "$numberLong": "1777560057190"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1777560057190"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the Backend Developer role at Techsmart Consulting."
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25dde"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e254f7"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e20910"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e73a"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1764613038298"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "103000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1764613038298"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1764613038298"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25ddf"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e258a6"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e2347b"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e7a8"
+    },
+    "status": "Interview",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1755301823775"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "70000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1755301823775"
+          }
+        }
+      },
+      {
+        "status": "Shortlisted",
+        "at": {
+          "$date": {
+            "$numberLong": "1756162223775"
+          }
+        }
+      },
+      {
+        "status": "Interview",
+        "at": {
+          "$date": {
+            "$numberLong": "1756306223775"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1756306223775"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the Customer Support Representative role at Crescentprime Solutions."
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25de3"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e23bcd"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e1eec3"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e84e"
+    },
+    "status": "Interview",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1771592865804"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "278000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1771592865804"
+          }
+        }
+      },
+      {
+        "status": "Shortlisted",
+        "at": {
+          "$date": {
+            "$numberLong": "1772244465804"
+          }
+        }
+      },
+      {
+        "status": "Interview",
+        "at": {
+          "$date": {
+            "$numberLong": "1772338065804"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1772338065804"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25de5"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e2438b"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e1f321"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e7f4"
+    },
+    "status": "Rejected",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1780372491466"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "85000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1780372491466"
+          }
+        }
+      },
+      {
+        "status": "Rejected",
+        "at": {
+          "$date": {
+            "$numberLong": "1780804491466"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1780804491466"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25de6"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e25643"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e1ee42"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e813"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1746412721613"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "119000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1746412721613"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1746412721613"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25de7"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e255ee"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e20140"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e56f"
+    },
+    "status": "Shortlisted",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1781865625566"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "129000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1781865625566"
+          }
+        }
+      },
+      {
+        "status": "Shortlisted",
+        "at": {
+          "$date": {
+            "$numberLong": "1782481225566"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1782481225566"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25de8"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e240bd"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e20e8a"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e5c4"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1774698749301"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "71000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1774698749301"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1774698749301"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25de9"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e24fce"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e1fb74"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e75e"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1789430270011"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "66000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1789430270011"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1789430270011"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the Junior Payroll Officer role at Ravicode Global."
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25dea"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e25c1c"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e2323c"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e761"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1744044169572"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "93000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1744044169572"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1744044169572"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25deb"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e25041"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e2250e"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e861"
+    },
+    "status": "Interview",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1782736272911"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "143000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1782736272911"
+          }
+        }
+      },
+      {
+        "status": "Shortlisted",
+        "at": {
+          "$date": {
+            "$numberLong": "1783243872911"
+          }
+        }
+      },
+      {
+        "status": "Interview",
+        "at": {
+          "$date": {
+            "$numberLong": "1783420272911"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1783420272911"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25ded"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e25ad1"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e1f0af"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e6e3"
+    },
+    "status": "Rejected",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1769509166913"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "84000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1769509166913"
+          }
+        }
+      },
+      {
+        "status": "Shortlisted",
+        "at": {
+          "$date": {
+            "$numberLong": "1770340766913"
+          }
+        }
+      },
+      {
+        "status": "Rejected",
+        "at": {
+          "$date": {
+            "$numberLong": "1770985166913"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1770985166913"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25dee"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e25561"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e1f1a9"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e7c8"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1773457297989"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "168000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1773457297989"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1773457297989"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the Digital Marketing Executive role at Cloudgreen Ventures."
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25def"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e246c3"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e21a45"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e7db"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1763053046313"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "227000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1763053046313"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1763053046313"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the NLP Engineer role at Vertexnet Digital."
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25df0"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e25d02"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e20e1c"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e695"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1742718371040"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "81000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1742718371040"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1742718371040"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the Sales Executive role at Infonova Logic."
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25df1"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e24cf8"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e21587"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e65b"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1746344355337"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "228000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1746344355337"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1746344355337"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25df2"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e24c41"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e22704"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e70b"
+    },
+    "status": "Interview",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1796994736006"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "352000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1796994736006"
+          }
+        }
+      },
+      {
+        "status": "Shortlisted",
+        "at": {
+          "$date": {
+            "$numberLong": "1797556336006"
+          }
+        }
+      },
+      {
+        "status": "Interview",
+        "at": {
+          "$date": {
+            "$numberLong": "1797656400000"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1797656400000"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25df4"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e24da3"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e22c45"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e6e8"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1777872256992"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "334000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1777872256992"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1777872256992"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25df5"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e2589b"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e209d9"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e776"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1797243477857"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "297000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1797243477857"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1797243477857"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the SOC Analyst role at Orbitpak Ventures."
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25df6"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e245ba"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e211ba"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e73c"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1761995010420"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "117000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1761995010420"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1761995010420"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25df7"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e25958"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e20629"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e79f"
+    },
+    "status": "Rejected",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1791223572029"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "210000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1791223572029"
+          }
+        }
+      },
+      {
+        "status": "Rejected",
+        "at": {
+          "$date": {
+            "$numberLong": "1791803172029"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1791803172029"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the SOC Analyst role at Greendigi Technologies."
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25df8"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e258e5"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e21c3c"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e63c"
+    },
+    "status": "Rejected",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1756019868536"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "94000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1756019868536"
+          }
+        }
+      },
+      {
+        "status": "Rejected",
+        "at": {
+          "$date": {
+            "$numberLong": "1756228668536"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1756228668536"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25df9"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e24437"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e2114a"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e5f8"
+    },
+    "status": "Rejected",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1775231730476"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "79000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1775231730476"
+          }
+        }
+      },
+      {
+        "status": "Rejected",
+        "at": {
+          "$date": {
+            "$numberLong": "1775508930476"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1775508930476"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25dfa"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e23c7f"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e20c1c"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e580"
+    },
+    "status": "Interview",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1752244664777"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "317000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1752244664777"
+          }
+        }
+      },
+      {
+        "status": "Shortlisted",
+        "at": {
+          "$date": {
+            "$numberLong": "1752413864777"
+          }
+        }
+      },
+      {
+        "status": "Interview",
+        "at": {
+          "$date": {
+            "$numberLong": "1752802664777"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1752802664777"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the Junior Call Centre Agent role at Greeninfo Digital."
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25dfe"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e2511a"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e1fceb"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e5d8"
+    },
+    "status": "Rejected",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1764866745528"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "186000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1764866745528"
+          }
+        }
+      },
+      {
+        "status": "Rejected",
+        "at": {
+          "$date": {
+            "$numberLong": "1764999945528"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1764999945528"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25dff"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e24562"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e1f7fa"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e68a"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1793137122763"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "77000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1793137122763"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1793137122763"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25e00"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e23f29"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e20c71"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e6b3"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1794605886945"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "256000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1794605886945"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1794605886945"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25e01"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e25597"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e2213c"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e545"
+    },
+    "status": "Interview",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1757243535438"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "398000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1757243535438"
+          }
+        }
+      },
+      {
+        "status": "Shortlisted",
+        "at": {
+          "$date": {
+            "$numberLong": "1757347935438"
+          }
+        }
+      },
+      {
+        "status": "Interview",
+        "at": {
+          "$date": {
+            "$numberLong": "1757830335438"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1757830335438"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25e03"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e2546b"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e1f15c"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e6d4"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1783469926608"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "91000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1783469926608"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1783469926608"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the Intern Call Centre Agent role at Greensoft Logic."
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25e04"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e25068"
+    },
+    "candidateId": {
+      "$oid": "6b294a48951f95aa36e1ec44"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e630"
+    },
+    "status": "Rejected",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1792190101523"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "63000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1792190101523"
+          }
+        }
+      },
+      {
+        "status": "Rejected",
+        "at": {
+          "$date": {
+            "$numberLong": "1793021701523"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1793021701523"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25e05"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e24c6e"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e23646"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e7dd"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1778465961067"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "183000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1778465961067"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1778465961067"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25e06"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e24430"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e225ab"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e592"
+    },
+    "status": "Shortlisted",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1781840577906"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "334000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1781840577906"
+          }
+        }
+      },
+      {
+        "status": "Shortlisted",
+        "at": {
+          "$date": {
+            "$numberLong": "1782506577906"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1782506577906"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the Data Scientist role at Brightzeta Works."
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25e07"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e25430"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e2176c"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e71c"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1779682612478"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "67000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1779682612478"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1779682612478"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25e08"
+    },
+    "jobId": {
+      "$oid": "6b294a4a951f95aa36e238ae"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e1fc71"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e6ef"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1757864582059"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "578000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1757864582059"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1757864582059"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25e09"
+    },
+    "jobId": {
+      "$oid": "6b294a4a951f95aa36e23a09"
+    },
+    "candidateId": {
+      "$oid": "6b294a49951f95aa36e211c3"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e891"
+    },
+    "status": "Applied",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1756126699605"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "121000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1756126699605"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1756126699605"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the HR Business Partner role at Infonova Global."
+  },
+  {
+    "_id": {
+      "$oid": "6b294a4b951f95aa36e25e0a"
+    },
+    "jobId": {
+      "$oid": "6b294a4b951f95aa36e24200"
+    },
+    "candidateId": {
+      "$oid": "6b294a4a951f95aa36e2142c"
+    },
+    "companyId": {
+      "$oid": "6b294a48951f95aa36e1e6ef"
+    },
+    "status": "Rejected",
+    "appliedAt": {
+      "$date": {
+        "$numberLong": "1782252310912"
+      }
+    },
+    "expectedSalary": {
+      "$numberInt": "117000"
+    },
+    "statusHistory": [
+      {
+        "status": "Applied",
+        "at": {
+          "$date": {
+            "$numberLong": "1782252310912"
+          }
+        }
+      },
+      {
+        "status": "Rejected",
+        "at": {
+          "$date": {
+            "$numberLong": "1783062310912"
+          }
+        }
+      }
+    ],
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1783062310912"
+      }
+    },
+    "coverLetter": "Dear Hiring Manager, I am excited to apply for the Content Writer role at Margallablue Systems."
+  }
+]
